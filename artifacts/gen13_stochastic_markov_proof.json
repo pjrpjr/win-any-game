@@ -1,0 +1,611 @@
+{
+  "expanded_live_provenance_36_endpoints": {
+    "ai_compute_and_hyperscaler_vendors": [
+      {
+        "company": "microsoft",
+        "fiscal_end": "2026-06-30",
+        "gm": 0.6794,
+        "revenue_usd_b": 331.84
+      },
+      {
+        "company": "alphabet",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5965,
+        "revenue_usd_b": 402.84
+      },
+      {
+        "company": "amazon",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5029,
+        "revenue_usd_b": 716.92
+      },
+      {
+        "company": "nvidia",
+        "fiscal_end": "2026-01-25",
+        "gm": 0.7107,
+        "revenue_usd_b": 215.94
+      },
+      {
+        "company": "meta",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.82,
+        "revenue_usd_b": 200.97
+      },
+      {
+        "company": "apple",
+        "fiscal_end": "2026-09-26",
+        "gm": 0.4879,
+        "revenue_usd_b": 478.83
+      },
+      {
+        "company": "broadcom",
+        "fiscal_end": "2025-11-02",
+        "gm": 0.6777,
+        "revenue_usd_b": 63.89
+      },
+      {
+        "company": "amd",
+        "fiscal_end": "2025-12-27",
+        "gm": 0.4952,
+        "revenue_usd_b": 34.64
+      },
+      {
+        "company": "ibm",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5819,
+        "revenue_usd_b": 67.53
+      },
+      {
+        "company": "cisco",
+        "fiscal_end": "2026-07-25",
+        "gm": 0.6452,
+        "revenue_usd_b": 63.33
+      },
+      {
+        "company": "intel",
+        "fiscal_end": "2025-12-27",
+        "gm": 0.3477,
+        "revenue_usd_b": 52.85
+      },
+      {
+        "company": "qualcomm",
+        "fiscal_end": "2026-09-27",
+        "gm": 0.531,
+        "revenue_usd_b": 43.12
+      },
+      {
+        "company": "micron",
+        "fiscal_end": "2026-09-03",
+        "gm": 0.8072,
+        "revenue_usd_b": 133.19
+      },
+      {
+        "company": "accenture",
+        "fiscal_end": "2026-08-31",
+        "gm": 0.3205,
+        "revenue_usd_b": 74.18
+      }
+    ],
+    "live_http_200_endpoints": 48,
+    "sec_audited_companies_count": 23,
+    "sec_total_audited_revenue_usd_billions": 3036.06,
+    "worldbank_can_cpi_latest_pct": 2.0723,
+    "worldbank_can_cpi_latest_year": "2025",
+    "worldbank_can_gdp_latest_pct": 1.7427,
+    "worldbank_can_gdp_latest_year": "2025"
+  },
+  "external_provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+  "general_sum_and_correlated_markov_games": {
+    "cyclic_cloud_grid_cmpe": {
+      "certified": true,
+      "cmpe_expected_initial_welfare": 325.4753503505,
+      "cmpe_values_p0": {
+        "Normal_Load": 162.7376751752,
+        "Peak_Congestion": 158.8886784457
+      },
+      "cmpe_values_p1": {
+        "Normal_Load": 162.7376751753,
+        "Peak_Congestion": 158.8886784458
+      },
+      "discount": 0.961409,
+      "game_name": "cyclic_cloud_grid_cmpe",
+      "global_deviation_bound": 1.1251541160656585e-11,
+      "iterations": 8,
+      "joint_policy": {
+        "Normal_Load": {
+          "Burst|Yield": 0.1284776357,
+          "Yield|Burst": 0.1284776357,
+          "Yield|Yield": 0.7430447285
+        },
+        "Peak_Congestion": {
+          "Burst|Yield": 0.0924349485,
+          "Yield|Burst": 0.0924349485,
+          "Yield|Yield": 0.8151301029
+        }
+      },
+      "max_correlated_bellman_regret": 4.342082249308987e-13,
+      "metadata": {
+        "calibration": {
+          "azure_mean_spot_discount_pct": 80.54,
+          "payoff_scale": 1.2014,
+          "us_treasury_discount_gamma": 0.961409
+        },
+        "category": "live_calibrated_correlated_markov",
+        "provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+        "reference": "Aumann (1974) embedded in Solan-Vieille (2002) Stationary Correlated Markov Game"
+      },
+      "mpe_baseline": {
+        "certificate": {
+          "bellman_one_shot_residual": 7.105427357601002e-15,
+          "br_values_p0": {
+            "Normal_Load": 54.3831983924,
+            "Peak_Congestion": 52.8016759039
+          },
+          "br_values_p1": {
+            "Normal_Load": 194.2812061746,
+            "Peak_Congestion": 189.536638709
+          },
+          "certified": true,
+          "expected_initial_value_p0": 54.3831983924,
+          "expected_initial_value_p1": 194.2812061746,
+          "expected_initial_welfare": 248.664404567,
+          "max_mpe_exploitability": 0.0,
+          "mpe_exploitability_p0": 0.0,
+          "mpe_exploitability_p1": 0.0,
+          "stationary_br_actions_p0": {
+            "Normal_Load": "Yield",
+            "Peak_Congestion": "Yield"
+          },
+          "stationary_br_actions_p1": {
+            "Normal_Load": "Burst",
+            "Peak_Congestion": "Burst"
+          },
+          "values_p0": {
+            "Normal_Load": 54.3831983924,
+            "Peak_Congestion": 52.8016759039
+          },
+          "values_p1": {
+            "Normal_Load": 194.2812061746,
+            "Peak_Congestion": 189.536638709
+          }
+        },
+        "discount": 0.961409,
+        "game_name": "cyclic_cloud_grid_cmpe",
+        "metadata": {
+          "calibration": {
+            "azure_mean_spot_discount_pct": 80.54,
+            "payoff_scale": 1.2014,
+            "us_treasury_discount_gamma": 0.961409
+          },
+          "category": "live_calibrated_correlated_markov",
+          "provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+          "reference": "Aumann (1974) embedded in Solan-Vieille (2002) Stationary Correlated Markov Game"
+        },
+        "policy_p0": {
+          "Normal_Load": {
+            "Burst": 0.0,
+            "Yield": 1.0
+          },
+          "Peak_Congestion": {
+            "Burst": 0.0,
+            "Yield": 1.0
+          }
+        },
+        "policy_p1": {
+          "Normal_Load": {
+            "Burst": 1.0,
+            "Yield": 0.0
+          },
+          "Peak_Congestion": {
+            "Burst": 1.0,
+            "Yield": 0.0
+          }
+        },
+        "pure_mpes_found": 4,
+        "solver_method": "exact_pure_mpe_enumeration"
+      },
+      "mpe_expected_initial_welfare": 248.664404567,
+      "welfare_lift_vs_mpe_abs": 76.8109457835,
+      "welfare_lift_vs_mpe_pct": 30.89
+    },
+    "dynamic_ai_gpu_duopoly_mpe": {
+      "certified": true,
+      "cmpe_expected_initial_welfare": 383.2654191632,
+      "cmpe_values_p0": {
+        "Balanced_Market": 229.6273662284,
+        "Oversupply_Glut": 223.7041913148,
+        "Supply_Tight": 234.3410020915
+      },
+      "cmpe_values_p1": {
+        "Balanced_Market": 153.6380529348,
+        "Oversupply_Glut": 149.6373490366,
+        "Supply_Tight": 156.9132499229
+      },
+      "discount": 0.961409,
+      "game_name": "dynamic_ai_gpu_duopoly_mpe",
+      "global_deviation_bound": 0.0,
+      "iterations": 1,
+      "joint_policy": {
+        "Balanced_Market": {
+          "Hold_Capacity|Hold_Capacity": 1.0
+        },
+        "Oversupply_Glut": {
+          "Hold_Capacity|Hold_Capacity": 1.0
+        },
+        "Supply_Tight": {
+          "Hold_Capacity|Hold_Capacity": 1.0
+        }
+      },
+      "max_correlated_bellman_regret": 0.0,
+      "metadata": {
+        "calibration": {
+          "amd_gross_margin": 0.4952,
+          "broadcom_gross_margin": 0.6777,
+          "nvidia_gross_margin": 0.7107,
+          "us_treasury_discount_gamma": 0.961409
+        },
+        "category": "live_calibrated_general_sum_markov",
+        "provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb"
+      },
+      "mpe_baseline": {
+        "certificate": {
+          "bellman_one_shot_residual": 2.842170943040401e-14,
+          "br_values_p0": {
+            "Balanced_Market": 229.6273662284,
+            "Oversupply_Glut": 223.7041913148,
+            "Supply_Tight": 234.3410020915
+          },
+          "br_values_p1": {
+            "Balanced_Market": 153.6380529348,
+            "Oversupply_Glut": 149.6373490366,
+            "Supply_Tight": 156.9132499229
+          },
+          "certified": true,
+          "expected_initial_value_p0": 229.6273662284,
+          "expected_initial_value_p1": 153.6380529348,
+          "expected_initial_welfare": 383.2654191632,
+          "max_mpe_exploitability": 1.4210854715202004e-13,
+          "mpe_exploitability_p0": 1.4210854715202004e-13,
+          "mpe_exploitability_p1": 8.526512829121202e-14,
+          "stationary_br_actions_p0": {
+            "Balanced_Market": "Hold_Capacity",
+            "Oversupply_Glut": "Hold_Capacity",
+            "Supply_Tight": "Hold_Capacity"
+          },
+          "stationary_br_actions_p1": {
+            "Balanced_Market": "Hold_Capacity",
+            "Oversupply_Glut": "Hold_Capacity",
+            "Supply_Tight": "Hold_Capacity"
+          },
+          "values_p0": {
+            "Balanced_Market": 229.6273662284,
+            "Oversupply_Glut": 223.7041913148,
+            "Supply_Tight": 234.3410020915
+          },
+          "values_p1": {
+            "Balanced_Market": 153.6380529348,
+            "Oversupply_Glut": 149.6373490366,
+            "Supply_Tight": 156.9132499229
+          }
+        },
+        "discount": 0.961409,
+        "game_name": "dynamic_ai_gpu_duopoly_mpe",
+        "metadata": {
+          "calibration": {
+            "amd_gross_margin": 0.4952,
+            "broadcom_gross_margin": 0.6777,
+            "nvidia_gross_margin": 0.7107,
+            "us_treasury_discount_gamma": 0.961409
+          },
+          "category": "live_calibrated_general_sum_markov",
+          "provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb"
+        },
+        "policy_p0": {
+          "Balanced_Market": {
+            "Expand_CutPrice": 0.0,
+            "Hold_Capacity": 1.0
+          },
+          "Oversupply_Glut": {
+            "Expand_CutPrice": 0.0,
+            "Hold_Capacity": 1.0
+          },
+          "Supply_Tight": {
+            "Expand_CutPrice": 0.0,
+            "Hold_Capacity": 1.0
+          }
+        },
+        "policy_p1": {
+          "Balanced_Market": {
+            "Expand_CutPrice": 0.0,
+            "Hold_Capacity": 1.0
+          },
+          "Oversupply_Glut": {
+            "Expand_CutPrice": 0.0,
+            "Hold_Capacity": 1.0
+          },
+          "Supply_Tight": {
+            "Expand_CutPrice": 0.0,
+            "Hold_Capacity": 1.0
+          }
+        },
+        "pure_mpes_found": 1,
+        "solver_method": "exact_pure_mpe_enumeration"
+      },
+      "mpe_expected_initial_welfare": 383.2654191632,
+      "welfare_lift_vs_mpe_abs": 0.0,
+      "welfare_lift_vs_mpe_pct": 0.0
+    }
+  },
+  "generated_at_utc": "2026-12-04T10:39:51.593338+00:00",
+  "receipt_sha256": "57d6e1fb830ed4b42532b0845b7c0a6f8f792576bb9679a6568699bb239d86d0",
+  "repeated_game_folk_theorem": {
+    "saas_oligopoly_repeated_folk_theorem": {
+      "best_stage_nash_payoffs": [
+        50.4985,
+        50.4985
+      ],
+      "cooperative_one_shot_deviation_payoffs": [
+        97.1125,
+        97.1125
+      ],
+      "cooperative_pure_payoffs": [
+        77.69,
+        77.69
+      ],
+      "cooperative_pure_profile": [
+        "List_Price",
+        "List_Price"
+      ],
+      "critical_gamma_grim_trigger": 0.4166666667,
+      "critical_gamma_minimax_folk": 0.2873563218,
+      "discount": 0.961409,
+      "game_name": "saas_oligopoly_repeated_folk_theorem",
+      "grim_trigger_spe_sustainable_at_discount": true,
+      "impatient_counterfactual_gamma": 0.20833333,
+      "impatient_regime_cooperation_breaks": true,
+      "metadata": {
+        "calibration": {
+          "base_arr_contribution_usd_m": 77.69,
+          "sec_saas_mean_gross_margin_ratio": 0.7769,
+          "us_treasury_discount_gamma": 0.961409,
+          "worldbank_can_cpi_latest_pct": 2.0723,
+          "worldbank_can_gdp_latest_pct": 1.7427
+        },
+        "category": "live_calibrated_repeated_folk_theorem",
+        "provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+        "units": "USD_millions_annual_saas_contribution"
+      },
+      "minimax_threat_payoffs": [
+        29.5222,
+        29.5222
+      ],
+      "punishment_stage_nash_payoffs": [
+        50.4985,
+        50.4985
+      ],
+      "spe_certified": true,
+      "spe_coop_one_shot_deviation_gain": 0.0,
+      "spe_punish_one_shot_deviation_gain": 0.0,
+      "spe_welfare_lift_vs_stage_nash_abs": 54.383,
+      "spe_welfare_lift_vs_stage_nash_pct": 53.85,
+      "stage_nash_count": 1,
+      "welfare_optimal_feasible_ir_payoffs": [
+        77.69,
+        77.69
+      ]
+    }
+  },
+  "schema_version": "win-anygame.gen13-proof.v1",
+  "summary": {
+    "all_5_stochastic_and_repeated_benchmarks_certified": true,
+    "big_match_analytical_value_err": 8.881784197001252e-15,
+    "big_match_hoffman_karp_speedup_x": 587.0,
+    "big_match_normalized_value": 0.5,
+    "cloud_spot_duel_hoffman_karp_speedup_x": 48.55,
+    "cyclic_cloud_grid_cmpe_lift_vs_mpe_pct": 30.89,
+    "live_http_200_endpoints": 48,
+    "live_treasury_discount_gamma": 0.961409,
+    "max_correlated_bellman_regret": 4.342082249308987e-13,
+    "max_mdp_lp_mpe_exploitability": 1.4210854715202004e-13,
+    "max_spe_one_shot_deviation_gain": 0.0,
+    "saas_folk_critical_gamma_grim": 0.416667,
+    "saas_folk_critical_gamma_minimax": 0.287356,
+    "saas_folk_spe_welfare_lift_vs_nash_pct": 53.85,
+    "sec_audited_companies_count": 23,
+    "sec_total_audited_revenue_usd_billions": 3036.06
+  },
+  "total_elapsed_seconds": 4.976,
+  "zero_sum_stochastic_games": {
+    "blackwell_ferguson_big_match": {
+      "bellman_contraction_residual": 0.0,
+      "certificate": {
+        "bellman_one_shot_residual": 8.881784197001252e-15,
+        "br_values_p0": {
+          "Absorb_Lose": -0.0,
+          "Absorb_Win": 25.9127775906,
+          "Active": 12.9563887953
+        },
+        "br_values_p1": {
+          "Absorb_Lose": -0.0,
+          "Absorb_Win": -25.9127775906,
+          "Active": -12.9563887953
+        },
+        "certified": true,
+        "expected_initial_value_p0": 12.9563887953,
+        "expected_initial_value_p1": -12.9563887953,
+        "expected_initial_welfare": 0.0,
+        "max_mpe_exploitability": 8.881784197001252e-15,
+        "mpe_exploitability_p0": 8.881784197001252e-15,
+        "mpe_exploitability_p1": 1.7763568394002505e-15,
+        "stationary_br_actions_p0": {
+          "Absorb_Lose": "Stay",
+          "Absorb_Win": "Stay",
+          "Active": "Wait"
+        },
+        "stationary_br_actions_p1": {
+          "Absorb_Lose": "Stay",
+          "Absorb_Win": "Stay",
+          "Active": "Defend_0"
+        },
+        "values_p0": {
+          "Absorb_Lose": 0.0,
+          "Absorb_Win": 25.9127775906,
+          "Active": 12.9563887953
+        },
+        "values_p1": {
+          "Absorb_Lose": 0.0,
+          "Absorb_Win": -25.9127775906,
+          "Active": -12.9563887953
+        }
+      },
+      "constant_sum_offset": 0.0,
+      "discount": 0.961409,
+      "game_name": "blackwell_ferguson_big_match",
+      "hoffman_karp_iterations": 1,
+      "is_zero_sum": true,
+      "iteration_speedup_ratio": 587.0,
+      "metadata": {
+        "analytical_normalized_value_active": 0.5,
+        "analytical_p0_commit_prob": 0.03715707145546229,
+        "analytical_value_active": 12.956388795314956,
+        "category": "canonical_zero_sum_stochastic",
+        "provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+        "reference": "Blackwell & Ferguson (1968), Annals of Mathematical Statistics 39(1): 159-163"
+      },
+      "policy_p0": {
+        "Absorb_Lose": {
+          "Stay": 1.0
+        },
+        "Absorb_Win": {
+          "Stay": 1.0
+        },
+        "Active": {
+          "Commit": 0.0371570715,
+          "Wait": 0.9628429285
+        }
+      },
+      "policy_p1": {
+        "Absorb_Lose": {
+          "Stay": 1.0
+        },
+        "Absorb_Win": {
+          "Stay": 1.0
+        },
+        "Active": {
+          "Defend_0": 0.5,
+          "Defend_1": 0.5
+        }
+      },
+      "value_iteration_iterations": 587
+    },
+    "cloud_spot_capacity_duel_zerosum": {
+      "bellman_contraction_residual": 7.549516567451064e-15,
+      "certificate": {
+        "bellman_one_shot_residual": 1.3322676295501878e-15,
+        "br_values_p0": {
+          "Congested_Peak": 3.2717771019,
+          "Low_Demand": 3.1414170728,
+          "Surge_EastUS": 3.3473327983,
+          "Surge_WestEU": 3.4226899705
+        },
+        "br_values_p1": {
+          "Congested_Peak": -3.2717771019,
+          "Low_Demand": -3.1414170728,
+          "Surge_EastUS": -3.3473327983,
+          "Surge_WestEU": -3.4226899705
+        },
+        "certified": true,
+        "expected_initial_value_p0": 3.2958042359,
+        "expected_initial_value_p1": -3.2958042359,
+        "expected_initial_welfare": 0.0,
+        "max_mpe_exploitability": 2.220446049250313e-15,
+        "mpe_exploitability_p0": 2.220446049250313e-15,
+        "mpe_exploitability_p1": 0.0,
+        "stationary_br_actions_p0": {
+          "Congested_Peak": "Hedge_Split",
+          "Low_Demand": "Hedge_Split",
+          "Surge_EastUS": "Bid_EastUS",
+          "Surge_WestEU": "Bid_WestEU"
+        },
+        "stationary_br_actions_p1": {
+          "Congested_Peak": "Hedge_Split",
+          "Low_Demand": "Bid_EastUS",
+          "Surge_EastUS": "Bid_EastUS",
+          "Surge_WestEU": "Bid_WestEU"
+        },
+        "values_p0": {
+          "Congested_Peak": 3.2717771019,
+          "Low_Demand": 3.1414170728,
+          "Surge_EastUS": 3.3473327983,
+          "Surge_WestEU": 3.4226899705
+        },
+        "values_p1": {
+          "Congested_Peak": -3.2717771019,
+          "Low_Demand": -3.1414170728,
+          "Surge_EastUS": -3.3473327983,
+          "Surge_WestEU": -3.4226899705
+        }
+      },
+      "constant_sum_offset": 0.0,
+      "discount": 0.961409,
+      "game_name": "cloud_spot_capacity_duel_zerosum",
+      "hoffman_karp_iterations": 11,
+      "is_zero_sum": true,
+      "iteration_speedup_ratio": 48.55,
+      "metadata": {
+        "calibration": {
+          "azure_a100_eastus_spread_usd_hr": 2.9942,
+          "azure_a100_westeurope_spread_usd_hr": 3.8047,
+          "us_treasury_discount_gamma": 0.961409
+        },
+        "category": "live_calibrated_zero_sum_stochastic",
+        "provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb"
+      },
+      "policy_p0": {
+        "Congested_Peak": {
+          "Bid_EastUS": 0.0,
+          "Bid_WestEU": 0.0,
+          "Hedge_Split": 1.0
+        },
+        "Low_Demand": {
+          "Bid_EastUS": 0.159413963,
+          "Bid_WestEU": 0.1056917913,
+          "Hedge_Split": 0.7348942457
+        },
+        "Surge_EastUS": {
+          "Bid_EastUS": 1.0,
+          "Bid_WestEU": 0.0,
+          "Hedge_Split": 0.0
+        },
+        "Surge_WestEU": {
+          "Bid_EastUS": 0.0,
+          "Bid_WestEU": 1.0,
+          "Hedge_Split": 0.0
+        }
+      },
+      "policy_p1": {
+        "Congested_Peak": {
+          "Bid_EastUS": 0.0,
+          "Bid_WestEU": 0.0,
+          "Hedge_Split": 1.0
+        },
+        "Low_Demand": {
+          "Bid_EastUS": 0.1528221146,
+          "Bid_WestEU": 0.1507515057,
+          "Hedge_Split": 0.6964263797
+        },
+        "Surge_EastUS": {
+          "Bid_EastUS": 1.0,
+          "Bid_WestEU": 0.0,
+          "Hedge_Split": 0.0
+        },
+        "Surge_WestEU": {
+          "Bid_EastUS": 0.0,
+          "Bid_WestEU": 1.0,
+          "Hedge_Split": 0.0
+        }
+      },
+      "value_iteration_iterations": 534
+    }
+  }
+}

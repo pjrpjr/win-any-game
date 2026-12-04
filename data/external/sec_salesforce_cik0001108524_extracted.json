@@ -1,0 +1,12 @@
+{
+  "cik": "0001108524",
+  "company": "salesforce",
+  "cost_of_revenue_usd": 9270000000.0,
+  "cost_tag": "GrossProfit",
+  "entity_name": "Salesforce, Inc.",
+  "fiscal_end": "2026-01-31",
+  "gross_margin_ratio": 0.7768,
+  "marginal_cost_floor_ratio": 0.2232,
+  "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "revenue_usd": 41525000000.0
+}

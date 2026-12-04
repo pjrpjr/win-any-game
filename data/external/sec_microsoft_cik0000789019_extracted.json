@@ -1,0 +1,12 @@
+{
+  "cik": "0000789019",
+  "company": "microsoft",
+  "cost_of_revenue_usd": 106374000000.0,
+  "cost_tag": "GrossProfit",
+  "entity_name": "MICROSOFT CORP",
+  "fiscal_end": "2026-06-30",
+  "gross_margin_ratio": 0.6794,
+  "marginal_cost_floor_ratio": 0.3206,
+  "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "revenue_usd": 331839000000.0
+}

@@ -1,0 +1,2597 @@
+{
+    "uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages?limit=15&updatedTo=2026-12-04T09:28:06",
+    "version": "1.1",
+    "extensions": [
+        "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+        "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+        "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_performance_failures_extension/master/extension.json"
+    ],
+    "publishedDate": "2026-12-04T09:27:49Z",
+    "publisher": {
+        "name": "Cabinet Office",
+        "scheme": "GB-GOR",
+        "uid": "D2",
+        "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+    },
+    "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "publicationPolicy": "https://www.gov.uk/government/publications/open-contracting",
+    "releases": [
+        {
+            "ocid": "ocds-h6vhtk-069900",
+            "id": "114941-2026",
+            "date": "2026-12-04T09:27:49Z",
+            "tag": [
+                "tenderUpdate"
+            ],
+            "initiationType": "tender",
+            "tender": {
+                "id": "C461163",
+                "legalBasis": {
+                    "id": "32014L0024",
+                    "scheme": "CELEX"
+                },
+                "title": "Competitive Process - Medication to Manage Problematic Sexual Arousal Service",
+                "classification": {
+                    "scheme": "CPV",
+                    "id": "85100000",
+                    "description": "Health services"
+                },
+                "mainProcurementCategory": "services",
+                "description": "MMPSA Service",
+                "amendments": [
+                    {
+                        "id": "2",
+                        "unstructuredChanges": [
+                            {
+                                "oldValue": {
+                                    "text": "Competitive Process - Amyloidosis Networked Model of Care"
+                                },
+                                "newValue": {
+                                    "text": "Competitive Process - Medication to Manage Problematic Sexual Arousal (MMPSA) Service for the South-West, North-West and North-East regions (initial pilot service)"
+                                },
+                                "where": {
+                                    "section": "II.1.1.1"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            "parties": [
+                {
+                    "name": "NHS England",
+                    "id": "GB-FTS-130973",
+                    "identifier": {
+                        "legalName": "NHS England"
+                    },
+                    "address": {
+                        "streetAddress": "Wellington House, 133-135 Waterloo Rd",
+                        "locality": "London",
+                        "region": "UKI",
+                        "postalCode": "SE1 8UG",
+                        "countryName": "United Kingdom"
+                    },
+                    "contactPoint": {
+                        "name": "Anna Salt",
+                        "email": "anna.salt@nhs.net"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.england.nhs.uk/",
+                        "buyerProfile": "https://www.england.nhs.uk/"
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-FTS-130973",
+                "name": "NHS England"
+            },
+            "language": "en"
+        },
+        {
+            "buyerID": [],
+            "id": "114940-2026",
+            "tag": [
+                "contractAmendment"
+            ],
+            "date": "2026-12-04T09:26:45Z",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-06ed21",
+            "parties": [
+                {
+                    "name": "Sunderland City Council",
+                    "id": "GB-PPON-PLVZ-4154-GGRZ",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PLVZ-4154-GGRZ"
+                    },
+                    "address": {
+                        "streetAddress": "City Hall, Plater Way,",
+                        "locality": "Sunderland",
+                        "postalCode": "SR1 3AA",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKC23"
+                    },
+                    "contactPoint": {
+                        "email": "corporate.procurement@sunderland.gov.uk"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.sunderland.gov.uk/",
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PLVZ-4154-GGRZ",
+                "name": "Sunderland City Council"
+            },
+            "tender": {
+                "id": "ocds-h6vhtk-06ed21",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "documents": [
+                    {
+                        "id": "conflictOfInterest",
+                        "documentType": "conflictOfInterest",
+                        "description": "Not published"
+                    }
+                ],
+                "title": "Travel Management Services"
+            },
+            "contracts": [
+                {
+                    "id": "1",
+                    "awardID": "1",
+                    "amendments": [
+                        {
+                            "date": "2026-12-04T00:00:00Z",
+                            "id": "114940-2026",
+                            "rationale": "Incorrect value of contract published in error",
+                            "rationaleClassifications": [
+                                {
+                                    "id": "unforseeableCircumstances"
+                                }
+                            ]
+                        }
+                    ],
+                    "statusDetails": null,
+                    "documents": [
+                        {
+                            "id": "114940-2026",
+                            "documentType": "contractNotice",
+                            "noticeType": "UK10",
+                            "description": "Contract change notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/114940-2026",
+                            "datePublished": "2026-12-04T09:26:45Z",
+                            "format": "text/html"
+                        }
+                    ],
+                    "period": {
+                        "startDate": "2026-12-07T00:00:00Z"
+                    },
+                    "value": {
+                        "amountGross": 2772000,
+                        "amount": 2310000,
+                        "currency": "GBP"
+                    },
+                    "aboveThreshold": true
+                }
+            ],
+            "language": "en"
+        },
+        {
+            "buyerID": [],
+            "id": "114939-2026",
+            "tag": [
+                "planningUpdate"
+            ],
+            "date": "2026-12-04T09:26:26Z",
+            "initiationType": "tender",
+            "planning": {
+                "documents": [
+                    {
+                        "id": "114939-2026",
+                        "documentType": "plannedProcurementNotice",
+                        "noticeType": "UK3",
+                        "description": "Planned procurement notice on Find a Tender",
+                        "url": "https://www.find-tender.service.gov.uk/Notice/114939-2026",
+                        "datePublished": "2026-12-04T09:26:26Z",
+                        "format": "text/html"
+                    }
+                ]
+            },
+            "ocid": "ocds-h6vhtk-07c915",
+            "parties": [
+                {
+                    "name": "Stonewater Limited",
+                    "id": "GB-PPON-PVMT-4274-HPBN",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PVMT-4274-HPBN"
+                    },
+                    "address": {
+                        "streetAddress": "Suite C, Lancaster House,, Grange Business Park, Enderby Road",
+                        "locality": "Whetstone",
+                        "postalCode": "LE8 6EP",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF22"
+                    },
+                    "contactPoint": {
+                        "name": "Hannah Arhinful",
+                        "email": "Hannah.Arhinful@stonewater.org"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PVMT-4274-HPBN",
+                "name": "Stonewater Limited"
+            },
+            "tender": {
+                "id": "00466-AST",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "Cyclical Decorating",
+                "description": "Cyclical Decorating Programme across Stonewater housing stock. Number of lots to be confirmed.",
+                "status": "planned",
+                "items": [
+                    {
+                        "id": "1",
+                        "additionalClassifications": [
+                            {
+                                "scheme": "CPV",
+                                "id": "45451000",
+                                "description": "Decoration work"
+                            }
+                        ],
+                        "deliveryAddresses": [
+                            {
+                                "region": "UK",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "value": {
+                    "amountGross": 13515443.00,
+                    "currency": "GBP"
+                },
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Open procedure",
+                "procedure": {
+                    "isAccelerated": true,
+                    "acceleratedRationale": "Qualifying planned procurement notice"
+                },
+                "mainProcurementCategory": "works",
+                "aboveThreshold": true,
+                "submissionMethodDetails": "https://www.delta-esourcing.com/",
+                "submissionTerms": {
+                    "electronicSubmissionPolicy": "allowed",
+                    "languages": [
+                        "en"
+                    ]
+                },
+                "tenderPeriod": {
+                    "endDate": "2027-01-25T13:00:00+00:00"
+                },
+                "awardPeriod": {
+                    "endDate": "2027-04-01T23:59:59+01:00"
+                },
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "planned",
+                        "value": {
+                            "amountGross": 13515443.00,
+                            "currency": "GBP"
+                        },
+                        "awardCriteria": {
+                            "criteria": [
+                                {
+                                    "type": "price",
+                                    "name": "Price",
+                                    "description": "Price",
+                                    "numbers": [
+                                        {
+                                            "number": 70,
+                                            "weight": "percentageExact"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "type": "quality",
+                                    "name": "Quality",
+                                    "description": "Quality",
+                                    "numbers": [
+                                        {
+                                            "number": 30,
+                                            "weight": "percentageExact"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "contractPeriod": {
+                            "startDate": "2027-05-03T00:00:00+01:00",
+                            "endDate": "2030-05-03T23:59:59+01:00",
+                            "maxExtentDate": "2032-05-03T23:59:59+01:00"
+                        },
+                        "hasRenewal": true,
+                        "renewal": {
+                            "description": "2 years extension period"
+                        },
+                        "description": null
+                    }
+                ],
+                "communication": {
+                    "futureNoticeDate": "2027-01-15T23:59:59+00:00"
+                }
+            },
+            "language": "en"
+        },
+        {
+            "id": "114938-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-12-04T09:22:56Z",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-06ee62",
+            "parties": [
+                {
+                    "name": "National Museums Northern Ireland",
+                    "id": "GB-PPON-PHRL-2489-HJBV",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PHRL-2489-HJBV"
+                    },
+                    "address": {
+                        "streetAddress": "Cultra",
+                        "locality": "Holywood",
+                        "postalCode": "BT18 0EU",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKN09"
+                    },
+                    "contactPoint": {
+                        "email": "SSDAdmin.CPD@finance-ni.gov.uk"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthorityCentralGovernment",
+                                "description": "Public authority - central government"
+                            },
+                            {
+                                "scheme": "UK_CA_DEVOLVED_REGULATIONS",
+                                "id": "GB-NIR",
+                                "description": "Northern Irish devolved regulations apply"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "MINPRINT HOLDINGS LTD",
+                    "id": "GB-PPON-PGRH-5582-JNZX",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PGRH-5582-JNZX"
+                    },
+                    "address": {
+                        "streetAddress": "6 Alexander Road",
+                        "locality": "BELFAST",
+                        "postalCode": "BT6 9FN",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKN06"
+                    },
+                    "contactPoint": {
+                        "email": "robert@madcolour.com",
+                        "telephone": "02890705205"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                },
+                {
+                    "name": "CPD - Construction and Procurement Delivery",
+                    "id": "GB-PPON-PVWG-8426-YWXV",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PVWG-8426-YWXV"
+                    },
+                    "address": {
+                        "streetAddress": "CLARE HOUSE, 303 AIRPORT ROAD WEST",
+                        "locality": "BELFAST",
+                        "postalCode": "BT39ED",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKN06"
+                    },
+                    "contactPoint": {
+                        "email": "SSDAdmin.CPD@finance-ni.gov.uk"
+                    },
+                    "roles": [
+                        "procuringEntity",
+                        "processContactPoint"
+                    ],
+                    "roleDetails": "Construction and Procurement Delivery - Supplies and Services Division, is a Centre of Procurement Expertise and provides a central procurement function for central government in Northern Ireland"
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PHRL-2489-HJBV",
+                "name": "National Museums Northern Ireland"
+            },
+            "tender": {
+                "id": "ID 6524710",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "ID 6524710 - DfC – National Museums NI - Exhibition Interpretation Production (Graphics)",
+                "description": "National Museums NI requires a Supplier to provide the production, delivery and installation of exhibition interpretation graphics across its museum sites, including wallpapers, panels, vinyl graphics, signage and related display materials, to support temporary and permanent exhibitions.",
+                "status": "complete",
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Open procedure",
+                "coveredBy": [
+                    "GPA"
+                ],
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "complete"
+                    }
+                ],
+                "documents": [
+                    {
+                        "id": "conflictOfInterest",
+                        "documentType": "conflictOfInterest",
+                        "description": "Not published"
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "status": "active",
+                    "mainProcurementCategory": "services",
+                    "suppliers": [
+                        {
+                            "id": "GB-PPON-PGRH-5582-JNZX",
+                            "name": "MINPRINT HOLDINGS LTD"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "31682230",
+                                    "description": "Graphic display panels"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "79822500",
+                                    "description": "Graphic design services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "92521100",
+                                    "description": "Museum-exhibition services"
+                                }
+                            ],
+                            "deliveryAddresses": [
+                                {
+                                    "region": "UKN",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "relatedLots": [
+                        "1"
+                    ]
+                }
+            ],
+            "contracts": [
+                {
+                    "id": "1",
+                    "awardID": "1",
+                    "title": "ID 6524710 - DfC – National Museums NI - Exhibition Interpretation Production",
+                    "status": "active",
+                    "period": {
+                        "startDate": "2026-12-02T00:00:00+00:00",
+                        "endDate": "2029-12-01T23:59:59+00:00",
+                        "maxExtentDate": "2031-12-01T23:59:59+00:00"
+                    },
+                    "hasRenewal": true,
+                    "renewal": {
+                        "description": "Two optional extensions of up to twelve months each"
+                    },
+                    "value": {
+                        "amountGross": 345600,
+                        "amount": 288000,
+                        "currency": "GBP"
+                    },
+                    "aboveThreshold": true,
+                    "dateSigned": "2026-12-01T00:00:00+00:00",
+                    "noAgreedMetricsRationale": "The value of this contract is below the relevant threshold of £5 million including VAT and as such the reporting and publication of  KPIs is not mandated. ",
+                    "documents": [
+                        {
+                            "id": "114938-2026",
+                            "documentType": "contractNotice",
+                            "noticeType": "UK7",
+                            "description": "Contract details notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/114938-2026",
+                            "datePublished": "2026-12-04T09:22:56Z",
+                            "format": "text/html"
+                        }
+                    ]
+                }
+            ],
+            "language": "en"
+        },
+        {
+            "ocid": "ocds-h6vhtk-07cac7",
+            "buyerID": [],
+            "id": "114937-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-12-04T09:21:56Z",
+            "initiationType": "tender",
+            "parties": [
+                {
+                    "name": "Homes England (the name adopted by the Homes and Communities Agency)",
+                    "id": "GB-PPON-PMTT-3573-RLZV",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PMTT-3573-RLZV"
+                    },
+                    "address": {
+                        "streetAddress": "The Lumen",
+                        "locality": "Newcastle upon Tyne",
+                        "postalCode": "NE4 5BZ",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKC22"
+                    },
+                    "contactPoint": {
+                        "email": "etendering@homesengland.gov.uk"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "Thomas Lister Limited",
+                    "id": "GB-PPON-PPJQ-1389-TZPQ",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PPJQ-1389-TZPQ"
+                    },
+                    "address": {
+                        "streetAddress": "11 The Courtyard",
+                        "locality": "Bromsgrove",
+                        "postalCode": "B60 3DJ",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKG12"
+                    },
+                    "contactPoint": {
+                        "email": "info@thomaslister.com"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PMTT-3573-RLZV",
+                "name": "Homes England (the name adopted by the Homes and Communities Agency)"
+            },
+            "tender": {
+                "id": "DN838186",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "Homes England - Red book Valuation for Hampton Green",
+                "description": "Red Book Valuation for Hampton Green and Disposal Options Report for land at Great Houghton. ",
+                "status": "complete",
+                "procurementMethod": "selective",
+                "procurementMethodDetails": "Below threshold - award under framework",
+                "competitive": false,
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "complete",
+                        "description": null
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "status": "active",
+                    "mainProcurementCategory": "services",
+                    "suppliers": [
+                        {
+                            "id": "GB-PPON-PPJQ-1389-TZPQ",
+                            "name": "Thomas Lister Limited"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "70000000",
+                                    "description": "Real estate services"
+                                }
+                            ],
+                            "deliveryAddresses": [
+                                {
+                                    "region": "UK",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "relatedLots": [
+                        "1"
+                    ]
+                }
+            ],
+            "contracts": [
+                {
+                    "id": "1",
+                    "awardID": "1",
+                    "title": "Homes England - Red book Valuation for Hampton Green",
+                    "status": "active",
+                    "period": {
+                        "startDate": "2026-11-25T00:00:00+00:00",
+                        "endDate": "2026-12-17T23:59:59+00:00"
+                    },
+                    "value": {
+                        "amountGross": 24906.00,
+                        "amount": 20755.00,
+                        "currency": "GBP"
+                    },
+                    "aboveThreshold": false,
+                    "dateSigned": "2026-11-25T00:00:00+00:00",
+                    "statusDetails": null,
+                    "documents": [
+                        {
+                            "id": "114937-2026",
+                            "documentType": "contractNotice",
+                            "noticeType": "UK7",
+                            "description": "Contract details notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/114937-2026",
+                            "datePublished": "2026-12-04T09:21:56Z",
+                            "format": "text/html"
+                        }
+                    ]
+                }
+            ],
+            "relatedProcesses": [
+                {
+                    "id": "framework",
+                    "relationship": [
+                        "framework"
+                    ],
+                    "scheme": "ocid",
+                    "identifier": "ocds-h6vhtk-050cf6",
+                    "relatedLots": [
+                        "1"
+                    ],
+                    "uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-050cf6"
+                }
+            ],
+            "language": "en"
+        },
+        {
+            "ocid": "ocds-h6vhtk-044534",
+            "id": "114936-2026",
+            "date": "2026-12-04T09:15:58Z",
+            "tag": [
+                "tenderUpdate"
+            ],
+            "initiationType": "tender",
+            "tender": {
+                "id": "NOE.0627",
+                "legalBasis": {
+                    "id": "32014L0024",
+                    "scheme": "CELEX"
+                },
+                "title": "Forensic Advocacy Services on behalf of SWYPFT & Humber",
+                "classification": {
+                    "scheme": "CPV",
+                    "id": "85000000",
+                    "description": "Health and social work services"
+                },
+                "mainProcurementCategory": "services",
+                "description": "Provision of Forensic Advocacy Services under Lot 4 - Advocacy for Adult Secure Services of NOE CPC's Advocacy Services for Health and Social Care (NOE.0627) Framework.",
+                "amendments": [
+                    {
+                        "id": "1",
+                        "description": "This is a Provider Selection Regime (PSR) confirmation of contract award notice. This contract has been awarded under the Health Care Services (Provider Selection Regime) Regulations 2023. For the avoidance of doubt, the provisions of the Public Contracts Regulations 2015 do not apply to this award. This contract has now been formally awarded using the competitive process based on a framework agreement.The contract will start from 01/12/2026 until 30/11/2029 with potential extension options (plus 12 months, plus 12 months) until 28/11/2031.The anticipated total contract value is £997,840 (including extensions)."
+                    }
+                ]
+            },
+            "parties": [
+                {
+                    "name": "South West Yorkshire Partnership NHS Foundation Trust",
+                    "id": "GB-FTS-101569",
+                    "identifier": {
+                        "legalName": "South West Yorkshire Partnership NHS Foundation Trust"
+                    },
+                    "address": {
+                        "streetAddress": "Ouchthorpe Lane",
+                        "locality": "Wakefield",
+                        "region": "UKE45",
+                        "postalCode": "WF1 3SP",
+                        "countryName": "United Kingdom"
+                    },
+                    "contactPoint": {
+                        "name": "James Vickers",
+                        "email": "james.vickers@swyt.nhs.uk"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.southwestyorkshire.nhs.uk/",
+                        "buyerProfile": "https://www.southwestyorkshire.nhs.uk/"
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-FTS-101569",
+                "name": "South West Yorkshire Partnership NHS Foundation Trust"
+            },
+            "language": "en"
+        },
+        {
+            "id": "114935-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-12-04T09:12:42Z",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-0680c0",
+            "parties": [
+                {
+                    "name": "West Mercia Police and Crime Commissioner",
+                    "id": "GB-PPON-PJHH-5271-ZMQP",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PJHH-5271-ZMQP"
+                    },
+                    "address": {
+                        "streetAddress": "Hindlip Hall, Hindlip",
+                        "locality": "Worcester",
+                        "postalCode": "WR3 8SP",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKG12"
+                    },
+                    "contactPoint": {
+                        "name": "Adam Pritchard",
+                        "email": "procurementsupport@westmercia.police.uk"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "OCS Group UK Limited",
+                    "id": "GB-PPON-PNJD-4733-GTBJ",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PNJD-4733-GTBJ"
+                    },
+                    "address": {
+                        "streetAddress": "New Century House  The Havens",
+                        "locality": "Ipswich, Suffolk",
+                        "postalCode": "IP3 9SJ",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKH14"
+                    },
+                    "contactPoint": {
+                        "email": "Oliver.Luhrs@ocs.com"
+                    },
+                    "roles": [
+                        "supplier",
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "large",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PJHH-5271-ZMQP",
+                "name": "West Mercia Police and Crime Commissioner"
+            },
+            "tender": {
+                "id": "EST26-2727",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "Building and Window Cleaning",
+                "description": "West Mercia Police (the Authority) is conducting an open competitive flex two-stage tender under the Procurement Act 2023 for the provision of Building and Window Cleaning Services.\nAll details are contained within the tender documentation. The contract is go live on the 1st April 2027. \nThe first stage of the two-stage process is a Conditions of Participation (CoP) pass/fail stage. All documents will be provided as part of this stage however, only the CoP document is required to be completed and submitted by the deadline of 12pm noon on the 10th July 2026. \nThose bidders successful in stage 1 CoP will be invited to participate in stage 2 ITT whereby, site visits will be arranged and a formal ITT response is required by 12pm noon on the 18th August 2026 based on a price and quality weighting. \nPre-market engagement was undertaken under - https://www.find-tender.service.gov.uk/Notice/033149-2026?\nWe look forward to your organisation participating in this exercise.",
+                "status": "complete",
+                "procurementMethod": "selective",
+                "procurementMethodDetails": "Competitive flexible procedure",
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "complete",
+                        "description": null
+                    }
+                ]
+            },
+            "bids": {
+                "details": [
+                    {
+                        "id": "2",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-PPON-PNJD-4733-GTBJ",
+                                "name": "OCS Group UK Limited"
+                            }
+                        ],
+                        "relatedLots": [
+                            "1"
+                        ]
+                    }
+                ],
+                "statistics": [
+                    {
+                        "id": "1",
+                        "measure": "bids",
+                        "value": 9,
+                        "relatedLot": "1"
+                    },
+                    {
+                        "id": "2",
+                        "measure": "finalStageBids",
+                        "value": 1,
+                        "relatedLot": "1"
+                    },
+                    {
+                        "id": "3",
+                        "measure": "smeFinalStageBids",
+                        "value": 0,
+                        "relatedLot": "1"
+                    },
+                    {
+                        "id": "4",
+                        "measure": "vcseFinalStageBids",
+                        "value": 0,
+                        "relatedLot": "1"
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "title": "Building and Window Cleaning",
+                    "status": "pending",
+                    "date": "2026-12-04T00:00:00+00:00",
+                    "value": {
+                        "amountGross": 14125490.82,
+                        "currency": "GBP"
+                    },
+                    "mainProcurementCategory": "services",
+                    "aboveThreshold": true,
+                    "suppliers": [
+                        {
+                            "id": "GB-PPON-PNJD-4733-GTBJ",
+                            "name": "OCS Group UK Limited"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "90910000",
+                                    "description": "Cleaning services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "90911000",
+                                    "description": "Accommodation, building and window cleaning services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "90911100",
+                                    "description": "Accommodation cleaning services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "90911200",
+                                    "description": "Building-cleaning services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "90911300",
+                                    "description": "Window-cleaning services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "90919200",
+                                    "description": "Office cleaning services"
+                                }
+                            ],
+                            "deliveryAddresses": [
+                                {
+                                    "region": "UKG12",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKG1",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKG2",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKG22",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKG21",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "standstillPeriod": {
+                        "endDate": "2026-12-15T23:59:59+00:00"
+                    },
+                    "contractPeriod": {
+                        "startDate": "2027-04-01T00:00:00+01:00",
+                        "endDate": "2030-03-31T23:59:59+01:00",
+                        "maxExtentDate": "2034-03-31T23:59:59+01:00"
+                    },
+                    "hasRenewal": true,
+                    "renewal": {
+                        "description": "2x 12 months"
+                    },
+                    "hasOptions": true,
+                    "options": {
+                        "description": "variations are accepted under the contract via contract change control notices"
+                    },
+                    "relatedLots": [
+                        "1"
+                    ],
+                    "documents": [
+                        {
+                            "id": "114935-2026",
+                            "documentType": "awardNotice",
+                            "noticeType": "UK6",
+                            "description": "Contract award notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/114935-2026",
+                            "datePublished": "2026-12-04T09:12:42Z",
+                            "format": "text/html"
+                        }
+                    ],
+                    "assessmentSummariesDateSent": "2026-12-04T00:00:00+00:00",
+                    "milestones": [
+                        {
+                            "id": "1",
+                            "type": "futureSignatureDate",
+                            "dueDate": "2027-01-29T23:59:59+00:00",
+                            "status": "scheduled"
+                        }
+                    ]
+                }
+            ],
+            "language": "en"
+        },
+        {
+            "id": "114934-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-12-04T09:12:09Z",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-06ce14",
+            "parties": [
+                {
+                    "name": "Barnsley Metropolitan Borough Council",
+                    "id": "GB-PPON-PYHH-2597-YVZG",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PYHH-2597-YVZG"
+                    },
+                    "address": {
+                        "streetAddress": "Town Hall",
+                        "locality": "Barnsley, South Yorkshire",
+                        "postalCode": "S70 2TA",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKE31"
+                    },
+                    "contactPoint": {
+                        "name": "Katie Tomlinson",
+                        "email": "katietomlinson@barnsley.gov.uk",
+                        "telephone": "+44 0126000000"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.barnsley.gov.uk",
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "HALES GROUP LIMITED",
+                    "id": "GB-PPON-PYDT-3863-XXJM",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PYDT-3863-XXJM"
+                    },
+                    "address": {
+                        "streetAddress": "10 Flag Business Exchange",
+                        "locality": "Peterborough",
+                        "postalCode": "PE1 5TX",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKH11"
+                    },
+                    "contactPoint": {
+                        "email": "tenders@halesgroup.co.uk"
+                    },
+                    "roles": [
+                        "supplier",
+                        "tenderer"
+                    ],
+                    "details": {
+                        "scale": "sme",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PYHH-2597-YVZG",
+                "name": "Barnsley Metropolitan Borough Council"
+            },
+            "tender": {
+                "id": "P680",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "Provision of Care and Support in Extra Care Schemes",
+                "description": "Barnsley Metropolitan Borough Council (the Council) is seeking to appoint a single Provider to deliver person-centred care, support, wellbeing and emergency response services within two Extra Care Housing schemes located at Fitzwilliam Court, Hoyland and Westmeads, Royston. The Service is designed to support people aged 55 and over to maintain their independence, health and wellbeing whilst remaining within their own homes for as long as possible. The Service will operate across both schemes and will support residents through the delivery of planned care and support, wellbeing activities, safeguarding arrangements, risk management and partnership working with housing, health and social care services. The Provider will be expected to work collaboratively with residents, families, carers and partner organisations to ensure the delivery of coordinated, high-quality and outcomes-focused support. The Contract will commence on 1 April 2027 for an initial period of 36 months (3 years), with the option to extend for two further periods of 12 months. The services being procured fall within the above threshold Light Touch Regime as defined in the Procurement Act 2023 and associated regulations. This regime applies to certain social, health and related services and offers flexibility in the design of the procurement process. This procurement process will be conducted using the Open Procedure, a single-stage process under the Procurement Act 2023. All interested suppliers are invited to submit a full tender response. For further information, please download the tender documents pack. The deadline for submissions is at 12noon on 02/10/2026.",
+                "status": "complete",
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Open procedure",
+                "specialRegime": [
+                    "lightTouch"
+                ],
+                "lots": [
+                    {
+                        "id": "LOT-0000",
+                        "status": "complete",
+                        "description": null
+                    }
+                ]
+            },
+            "bids": {
+                "details": [
+                    {
+                        "id": "1",
+                        "status": "valid",
+                        "tenderers": [
+                            {
+                                "id": "GB-PPON-PYDT-3863-XXJM",
+                                "name": "HALES GROUP LIMITED"
+                            }
+                        ],
+                        "relatedLots": [
+                            "LOT-0000"
+                        ]
+                    }
+                ],
+                "statistics": [
+                    {
+                        "id": "1",
+                        "measure": "bids",
+                        "value": 6,
+                        "relatedLot": "LOT-0000"
+                    },
+                    {
+                        "id": "2",
+                        "measure": "finalStageBids",
+                        "value": 1,
+                        "relatedLot": "LOT-0000"
+                    },
+                    {
+                        "id": "3",
+                        "measure": "smeFinalStageBids",
+                        "value": 1,
+                        "relatedLot": "LOT-0000"
+                    },
+                    {
+                        "id": "4",
+                        "measure": "vcseFinalStageBids",
+                        "value": 0,
+                        "relatedLot": "LOT-0000"
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "title": "Provision of Care and Support in Extra Care Schemes",
+                    "status": "pending",
+                    "date": "2026-12-04T00:00:00Z",
+                    "value": {
+                        "amountGross": 3680476.80,
+                        "amount": 3680476.80,
+                        "currency": "GBP"
+                    },
+                    "mainProcurementCategory": "services",
+                    "aboveThreshold": true,
+                    "suppliers": [
+                        {
+                            "id": "GB-PPON-PYDT-3863-XXJM",
+                            "name": "HALES GROUP LIMITED"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "LOT-0000",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "85000000",
+                                    "description": "Health and social work services"
+                                }
+                            ],
+                            "deliveryAddresses": [
+                                {
+                                    "region": "UK",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                }
+                            ],
+                            "relatedLot": "LOT-0000"
+                        }
+                    ],
+                    "standstillPeriod": {
+                        "endDate": "2026-12-15T23:59:59Z"
+                    },
+                    "contractPeriod": {
+                        "startDate": "2027-04-01T00:00:00Z",
+                        "endDate": "2030-03-31T23:59:59+01:00",
+                        "maxExtentDate": "2032-03-31T23:59:59+01:00"
+                    },
+                    "hasRenewal": true,
+                    "renewal": {
+                        "description": "The Contract will commence on 1 April 2027 for an initial period of 36 months (3 years), with the option to extend for two further periods of 12 months. The maximum potential contract term is therefore 60 months (3 + 1 + 1 years) and will expire on 31 March 2032 should all extension options be exercised."
+                    },
+                    "relatedLots": [
+                        "LOT-0000"
+                    ],
+                    "documents": [
+                        {
+                            "id": "114934-2026",
+                            "documentType": "awardNotice",
+                            "noticeType": "UK6",
+                            "description": "Contract award notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/114934-2026",
+                            "datePublished": "2026-12-04T09:12:09Z",
+                            "format": "text/html"
+                        }
+                    ],
+                    "assessmentSummariesDateSent": "2026-12-04T00:00:00Z",
+                    "milestones": [
+                        {
+                            "id": "1",
+                            "type": "futureSignatureDate",
+                            "dueDate": "2026-12-18T23:59:59Z",
+                            "status": "scheduled"
+                        }
+                    ]
+                }
+            ],
+            "language": "en"
+        },
+        {
+            "buyerID": [],
+            "id": "114933-2026",
+            "tag": [
+                "tenderUpdate"
+            ],
+            "date": "2026-12-04T09:11:10Z",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-07b99b",
+            "parties": [
+                {
+                    "name": "Ashfield District Council",
+                    "id": "GB-PPON-PMGL-3337-TLYD",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PMGL-3337-TLYD"
+                    },
+                    "address": {
+                        "streetAddress": "Urban Road",
+                        "locality": "Kirkby in Ashfield",
+                        "postalCode": "NG17 8DA",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF15"
+                    },
+                    "contactPoint": {
+                        "email": "ashfieldnotices@ashfield.gov.uk"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "Nottinghamshire County Council",
+                    "id": "GB-PPON-PBCV-5152-BXBP",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PBCV-5152-BXBP"
+                    },
+                    "address": {
+                        "streetAddress": "County Hall, Loughborough Road",
+                        "locality": "Nottingham",
+                        "postalCode": "NG2 7QP",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF16"
+                    },
+                    "contactPoint": {
+                        "email": "corporate.procurement@nottscc.gov.uk"
+                    },
+                    "roles": [
+                        "procuringEntity",
+                        "processContactPoint"
+                    ],
+                    "roleDetails": "Procurement conducted on behalf of ADC"
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PMGL-3337-TLYD",
+                "name": "Ashfield District Council"
+            },
+            "tender": {
+                "id": "SEM6699",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "Operator-Sutton Lawn Cafe-ADC",
+                "description": "Ashfield District Council (the Council) is seeking to appoint an experienced and innovative operator to manage Sutton Lawn Café. The Council is looking for a partner who can deliver an attractive, sustainable and customer-focused business that complements the wider park and contributes positively to its continued success as a key community destination.\nThe contract will be a services concession for the operation of Sutton Lawn Café and associated public conveniences, with the concessionaire deriving income directly from customers and bearing the operating risk of the business, whilst also entering into a lease for the premises.\nThe contract is for 5 years.",
+                "status": "active",
+                "items": [
+                    {
+                        "id": "1",
+                        "additionalClassifications": [
+                            {
+                                "scheme": "CPV",
+                                "id": "55330000",
+                                "description": "Cafeteria services"
+                            }
+                        ],
+                        "deliveryAddresses": [
+                            {
+                                "region": "UKF15",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            },
+                            {
+                                "region": "UKF16",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "value": {
+                    "amountGross": 960000,
+                    "amount": 800000,
+                    "currency": "GBP"
+                },
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Below threshold - open competition",
+                "mainProcurementCategory": "services",
+                "specialRegime": [
+                    "concession"
+                ],
+                "aboveThreshold": false,
+                "submissionMethodDetails": "https://app.panacea-software.com/sourceeastmidlands/eRFX-Public/Open/OpenTenderOpportunities.aspx?NoticeId=82e93cb8-1ef3-477e-9b0a-dd92f6f9b1df",
+                "submissionTerms": {
+                    "electronicSubmissionPolicy": "allowed"
+                },
+                "tenderPeriod": {
+                    "endDate": "2026-12-15T12:00:00Z"
+                },
+                "enquiryPeriod": {
+                    "endDate": "2026-11-25T23:59:00Z"
+                },
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "active",
+                        "value": {
+                            "amountGross": 960000,
+                            "amount": 800000,
+                            "currency": "GBP"
+                        },
+                        "suitability": {
+                            "sme": true,
+                            "vcse": true
+                        },
+                        "contractPeriod": {
+                            "startDate": "2027-01-01T00:00:00Z",
+                            "endDate": "2032-12-31T23:59:59Z"
+                        },
+                        "description": null,
+                        "awardCriteria": {
+                            "description": "1. Understanding of Sutton Lawn & Business Vision\t30.00%\n2. Business Model & Implementation\t25.00%\n3. Marketing & Business Growth\t20.00%\n4.  Added Value\t15.00%\n5. Social Value\t10.00%"
+                        }
+                    }
+                ],
+                "amendments": [
+                    {
+                        "description": "Closing date extended to 15/12/26",
+                        "id": "114933-2026"
+                    }
+                ],
+                "documents": [
+                    {
+                        "id": "114933-2026",
+                        "documentType": "tenderNotice",
+                        "noticeType": "UK4",
+                        "description": "Tender notice on Find a Tender",
+                        "url": "https://www.find-tender.service.gov.uk/Notice/114933-2026",
+                        "datePublished": "2026-12-04T09:11:10Z",
+                        "format": "text/html"
+                    }
+                ]
+            },
+            "language": "en"
+        },
+        {
+            "ocid": "ocds-h6vhtk-07cac6",
+            "id": "114932-2026",
+            "tag": [
+                "planning"
+            ],
+            "date": "2026-12-04T09:10:53Z",
+            "initiationType": "tender",
+            "parties": [
+                {
+                    "name": "NHS England",
+                    "id": "GB-PPON-PDPT-3135-BWWY",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PDPT-3135-BWWY"
+                    },
+                    "address": {
+                        "streetAddress": "Wellington House, 133-135 Waterloo Rd",
+                        "locality": "London",
+                        "postalCode": "SE1 8UG",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKI45"
+                    },
+                    "contactPoint": {
+                        "name": "Trushal Patel",
+                        "email": "trushal.patel@nhs.net"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.england.nhs.uk/",
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthorityCentralGovernment",
+                                "description": "Public authority - central government"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PDPT-3135-BWWY",
+                "name": "NHS England"
+            },
+            "planning": {
+                "milestones": [
+                    {
+                        "id": "engagement",
+                        "type": "engagement",
+                        "description": "NHS England is advising suppliers of an upcoming tender for the NHS Branded Framework Agreement – Tranche A for London and South of England.\nPeriod of Framework Agreement (Lot 1): 1st September 2027 to 31st August 2029, with an option or option(s) to extend, at the Authority’s discretion, for a further 24 months.\nThere will be a separate Lot (lot 2) to provide framework agreement coverage to the North of England and Midlands & East regions for Omalizumab (Severe Asthma). The period of Framework Agreement (Lot 2): 1st September 2027 to 31st August 2028, with the option or option(s) to extend for a further 12 months.\nEight category areas are covered in Tranche A: ESA, GCSF, Insulin Analogues, MS Drugs, Parental Iron, Severe Asthma, Severe Asthma/Interleukin Inhibitor, and Teriparatide.\nThe purpose of this notice is to inform existing and potential new suppliers that, if NHS England believes it would be beneficial, a virtual 1:1 preliminary market meeting can be arranged.\nPlease contact Trushal.patel@nhs.net to register your interest. There will also be a 14-day window for queries to be raised via Atamis.",
+                        "dueDate": "2026-12-18T23:59:59Z",
+                        "status": "scheduled"
+                    }
+                ],
+                "documents": [
+                    {
+                        "id": "114932-2026",
+                        "documentType": "marketEngagementNotice",
+                        "noticeType": "UK2",
+                        "description": "Preliminary market engagement notice on Find a Tender",
+                        "url": "https://www.find-tender.service.gov.uk/Notice/114932-2026",
+                        "datePublished": "2026-12-04T09:10:53Z",
+                        "format": "text/html"
+                    }
+                ]
+            },
+            "tender": {
+                "id": "CM/PHR/26/5758",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "NHS Branded Medicines - Tranche A for London & SOFE and Omalizumab for NOFE & Midlands & East - 1 September 2027",
+                "description": "NHS Branded Medicines - Tranche A for London & SOFE and Omalizumab for NOFE & Midlands & East - 1 September 2027\nLot 1 - Tranche A for London and South of England - Period of Framework Agreement: 1st September 2027 to 31st August 2029 with an option or option(s) to extend for a further 24 months. \nLot 2 - Omalizumab for North of England and Midlands & East - Period of Framework Agreement: 1st September 2027 to 31st August 2028 with an option or option(s) to extend for a further 12 months.",
+                "items": [
+                    {
+                        "id": "1",
+                        "additionalClassifications": [
+                            {
+                                "scheme": "CPV",
+                                "id": "33600000",
+                                "description": "Pharmaceutical products"
+                            }
+                        ],
+                        "deliveryAddresses": [
+                            {
+                                "region": "UKI",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            },
+                            {
+                                "region": "UKJ",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            },
+                            {
+                                "region": "UKK",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            },
+                            {
+                                "region": "UKC",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            },
+                            {
+                                "region": "UKD",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            },
+                            {
+                                "region": "UKF",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            },
+                            {
+                                "region": "UKG",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            },
+                            {
+                                "region": "UKH",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            },
+                            {
+                                "region": "UKE",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "value": {
+                    "amountGross": 800358154.00,
+                    "amount": 666965128.00,
+                    "currency": "GBP"
+                },
+                "mainProcurementCategory": "goods",
+                "aboveThreshold": true,
+                "techniques": {
+                    "hasFrameworkAgreement": true
+                },
+                "lots": [
+                    {
+                        "id": "1",
+                        "suitability": {
+                            "sme": true
+                        },
+                        "contractPeriod": {
+                            "startDate": "2027-09-01T00:00:00+01:00",
+                            "endDate": "2029-08-31T23:59:59+01:00",
+                            "maxExtentDate": "2031-08-31T23:59:59+01:00"
+                        },
+                        "hasRenewal": true,
+                        "status": "planning"
+                    }
+                ],
+                "communication": {
+                    "futureNoticeDate": "2027-02-15T23:59:59Z"
+                },
+                "status": "planning"
+            },
+            "language": "en"
+        },
+        {
+            "ocid": "ocds-h6vhtk-07cac5",
+            "id": "114931-2026",
+            "date": "2026-12-04T09:08:55Z",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "initiationType": "tender",
+            "tender": {
+                "id": "DPS00036",
+                "legalBasis": {
+                    "id": "32014L0024",
+                    "scheme": "CELEX"
+                },
+                "title": "Richmond Cobbles 2025",
+                "status": "complete",
+                "classification": {
+                    "scheme": "CPV",
+                    "id": "45233100",
+                    "description": "Construction work for highways, roads"
+                },
+                "mainProcurementCategory": "works",
+                "description": "NY Highways Ltd (NYH) is establishing a contract with a single supplier for the provision of Cobbling at Richmond Marketplace.",
+                "lots": [
+                    {
+                        "id": "1",
+                        "description": "Richmond Cobbles 2025.\nThis opportunity was available to suppliers registered on NYH's DPS (https://www.constructionline.co.uk/products-services/dps-for-suppliers/ny-highways/).",
+                        "awardCriteria": {
+                            "criteria": [
+                                {
+                                    "type": "price"
+                                }
+                            ]
+                        },
+                        "hasOptions": false,
+                        "status": "cancelled"
+                    }
+                ],
+                "items": [
+                    {
+                        "id": "1",
+                        "deliveryAddresses": [
+                            {
+                                "region": "UKE"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "procurementMethod": "limited",
+                "procurementMethodDetails": "Award procedure without prior publication of a call for competition",
+                "coveredBy": [
+                    "GPA"
+                ],
+                "procurementMethodRationaleClassifications": [
+                    {
+                        "scheme": "TED_PT_AWARD_CONTRACT_WITHOUT_CALL",
+                        "id": "D_OUTSIDE_SCOPE",
+                        "description": "The procurement falls outside the scope of application of the directive"
+                    }
+                ],
+                "procurementMethodRationale": "The contract was awarded without prior publication of a call for competition as it was a call off from a dynamic purchasing system established in compliance with the Public Contracts Regulations 2015."
+            },
+            "awards": [
+                {
+                    "id": "114931-2026-1",
+                    "relatedLots": [
+                        "1"
+                    ],
+                    "status": "active",
+                    "suppliers": [
+                        {
+                            "id": "GB-COH-10940858",
+                            "name": "L & M Race Paving Limited"
+                        }
+                    ]
+                }
+            ],
+            "parties": [
+                {
+                    "name": "NY HIGHWAYS LIMITED",
+                    "id": "GB-COH-12220433",
+                    "identifier": {
+                        "legalName": "NY HIGHWAYS LIMITED",
+                        "id": "12220433",
+                        "scheme": "GB-COH"
+                    },
+                    "address": {
+                        "streetAddress": "County Hall",
+                        "locality": "Northallerton",
+                        "region": "UKE22",
+                        "postalCode": "DL78AD",
+                        "countryName": "United Kingdom"
+                    },
+                    "contactPoint": {
+                        "email": "NYHCommercial@nyhighways.co.uk"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://nyhighways.co.uk/",
+                        "classifications": [
+                            {
+                                "scheme": "TED_CA_TYPE",
+                                "id": "BODY_PUBLIC",
+                                "description": "Body governed by public law"
+                            },
+                            {
+                                "scheme": "COFOG",
+                                "description": "Highways Maintenance"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "L & M Race Paving Limited",
+                    "id": "GB-COH-10940858",
+                    "identifier": {
+                        "legalName": "L & M Race Paving Limited",
+                        "id": "10940858",
+                        "scheme": "GB-COH"
+                    },
+                    "address": {
+                        "locality": "Darlington",
+                        "region": "UKC1",
+                        "countryName": "United Kingdom"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "sme"
+                    }
+                },
+                {
+                    "name": "The High Court of Justice",
+                    "id": "GB-FTS-3850",
+                    "identifier": {
+                        "legalName": "The High Court of Justice"
+                    },
+                    "address": {
+                        "locality": "London",
+                        "countryName": "United Kingdom"
+                    },
+                    "roles": [
+                        "reviewBody"
+                    ]
+                }
+            ],
+            "buyer": {
+                "id": "GB-COH-12220433",
+                "name": "NY HIGHWAYS LIMITED"
+            },
+            "contracts": [
+                {
+                    "id": "114931-2026-1",
+                    "awardID": "114931-2026-1",
+                    "status": "active",
+                    "value": {
+                        "amount": 29280,
+                        "currency": "GBP"
+                    },
+                    "dateSigned": "2025-07-15T00:00:00+01:00"
+                }
+            ],
+            "bids": {
+                "statistics": [
+                    {
+                        "id": "1",
+                        "measure": "bids",
+                        "relatedLot": "1",
+                        "value": 3
+                    }
+                ]
+            },
+            "language": "en"
+        },
+        {
+            "ocid": "ocds-h6vhtk-07cac4",
+            "buyerID": [],
+            "id": "114930-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-12-04T09:06:53Z",
+            "initiationType": "tender",
+            "parties": [
+                {
+                    "name": "UNIVERSITY HOSPITALS OF DERBY AND BURTON NHS FOUNDATION TRUST",
+                    "id": "GB-NHS-RTG",
+                    "identifier": {
+                        "scheme": "GB-NHS",
+                        "id": "RTG"
+                    },
+                    "additionalIdentifiers": [
+                        {
+                            "scheme": "GB-PPON",
+                            "id": "PQZD-7532-NDHL"
+                        }
+                    ],
+                    "address": {
+                        "streetAddress": "Royal Derby Hospital, Uttoxeter Road",
+                        "locality": "Derby",
+                        "postalCode": "DE22 3NE",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF11"
+                    },
+                    "contactPoint": {
+                        "email": "uhdb.procurementhelpdesk@nhs.net"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthorityCentralGovernment",
+                                "description": "Public authority - central government"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "COHORT SOFTWARE LTD",
+                    "id": "GB-COH-07946943",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "07946943"
+                    },
+                    "additionalIdentifiers": [
+                        {
+                            "scheme": "GB-PPON",
+                            "id": "PLVJ-3595-XGXQ"
+                        }
+                    ],
+                    "address": {
+                        "streetAddress": "Lloyds Avenue House, 6 Lloyd's Avenue",
+                        "locality": "London",
+                        "postalCode": "EC3N 3AX",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKI31"
+                    },
+                    "contactPoint": {
+                        "email": "tjeerd.hendelblackford@cority.com"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "url": "http://www.cority.com",
+                        "scale": "large",
+                        "vcse": false
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-NHS-RTG",
+                "name": "UNIVERSITY HOSPITALS OF DERBY AND BURTON NHS FOUNDATION TRUST"
+            },
+            "tender": {
+                "id": "ocds-h6vhtk-07cac4",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "Occupational Health Management Platform",
+                "description": "Renewal of Cority/Cohort Software Occupational Health Management Platform - 01.10.2026 - 30.09.2027",
+                "status": "complete",
+                "procurementMethodDetails": "Below threshold - unknown",
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "complete",
+                        "description": null
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "status": "active",
+                    "mainProcurementCategory": "goods",
+                    "suppliers": [
+                        {
+                            "id": "GB-COH-07946943",
+                            "name": "COHORT SOFTWARE LTD"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "48000000",
+                                    "description": "Software package and information systems"
+                                }
+                            ],
+                            "deliveryAddresses": [
+                                {
+                                    "region": "UKF1",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "relatedLots": [
+                        "1"
+                    ]
+                }
+            ],
+            "contracts": [
+                {
+                    "id": "1",
+                    "awardID": "1",
+                    "title": "Occupational Health Management Platform",
+                    "status": "active",
+                    "period": {
+                        "startDate": "2026-10-01T00:00:00+01:00",
+                        "endDate": "2027-09-30T23:59:59+01:00"
+                    },
+                    "value": {
+                        "amountGross": 57532.88,
+                        "amount": 47944.07,
+                        "currency": "GBP"
+                    },
+                    "aboveThreshold": false,
+                    "dateSigned": "2026-09-11T00:00:00+01:00",
+                    "statusDetails": null,
+                    "documents": [
+                        {
+                            "id": "114930-2026",
+                            "documentType": "contractNotice",
+                            "noticeType": "UK7",
+                            "description": "Contract details notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/114930-2026",
+                            "datePublished": "2026-12-04T09:06:53Z",
+                            "format": "text/html"
+                        }
+                    ]
+                }
+            ],
+            "language": "en"
+        },
+        {
+            "buyerID": [],
+            "id": "114929-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-12-04T09:04:10Z",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-07cac0",
+            "parties": [
+                {
+                    "name": "Isle of Wight Council",
+                    "id": "GB-PPON-PGYX-7387-YJXG",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PGYX-7387-YJXG"
+                    },
+                    "address": {
+                        "streetAddress": "County Hall",
+                        "locality": "Newport",
+                        "postalCode": "PO30 1UD",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKJ34"
+                    },
+                    "contactPoint": {
+                        "name": "Steve Sandercock",
+                        "email": "procurement@iow.gov.uk"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "WSP UK Limited",
+                    "id": "GB-PPON-PXHY-9498-VZNJ",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PXHY-9498-VZNJ"
+                    },
+                    "address": {
+                        "streetAddress": "WSP House, 70 Chancery Lane",
+                        "locality": "London",
+                        "postalCode": "WC2A 1AF",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKI31"
+                    },
+                    "contactPoint": {
+                        "email": "UKProposalsNational@wsp.com"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "large",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PGYX-7387-YJXG",
+                "name": "Isle of Wight Council"
+            },
+            "tender": {
+                "id": "DN826708",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "Waste Facility Technical Inspection & Audit(including option of additional technical support)",
+                "description": "Provision of technical waste management services to undertake a Waste\nFacility Technical Inspection and Audit, including the provision of additional specialist technical support where required.\nThe contract was originally awarded in November2025 following a below\nthreshold direct award due to the supplier's intimate knowledge of the original waste collection and disposal contract for an estimated contract value of £150,000.\nThe contract documentation / specification made provision for further\nProcurement Support within the scope, as is the requirement in addition to advise on medium/long-term re-procurement or alternative delivery options for MT and ERF operations.\nFollowing the need to undertake an unplanned reprocurement exercise, further scoping of the technical support requirements has been completed which increases the estimated contract value to£270,000.\nThe revised value brings the contract within the scope of the Procurement Act 2023 provisions relating to convertible contracts. This Direct Award Notice is therefore published in accordance with the requirements applicable to that contract.",
+                "status": "complete",
+                "procurementMethod": "direct",
+                "procurementMethodDetails": "Direct award",
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "complete",
+                        "description": null
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "title": "Waste Facility Technical Inspection & Audit(including option of additional technical support)",
+                    "status": "pending",
+                    "date": "2026-08-01T00:00:00+01:00",
+                    "value": {
+                        "amountGross": 324000,
+                        "amount": 270000,
+                        "currency": "GBP"
+                    },
+                    "mainProcurementCategory": "services",
+                    "aboveThreshold": true,
+                    "suppliers": [
+                        {
+                            "id": "GB-PPON-PXHY-9498-VZNJ",
+                            "name": "WSP UK Limited"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "71311300",
+                                    "description": "Infrastructure works consultancy services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "71313450",
+                                    "description": "Environmental monitoring for construction"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "71336000",
+                                    "description": "Engineering support services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "71630000",
+                                    "description": "Technical inspection and testing services"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "71800000",
+                                    "description": "Consulting services for water-supply and waste consultancy"
+                                },
+                                {
+                                    "scheme": "CPV",
+                                    "id": "79723000",
+                                    "description": "Waste analysis services"
+                                }
+                            ],
+                            "deliveryAddresses": [
+                                {
+                                    "region": "UKJ34",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "standstillPeriod": {
+                        "endDate": "2026-12-15T23:59:59+00:00"
+                    },
+                    "contractPeriod": {
+                        "startDate": "2026-12-16T00:00:00Z",
+                        "endDate": "2028-06-30T23:59:59+01:00",
+                        "maxExtentDate": "2028-07-31T23:59:59+01:00"
+                    },
+                    "hasRenewal": true,
+                    "renewal": {
+                        "description": "Term depending on timescales to conclude reprocurement of the household\nwaste collection and disposal services."
+                    },
+                    "hasOptions": true,
+                    "options": {
+                        "description": "The right to additional purchases while the contract is valid."
+                    },
+                    "relatedLots": [
+                        "1"
+                    ],
+                    "documents": [
+                        {
+                            "id": "114929-2026",
+                            "documentType": "awardNotice",
+                            "noticeType": "UK6",
+                            "description": "Contract award notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/114929-2026",
+                            "datePublished": "2026-12-04T09:04:10Z",
+                            "format": "text/html"
+                        }
+                    ],
+                    "milestones": [
+                        {
+                            "id": "1",
+                            "type": "futureSignatureDate",
+                            "dueDate": "2026-12-16T23:59:59Z",
+                            "status": "scheduled"
+                        }
+                    ]
+                }
+            ],
+            "language": "en"
+        },
+        {
+            "ocid": "ocds-h6vhtk-07cac3",
+            "id": "114928-2026",
+            "date": "2026-12-04T09:01:31Z",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "initiationType": "tender",
+            "tender": {
+                "id": "DPS00011",
+                "legalBasis": {
+                    "id": "32014L0024",
+                    "scheme": "CELEX"
+                },
+                "title": "Area 4 North Grimston Cattle Grid",
+                "status": "complete",
+                "classification": {
+                    "scheme": "CPV",
+                    "id": "45233100",
+                    "description": "Construction work for highways, roads"
+                },
+                "mainProcurementCategory": "works",
+                "description": "NY Highways Ltd (NYH) is establishing a contract with a single supplier for the provision of Area 4 North Grimston Cattle Grid.",
+                "lots": [
+                    {
+                        "id": "1",
+                        "description": "Area 4 North Grimston Cattle Grid.\nThis opportunity was available to suppliers registered on NYH's DPS (https://www.constructionline.co.uk/products-services/dps-for-suppliers/ny-highways/).",
+                        "awardCriteria": {
+                            "criteria": [
+                                {
+                                    "type": "price"
+                                }
+                            ]
+                        },
+                        "hasOptions": false,
+                        "status": "cancelled"
+                    }
+                ],
+                "items": [
+                    {
+                        "id": "1",
+                        "deliveryAddresses": [
+                            {
+                                "region": "UKE"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "procurementMethod": "limited",
+                "procurementMethodDetails": "Award procedure without prior publication of a call for competition",
+                "coveredBy": [
+                    "GPA"
+                ],
+                "procurementMethodRationaleClassifications": [
+                    {
+                        "scheme": "TED_PT_AWARD_CONTRACT_WITHOUT_CALL",
+                        "id": "D_OUTSIDE_SCOPE",
+                        "description": "The procurement falls outside the scope of application of the directive"
+                    }
+                ],
+                "procurementMethodRationale": "The contract was awarded without prior publication of a call for competition as it was a call off from a dynamic purchasing system established in compliance with the Public Contracts Regulations 2015."
+            },
+            "awards": [
+                {
+                    "id": "114928-2026-1",
+                    "relatedLots": [
+                        "1"
+                    ],
+                    "status": "active",
+                    "suppliers": [
+                        {
+                            "id": "GB-COH-14101742",
+                            "name": "Vertex Construction & Civil Engineering Ltd"
+                        }
+                    ]
+                }
+            ],
+            "parties": [
+                {
+                    "name": "NY HIGHWAYS LIMITED",
+                    "id": "GB-COH-12220433",
+                    "identifier": {
+                        "legalName": "NY HIGHWAYS LIMITED",
+                        "id": "12220433",
+                        "scheme": "GB-COH"
+                    },
+                    "address": {
+                        "streetAddress": "County Hall",
+                        "locality": "Northallerton",
+                        "region": "UKE22",
+                        "postalCode": "DL78AD",
+                        "countryName": "United Kingdom"
+                    },
+                    "contactPoint": {
+                        "email": "NYHCommercial@nyhighways.co.uk"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://nyhighways.co.uk/",
+                        "classifications": [
+                            {
+                                "scheme": "TED_CA_TYPE",
+                                "id": "BODY_PUBLIC",
+                                "description": "Body governed by public law"
+                            },
+                            {
+                                "scheme": "COFOG",
+                                "description": "Highways Maintenance"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "Vertex Construction & Civil Engineering Ltd",
+                    "id": "GB-COH-14101742",
+                    "identifier": {
+                        "legalName": "Vertex Construction & Civil Engineering Ltd",
+                        "id": "14101742",
+                        "scheme": "GB-COH"
+                    },
+                    "address": {
+                        "locality": "Middlesbrough",
+                        "region": "UKE",
+                        "countryName": "United Kingdom"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "sme"
+                    }
+                },
+                {
+                    "name": "The High Court of Justice",
+                    "id": "GB-FTS-3850",
+                    "identifier": {
+                        "legalName": "The High Court of Justice"
+                    },
+                    "address": {
+                        "locality": "London",
+                        "countryName": "United Kingdom"
+                    },
+                    "roles": [
+                        "reviewBody"
+                    ]
+                }
+            ],
+            "buyer": {
+                "id": "GB-COH-12220433",
+                "name": "NY HIGHWAYS LIMITED"
+            },
+            "contracts": [
+                {
+                    "id": "114928-2026-1",
+                    "awardID": "114928-2026-1",
+                    "status": "active",
+                    "value": {
+                        "amount": 33715.2,
+                        "currency": "GBP"
+                    },
+                    "dateSigned": "2025-10-07T00:00:00+01:00"
+                }
+            ],
+            "bids": {
+                "statistics": [
+                    {
+                        "id": "1",
+                        "measure": "bids",
+                        "relatedLot": "1",
+                        "value": 3
+                    }
+                ]
+            },
+            "language": "en"
+        },
+        {
+            "buyerID": [],
+            "id": "114927-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-12-04T09:00:47Z",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-06ad21",
+            "parties": [
+                {
+                    "name": "Central Learning Partnership Trust",
+                    "id": "GB-PPON-PPJX-5788-BMPX",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PPJX-5788-BMPX"
+                    },
+                    "address": {
+                        "streetAddress": "Heath Park School, Prestwood Road",
+                        "locality": "Wolverhampton",
+                        "postalCode": "WV11 1RD",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKG39"
+                    },
+                    "contactPoint": {
+                        "email": "operations@invictuspartnership.com",
+                        "telephone": "+442081332224"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "Invictus Partnership Limited",
+                    "id": "GB-PPON-PGGP-8622-HHRX",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PGGP-8622-HHRX"
+                    },
+                    "address": {
+                        "streetAddress": "71-75 Shelton Street, Covent Garden",
+                        "locality": "London",
+                        "postalCode": "WC2H 9JQ",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKI31"
+                    },
+                    "contactPoint": {
+                        "email": "operations@invictuspartnership.com",
+                        "telephone": "+442081332224"
+                    },
+                    "roles": [
+                        "procuringEntity"
+                    ],
+                    "roleDetails": "Procurement Consultancy"
+                },
+                {
+                    "name": "Premier Support Services Group",
+                    "id": "GB-PPON-PWNM-9947-BWXZ",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PWNM-9947-BWXZ"
+                    },
+                    "address": {
+                        "streetAddress": "3/4 Western Court, Bromley Street, Digbeth",
+                        "locality": "Birmingham",
+                        "postalCode": "B9 4AN",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKG31"
+                    },
+                    "contactPoint": {
+                        "name": "Elaine Shears",
+                        "email": "e.shears@premiersupportservices.co.uk"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "large",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PPJX-5788-BMPX",
+                "name": "Central Learning Partnership Trust"
+            },
+            "tender": {
+                "id": "ocds-h6vhtk-06ad21",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "Central Learning Partnership Trust - Cleaning Services Tender",
+                "description": "Central Learning Partnership Trust are a dynamic and thriving Multi-Academy Trust, proudly encompassing sixteen Schools across all phases, both mainstream and special, located in the vibrant communities of Wolverhampton, Rotherham, and Worcestershire.\nCentral Learning Partnership Trust are seeking Cleaning services providers to Tender for the provision of a full daily Cleaning service within two of their Schools, during term time, and periodic Cleaning services outside of term time.\nThe contract will be for three years in duration, with the option to extend for a further one period of up to two years and with a commencement date of 15 February 2027. \nFull details will be included in the Invitation to Tender.\nTUPE regulations apply to this contract, which involves the transfer of existing Cleaning Staff, of which some may be members of the Local Government Pension Scheme, requiring arrangements to be made for 'Admitted Body' status with the relevant pension fund.",
+                "status": "complete",
+                "procurementMethod": "selective",
+                "procurementMethodDetails": "Competitive flexible procedure",
+                "coveredBy": [
+                    "GPA",
+                    "CPTPP"
+                ],
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "complete",
+                        "description": null
+                    }
+                ],
+                "documents": [
+                    {
+                        "id": "conflictOfInterest",
+                        "documentType": "conflictOfInterest",
+                        "description": "Not published"
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "status": "active",
+                    "mainProcurementCategory": "services",
+                    "suppliers": [
+                        {
+                            "id": "GB-PPON-PWNM-9947-BWXZ",
+                            "name": "Premier Support Services Group"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "90919300",
+                                    "description": "School cleaning services"
+                                }
+                            ],
+                            "deliveryAddresses": [
+                                {
+                                    "region": "UKG39",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "relatedLots": [
+                        "1"
+                    ]
+                }
+            ],
+            "contracts": [
+                {
+                    "id": "1",
+                    "awardID": "1",
+                    "status": "active",
+                    "period": {
+                        "startDate": "2027-02-15T00:00:00+00:00",
+                        "endDate": "2030-02-14T23:59:59+00:00",
+                        "maxExtentDate": "2032-02-14T23:59:59+00:00"
+                    },
+                    "hasRenewal": true,
+                    "renewal": {
+                        "description": "In agreement with the client an option to extend for a further one period of up to two years."
+                    },
+                    "value": {
+                        "amountGross": 329460.00,
+                        "amount": 329460.00,
+                        "currency": "GBP"
+                    },
+                    "aboveThreshold": true,
+                    "dateSigned": "2026-11-29T00:00:00+00:00",
+                    "statusDetails": null,
+                    "documents": [
+                        {
+                            "id": "114927-2026",
+                            "documentType": "contractNotice",
+                            "noticeType": "UK7",
+                            "description": "Contract details notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/114927-2026",
+                            "datePublished": "2026-12-04T09:00:47Z",
+                            "format": "text/html"
+                        }
+                    ]
+                }
+            ],
+            "language": "en"
+        }
+    ],
+    "links": {
+        "next": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages?limit=15&updatedTo=2026-12-04T09:28:06&cursor=dXBkYXRlZFRvPTIwMjYtMTItMDRUMDk6Mjg6MDZ8bmV4dEN1cnNvcj03NjY4NzE="
+    }
+}

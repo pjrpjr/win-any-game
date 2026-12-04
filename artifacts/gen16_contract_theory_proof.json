@@ -1,0 +1,398 @@
+{
+  "external_provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+  "generated_at_utc": "2026-12-04T10:31:28.204192+00:00",
+  "live_provenance_depth": {
+    "audited_sec_edgar_companies": 23,
+    "combined_sec_annual_revenue_billions_usd": 3036.06,
+    "new_gen16_sec_companies": [
+      {
+        "cik": "0000723125",
+        "company": "micron",
+        "fiscal_end": "2026-09-03",
+        "gross_margin_ratio": 0.8072,
+        "revenue_billions_usd": 133.19
+      },
+      {
+        "cik": "0001467373",
+        "company": "accenture",
+        "fiscal_end": "2026-08-31",
+        "gross_margin_ratio": 0.3205,
+        "revenue_billions_usd": 74.18
+      }
+    ],
+    "total_live_http_200_endpoints": 48,
+    "worldbank_sgp_cpi_latest": {
+      "pct": 0.903,
+      "year": "2025"
+    },
+    "worldbank_sgp_gdp_latest": {
+      "pct": 5.0259,
+      "year": "2025"
+    }
+  },
+  "moral_hazard_benchmarks": {
+    "cloud_sla_moral_hazard_contract": {
+      "agency_cost_vs_first_best": 0.4264705882,
+      "certified": true,
+      "drtc_bound_verified": true,
+      "drtc_linear_approx_bound_n": 4,
+      "first_best_action": "ZeroDowntime_SRE",
+      "first_best_welfare": 42.353798,
+      "hierarchy_verified": true,
+      "metadata": {
+        "calibration_sources": {
+          "accenture_gm": 0.3205,
+          "manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+          "micron_gm": 0.8072,
+          "microsoft_gm": 0.6794,
+          "ops_cost_scale": 0.5,
+          "saas_mean_gm": 0.7769
+        },
+        "category": "live_calibrated_cloud_sla_moral_hazard"
+      },
+      "nonlinear_lift_vs_linear_pct": 24.0639,
+      "num_actions": 4,
+      "num_outcomes": 4,
+      "opt_to_linear_ratio": 1.2406389766,
+      "optimal_general_contract": {
+        "agent_ic_regret": 6.661338147750939e-16,
+        "agent_ir_violation": 0.0,
+        "agent_utility": 0.4264705882,
+        "contract_class": "optimal_general_ll",
+        "expected_payment": 14.9264705882,
+        "expected_reward": 56.853798,
+        "implemented_action": "ZeroDowntime_SRE",
+        "implemented_action_idx": 3,
+        "limited_liability_violation": 0.0,
+        "lp_primal_dual_gap": 1.7763568394002505e-15,
+        "principal_profit": 41.9273274118,
+        "transfers": {
+          "Compliant_99_95": 0.0,
+          "Degraded_99_9": 0.0,
+          "FiveNines_99_999": 21.3235294118,
+          "Major_Outage_99": 0.0
+        }
+      },
+      "optimal_linear_contract": {
+        "agent_ic_regret": 0.0,
+        "agent_ir_violation": 0.0,
+        "agent_utility": 8.5588518462,
+        "contract_class": "optimal_linear",
+        "expected_payment": 23.0588518462,
+        "expected_reward": 56.853798,
+        "implemented_action": "ZeroDowntime_SRE",
+        "implemented_action_idx": 3,
+        "limited_liability_violation": 0.0,
+        "linear_share_alpha": 0.4055815558,
+        "lp_primal_dual_gap": 0.0,
+        "principal_profit": 33.7949461538,
+        "transfers": {
+          "Compliant_99_95": 15.1246229138,
+          "Degraded_99_9": 6.3019262141,
+          "FiveNines_99_999": 27.3054943375,
+          "Major_Outage_99": 0.0
+        }
+      },
+      "optimal_monotone_contract": {
+        "agent_ic_regret": 6.661338147750939e-16,
+        "agent_ir_violation": 0.0,
+        "agent_utility": 0.4264705882,
+        "contract_class": "optimal_monotone_ll",
+        "expected_payment": 14.9264705882,
+        "expected_reward": 56.853798,
+        "implemented_action": "ZeroDowntime_SRE",
+        "implemented_action_idx": 3,
+        "limited_liability_violation": 0.0,
+        "lp_primal_dual_gap": 1.7763568394002505e-15,
+        "principal_profit": 41.9273274118,
+        "transfers": {
+          "Compliant_99_95": 0.0,
+          "Degraded_99_9": 0.0,
+          "FiveNines_99_999": 21.3235294118,
+          "Major_Outage_99": 0.0
+        }
+      },
+      "problem_name": "cloud_sla_moral_hazard_contract"
+    },
+    "drtc_linear_vs_optimal_contract_canonical": {
+      "agency_cost_vs_first_best": 0.4285714286,
+      "certified": true,
+      "drtc_bound_verified": true,
+      "drtc_linear_approx_bound_n": 3,
+      "first_best_action": "Diligent_Craft",
+      "first_best_welfare": 7.22,
+      "hierarchy_verified": true,
+      "metadata": {
+        "analytical_first_best": 7.22,
+        "analytical_optimal_general": 6.791428571428571,
+        "category": "canonical_moral_hazard",
+        "reference": "Holmstr\u00f6m (1979); Grossman & Hart (1983); D\u00fctting\u2013Roughgarden\u2013Talgam-Cohen (2019)"
+      },
+      "nonlinear_lift_vs_linear_pct": 11.6664,
+      "num_actions": 3,
+      "num_outcomes": 3,
+      "opt_to_linear_ratio": 1.1166642948,
+      "optimal_general_contract": {
+        "agent_ic_regret": 0.0,
+        "agent_ir_violation": 0.0,
+        "agent_utility": 0.4285714286,
+        "contract_class": "optimal_general_ll",
+        "expected_payment": 2.2285714286,
+        "expected_reward": 9.02,
+        "implemented_action": "Diligent_Craft",
+        "implemented_action_idx": 2,
+        "limited_liability_violation": 0.0,
+        "lp_primal_dual_gap": 0.0,
+        "principal_profit": 6.7914285714,
+        "transfers": {
+          "Failure": 0.0,
+          "Target_Precision": 2.8571428571,
+          "Windfall_Lucky": 0.0
+        }
+      },
+      "optimal_linear_contract": {
+        "agent_ic_regret": 0.0,
+        "agent_ir_violation": 0.0,
+        "agent_utility": 1.1381107492,
+        "contract_class": "optimal_linear",
+        "expected_payment": 2.9381107492,
+        "expected_reward": 9.02,
+        "implemented_action": "Diligent_Craft",
+        "implemented_action_idx": 2,
+        "limited_liability_violation": 0.0,
+        "linear_share_alpha": 0.325732899,
+        "lp_primal_dual_gap": 0.0,
+        "principal_profit": 6.0818892508,
+        "transfers": {
+          "Failure": 0.0,
+          "Target_Precision": 2.9315960912,
+          "Windfall_Lucky": 3.2573289902
+        }
+      },
+      "optimal_monotone_contract": {
+        "agent_ic_regret": 2.220446049250313e-16,
+        "agent_ir_violation": 0.0,
+        "agent_utility": 0.7789473684,
+        "contract_class": "optimal_monotone_ll",
+        "expected_payment": 2.5789473684,
+        "expected_reward": 9.02,
+        "implemented_action": "Diligent_Craft",
+        "implemented_action_idx": 2,
+        "limited_liability_violation": 0.0,
+        "lp_primal_dual_gap": 0.0,
+        "principal_profit": 6.4410526316,
+        "transfers": {
+          "Failure": 0.0,
+          "Target_Precision": 2.6315789474,
+          "Windfall_Lucky": 2.6315789474
+        }
+      },
+      "problem_name": "drtc_linear_vs_optimal_contract_canonical"
+    }
+  },
+  "nonlinear_screening_benchmarks": {
+    "enterprise_ai_saas_tiered_screening_menu": {
+      "certified": true,
+      "downward_distortion_below_top_verified": true,
+      "first_best_profit": 337.9291373177,
+      "first_best_quantities": {
+        "Enterprise": 23.4589217215,
+        "Global_Hyperscale": 34.3030813978,
+        "Growth": 9.0000421532,
+        "MidMarket": 15.3258019643,
+        "Starter": 4.4816422881
+      },
+      "independent_qp_profit_diff": 9.094947017729282e-13,
+      "independent_qp_quantity_diff": 2.842170943040401e-14,
+      "information_rent_cost_vs_fb": 137.0243090018,
+      "ironed_virtual_valuations": {
+        "Enterprise": 41.8041,
+        "Global_Hyperscale": 83.6082,
+        "Growth": -2.1438,
+        "MidMarket": 15.7861636364,
+        "Starter": -21.0807
+      },
+      "ironing_was_active": false,
+      "max_global_ic_regret": 0.0,
+      "max_ir_violation": 0.0,
+      "menu_lift_vs_posted_price_pct": 18.3754,
+      "metadata": {
+        "calibration_sources": {
+          "accenture_gm": 0.3205,
+          "growth_multiplier": 1.0719,
+          "manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+          "micron_gm": 0.8072,
+          "saas_mean_gm": 0.7769,
+          "sgp_gdp_pct": 5.0259,
+          "us_gdp_pct": 2.1614
+        },
+        "category": "live_calibrated_saas_screening_menu"
+      },
+      "no_distortion_at_top_err": 0.0,
+      "no_distortion_at_top_verified": true,
+      "num_types": 5,
+      "problem_name": "enterprise_ai_saas_tiered_screening_menu",
+      "profit_hierarchy_verified": true,
+      "raw_virtual_valuations": {
+        "Enterprise": 41.8041,
+        "Global_Hyperscale": 83.6082,
+        "Growth": -2.1438,
+        "MidMarket": 15.7861636364,
+        "Starter": -21.0807
+      },
+      "second_best_information_rents": {
+        "Enterprise": 110.245769183,
+        "Global_Hyperscale": 539.3827844677,
+        "Growth": 0.0,
+        "MidMarket": 0.0,
+        "Starter": 0.0
+      },
+      "second_best_profit": 200.9048283159,
+      "second_best_quantities": {
+        "Enterprise": 16.6813219239,
+        "Global_Hyperscale": 34.3030813978,
+        "Growth": 0.0,
+        "MidMarket": 5.7139331604,
+        "Starter": 0.0
+      },
+      "second_best_transfers": {
+        "Enterprise": 855.3125152077,
+        "Global_Hyperscale": 2328.6361056558,
+        "Growth": 0.0,
+        "MidMarket": 220.4915383659,
+        "Starter": 0.0
+      },
+      "single_tier_posted_price": 1357.863382439,
+      "single_tier_posted_profit": 169.7184486502,
+      "single_tier_posted_quantity": 23.4589217215,
+      "strict_downward_distortion_below_top": true,
+      "zero_rent_at_bottom_err": 0.0,
+      "zero_rent_at_bottom_verified": true
+    },
+    "mussa_rosen_irregular_ironed_screening_canonical": {
+      "certified": true,
+      "downward_distortion_below_top_verified": true,
+      "first_best_profit": 21.5,
+      "first_best_quantities": {
+        "Economy": 2.0,
+        "Enterprise": 10.0,
+        "Pro": 7.0,
+        "Standard": 5.0
+      },
+      "independent_qp_profit_diff": 1.0658141036401503e-14,
+      "independent_qp_quantity_diff": 1.3362644324388384e-12,
+      "information_rent_cost_vs_fb": 6.4479166667,
+      "ironed_virtual_valuations": {
+        "Economy": -15.0,
+        "Enterprise": 10.0,
+        "Pro": 2.9166666667,
+        "Standard": 2.9166666667
+      },
+      "ironing_was_active": true,
+      "max_global_ic_regret": 8.881784197001252e-15,
+      "max_ir_violation": 0.0,
+      "menu_lift_vs_posted_price_pct": 20.4167,
+      "metadata": {
+        "category": "canonical_adverse_selection_screening",
+        "reference": "Mussa & Rosen (1978); Baron & Myerson (1982); Maskin & Riley (1984)"
+      },
+      "no_distortion_at_top_err": 0.0,
+      "no_distortion_at_top_verified": true,
+      "num_types": 4,
+      "problem_name": "mussa_rosen_irregular_ironed_screening_canonical",
+      "profit_hierarchy_verified": true,
+      "raw_virtual_valuations": {
+        "Economy": -15.0,
+        "Enterprise": 10.0,
+        "Pro": -0.5,
+        "Standard": 3.6
+      },
+      "second_best_information_rents": {
+        "Economy": 0.0,
+        "Enterprise": 14.5833333333,
+        "Pro": 5.8333333333,
+        "Standard": 0.0
+      },
+      "second_best_profit": 15.0520833333,
+      "second_best_quantities": {
+        "Economy": 0.0,
+        "Enterprise": 10.0,
+        "Pro": 2.9166666667,
+        "Standard": 2.9166666667
+      },
+      "second_best_transfers": {
+        "Economy": 0.0,
+        "Enterprise": 85.4166666667,
+        "Pro": 14.5833333333,
+        "Standard": 14.5833333333
+      },
+      "single_tier_posted_price": 100.0,
+      "single_tier_posted_profit": 12.5,
+      "single_tier_posted_quantity": 10.0,
+      "strict_downward_distortion_below_top": true,
+      "zero_rent_at_bottom_err": 0.0,
+      "zero_rent_at_bottom_verified": true
+    }
+  },
+  "receipt_sha256": "c61340ea327f281834996e2cf5e9dc81e384c50a7193917ca7198193b747e153",
+  "schema_version": "win-anygame.gen16-proof.v1",
+  "summary": {
+    "all_five_benchmarks_certified": true,
+    "canonical_4tier_moral_hazard_strict_separation_verified": true,
+    "canonical_mussa_rosen_ironing_and_qp_verified": true,
+    "cloud_sla_nonlinear_lift_vs_linear_pct": 24.0639,
+    "elapsed_seconds": 0.135,
+    "holmstrom_1982_team_impossibility_verified": true,
+    "live_5tier_ai_saas_screening_menu_verified": true,
+    "live_cloud_sla_moral_hazard_verified": true,
+    "max_moral_hazard_ic_regret": 6.661338147750939e-16,
+    "max_moral_hazard_lp_duality_gap": 1.7763568394002505e-15,
+    "max_screening_global_ic_regret": 8.881784197001252e-15,
+    "max_screening_independent_qp_q_diff": 1.3362644324388384e-12,
+    "mussa_rosen_menu_lift_vs_posted_pct": 20.4167,
+    "saas_menu_lift_vs_posted_pct": 18.3754,
+    "team_max_agent_nash_deviation_gain": 0.0
+  },
+  "team_moral_hazard_benchmarks": {
+    "holmstrom_team_moral_hazard_budget_breaking": {
+      "best_budget_balanced_social_welfare": 2.6,
+      "best_budget_balanced_working_agents": [
+        "Frontend_Lead",
+        "Backend_Lead"
+      ],
+      "certified": true,
+      "first_best_min_nash_bonus_sum": 23.5714285714,
+      "first_best_social_welfare": 3.2,
+      "first_best_success_prob": 0.98,
+      "first_best_working_agents": [
+        "Frontend_Lead",
+        "Backend_Lead",
+        "ML_Systems_Lead"
+      ],
+      "holmstrom_budget_balance_impossible_for_fb": true,
+      "max_agent_nash_deviation_gain": 0.0,
+      "metadata": {
+        "analytical_fb_min_bonus_sum": 23.571428571428573,
+        "analytical_fb_welfare": 3.2,
+        "analytical_opt_profit": 1.4,
+        "category": "canonical_team_moral_hazard",
+        "reference": "Holmstr\u00f6m (1982); Babaioff, Feldman & Nisan (2006)"
+      },
+      "num_agents": 3,
+      "optimal_principal_bonuses": {
+        "Backend_Lead": 4.0,
+        "Frontend_Lead": 4.0,
+        "ML_Systems_Lead": 0.0
+      },
+      "optimal_principal_profit": 1.4,
+      "optimal_principal_social_welfare": 2.6,
+      "optimal_principal_success_prob": 0.7,
+      "optimal_principal_total_bonus_on_success": 8.0,
+      "optimal_principal_working_agents": [
+        "Frontend_Lead",
+        "Backend_Lead"
+      ],
+      "problem_name": "holmstrom_team_moral_hazard_budget_breaking"
+    }
+  }
+}

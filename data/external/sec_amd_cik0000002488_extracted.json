@@ -1,0 +1,12 @@
+{
+  "cik": "0000002488",
+  "company": "amd",
+  "cost_of_revenue_usd": 17487000000.0,
+  "cost_tag": "GrossProfit",
+  "entity_name": "ADVANCED MICRO DEVICES INC",
+  "fiscal_end": "2025-12-27",
+  "gross_margin_ratio": 0.4952,
+  "marginal_cost_floor_ratio": 0.5048,
+  "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "revenue_usd": 34639000000.0
+}

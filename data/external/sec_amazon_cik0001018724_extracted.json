@@ -1,0 +1,12 @@
+{
+  "cik": "0001018724",
+  "company": "amazon",
+  "cost_of_revenue_usd": 356414000000.0,
+  "cost_tag": "CostOfGoodsAndServicesSold",
+  "entity_name": "AMAZON.COM, INC.",
+  "fiscal_end": "2025-12-31",
+  "gross_margin_ratio": 0.5029,
+  "marginal_cost_floor_ratio": 0.4971,
+  "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "revenue_usd": 716924000000.0
+}

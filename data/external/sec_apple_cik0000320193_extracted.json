@@ -1,0 +1,12 @@
+{
+  "cik": "0000320193",
+  "company": "apple",
+  "cost_of_revenue_usd": 245232000000.0,
+  "cost_tag": "GrossProfit",
+  "entity_name": "Apple Inc.",
+  "fiscal_end": "2026-09-26",
+  "gross_margin_ratio": 0.4879,
+  "marginal_cost_floor_ratio": 0.5121,
+  "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "revenue_usd": 478834000000.0
+}

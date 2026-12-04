@@ -1,0 +1,12 @@
+{
+  "cik": "0000050863",
+  "company": "intel",
+  "cost_of_revenue_usd": 34478000000.0,
+  "cost_tag": "GrossProfit",
+  "entity_name": "Intel Corporation",
+  "fiscal_end": "2025-12-27",
+  "gross_margin_ratio": 0.3477,
+  "marginal_cost_floor_ratio": 0.6523,
+  "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "revenue_usd": 52853000000.0
+}

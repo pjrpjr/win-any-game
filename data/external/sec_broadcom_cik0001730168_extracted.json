@@ -1,0 +1,12 @@
+{
+  "cik": "0001730168",
+  "company": "broadcom",
+  "cost_of_revenue_usd": 20593000000.0,
+  "cost_tag": "GrossProfit",
+  "entity_name": "Broadcom Inc.",
+  "fiscal_end": "2025-11-02",
+  "gross_margin_ratio": 0.6777,
+  "marginal_cost_floor_ratio": 0.3223,
+  "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "revenue_usd": 63887000000.0
+}

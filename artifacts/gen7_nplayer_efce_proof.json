@@ -1,0 +1,644 @@
+{
+  "congestion_chicken_welfare_ce_lp": {
+    "symmetric_nash_certificate": {
+      "certificate_sha256": "ce96f00e99556e1945db16009c734fcf23198b3cf739eaf07f2b06ce8fa6cbb0",
+      "certified_efcce_1e4": true,
+      "certified_efce_1e4": true,
+      "certified_nfcce_1e4": true,
+      "efcce_gap_per_player": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "efce_gap_per_player": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ev_per_player": [
+        2.375,
+        2.375,
+        2.375
+      ],
+      "game_name": "congestion_chicken_3p",
+      "game_sha256": "fa7ae153a985a1fe8ba306d7650610782a9c76413b22300be1f80c8a45990a8f",
+      "max_efcce_gap": 0.0,
+      "max_efce_gap": 0.0,
+      "max_nfcce_gap": 0.0,
+      "nfcce_gap_per_player": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "num_players": 3,
+      "social_welfare": 7.125,
+      "support_size": 1
+    },
+    "welfare_ce_lp_result": {
+      "certificate": {
+        "certificate_sha256": "fe9f95f07e93da815e6cd9a7f10b61ecfbdddac142de4ce5b1b1645703322929",
+        "certified_efcce_1e4": true,
+        "certified_efce_1e4": true,
+        "certified_nfcce_1e4": true,
+        "efcce_gap_per_player": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "efce_gap_per_player": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ev_per_player": [
+          3.33333333,
+          6.0,
+          3.33333333
+        ],
+        "game_name": "congestion_chicken_3p",
+        "game_sha256": "fa7ae153a985a1fe8ba306d7650610782a9c76413b22300be1f80c8a45990a8f",
+        "max_efcce_gap": 0.0,
+        "max_efce_gap": 0.0,
+        "max_nfcce_gap": 0.0,
+        "nfcce_gap_per_player": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "num_players": 3,
+        "social_welfare": 12.66666667,
+        "support_size": 3
+      },
+      "elapsed_seconds": 0.00446,
+      "ev_per_player": [
+        3.33333333,
+        6.0,
+        3.33333333
+      ],
+      "game_name": "congestion_chicken_3p",
+      "joint_action_probs": {
+        "Go|Go|Yield": 0.33333333,
+        "Yield|Go|Go": 0.33333333,
+        "Yield|Go|Yield": 0.33333333
+      },
+      "max_ce_regret": 0.0,
+      "nash_reference_welfare": 7.125,
+      "num_players": 3,
+      "social_welfare": 12.66666667,
+      "solver": "nplayer_welfare_ce_lp_highs_ds",
+      "support_nonzero_profiles": 3,
+      "welfare_lift_pct": 77.78
+    }
+  },
+  "external_provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+  "generated_at_utc": "2026-12-04T10:37:46.233388+00:00",
+  "nplayer_extensive_form_equilibria": {
+    "cloud_gpu_spot_3tenant": {
+      "game_sha256": "ab28b2fdbe2f1e8bff58e051a045dd2c617a102c09c0888497dd70c1329aa522",
+      "optimistic_icfr_efce": {
+        "algorithm": "nplayer_icfr_efce",
+        "converged_efcce": true,
+        "converged_efce": true,
+        "converged_nfcce": true,
+        "correlated_certificate": {
+          "certificate_sha256": "41d9483679b9af232be4fbc84224752609cd69e165dbd94c8ed08ee2c48c4e4f",
+          "certified_efcce_1e4": true,
+          "certified_efce_1e4": true,
+          "certified_nfcce_1e4": true,
+          "efcce_gap_per_player": [
+            2.1206e-06,
+            2.1206e-06,
+            2.1206e-06
+          ],
+          "efce_gap_per_player": [
+            2.1206e-06,
+            2.1206e-06,
+            2.1206e-06
+          ],
+          "ev_per_player": [
+            43.24999857,
+            43.24999857,
+            43.24999857
+          ],
+          "game_name": "cloud_gpu_spot_3tenant",
+          "game_sha256": "ab28b2fdbe2f1e8bff58e051a045dd2c617a102c09c0888497dd70c1329aa522",
+          "max_efcce_gap": 2.120592817789202e-06,
+          "max_efce_gap": 2.120592817789202e-06,
+          "max_nfcce_gap": 2.120592817789202e-06,
+          "nfcce_gap_per_player": [
+            2.1206e-06,
+            2.1206e-06,
+            2.1206e-06
+          ],
+          "num_players": 3,
+          "social_welfare": 129.74999571,
+          "support_size": 250
+        },
+        "elapsed_seconds": 0.4238,
+        "iterations_executed": 250,
+        "marginal_product_certificate": {
+          "certificate_sha256": "0461e7df3f8fd63bd030213fff6dad3bb59a1b4f5e686bc99be2ab9f999069c2",
+          "certified_efcce_1e4": true,
+          "certified_efce_1e4": true,
+          "certified_nfcce_1e4": true,
+          "efcce_gap_per_player": [
+            2.8151e-06,
+            2.8151e-06,
+            2.8151e-06
+          ],
+          "efce_gap_per_player": [
+            2.8151e-06,
+            2.8151e-06,
+            2.8151e-06
+          ],
+          "ev_per_player": [
+            43.24999822,
+            43.24999822,
+            43.24999822
+          ],
+          "game_name": "cloud_gpu_spot_3tenant",
+          "game_sha256": "ab28b2fdbe2f1e8bff58e051a045dd2c617a102c09c0888497dd70c1329aa522",
+          "max_efcce_gap": 2.8150867805720736e-06,
+          "max_efce_gap": 2.8150867805720736e-06,
+          "max_nfcce_gap": 2.8150867805720736e-06,
+          "nfcce_gap_per_player": [
+            2.8151e-06,
+            2.8151e-06,
+            2.8151e-06
+          ],
+          "num_players": 3,
+          "social_welfare": 129.74999466,
+          "support_size": 1
+        }
+      },
+      "pcfr_plus_nfcce": {
+        "algorithm": "nplayer_pcfr_plus_nfcce",
+        "converged_efcce": true,
+        "converged_efce": true,
+        "converged_nfcce": true,
+        "correlated_certificate": {
+          "certificate_sha256": "41d9483679b9af232be4fbc84224752609cd69e165dbd94c8ed08ee2c48c4e4f",
+          "certified_efcce_1e4": true,
+          "certified_efce_1e4": true,
+          "certified_nfcce_1e4": true,
+          "efcce_gap_per_player": [
+            2.1206e-06,
+            2.1206e-06,
+            2.1206e-06
+          ],
+          "efce_gap_per_player": [
+            2.1206e-06,
+            2.1206e-06,
+            2.1206e-06
+          ],
+          "ev_per_player": [
+            43.24999857,
+            43.24999857,
+            43.24999857
+          ],
+          "game_name": "cloud_gpu_spot_3tenant",
+          "game_sha256": "ab28b2fdbe2f1e8bff58e051a045dd2c617a102c09c0888497dd70c1329aa522",
+          "max_efcce_gap": 2.120592817789202e-06,
+          "max_efce_gap": 2.120592817789202e-06,
+          "max_nfcce_gap": 2.120592817789202e-06,
+          "nfcce_gap_per_player": [
+            2.1206e-06,
+            2.1206e-06,
+            2.1206e-06
+          ],
+          "num_players": 3,
+          "social_welfare": 129.74999571,
+          "support_size": 250
+        },
+        "elapsed_seconds": 0.1088,
+        "iterations_executed": 250,
+        "marginal_product_certificate": {
+          "certificate_sha256": "0461e7df3f8fd63bd030213fff6dad3bb59a1b4f5e686bc99be2ab9f999069c2",
+          "certified_efcce_1e4": true,
+          "certified_efce_1e4": true,
+          "certified_nfcce_1e4": true,
+          "efcce_gap_per_player": [
+            2.8151e-06,
+            2.8151e-06,
+            2.8151e-06
+          ],
+          "efce_gap_per_player": [
+            2.8151e-06,
+            2.8151e-06,
+            2.8151e-06
+          ],
+          "ev_per_player": [
+            43.24999822,
+            43.24999822,
+            43.24999822
+          ],
+          "game_name": "cloud_gpu_spot_3tenant",
+          "game_sha256": "ab28b2fdbe2f1e8bff58e051a045dd2c617a102c09c0888497dd70c1329aa522",
+          "max_efcce_gap": 2.8150867805720736e-06,
+          "max_efce_gap": 2.8150867805720736e-06,
+          "max_nfcce_gap": 2.8150867805720736e-06,
+          "nfcce_gap_per_player": [
+            2.8151e-06,
+            2.8151e-06,
+            2.8151e-06
+          ],
+          "num_players": 3,
+          "social_welfare": 129.74999466,
+          "support_size": 1
+        }
+      },
+      "structure": {
+        "infosets": [
+          4,
+          4,
+          4
+        ],
+        "is_zero_sum": false,
+        "nodes": 433,
+        "num_players": 3,
+        "sequences": [
+          11,
+          11,
+          11
+        ],
+        "terminals": 272
+      }
+    },
+    "kuhn_poker_3p": {
+      "game_sha256": "ae835f49bf56e3528a20dc6e02d5958629098c00adef15017e0108ef30fe5c90",
+      "optimistic_icfr_efce": {
+        "algorithm": "nplayer_icfr_efce",
+        "converged_efcce": true,
+        "converged_efce": true,
+        "converged_nfcce": true,
+        "correlated_certificate": {
+          "certificate_sha256": "6900e7683d2bc7f463fdd65ef39785137b0c719a1c82dbd35c8306cf83d65554",
+          "certified_efcce_1e4": true,
+          "certified_efce_1e4": true,
+          "certified_nfcce_1e4": true,
+          "efcce_gap_per_player": [
+            1.78205e-05,
+            1.19591e-05,
+            4.76643e-05
+          ],
+          "efce_gap_per_player": [
+            1.78205e-05,
+            1.19591e-05,
+            4.76643e-05
+          ],
+          "ev_per_player": [
+            -0.03017759,
+            -0.02082515,
+            0.05100274
+          ],
+          "game_name": "kuhn_poker_3p",
+          "game_sha256": "ae835f49bf56e3528a20dc6e02d5958629098c00adef15017e0108ef30fe5c90",
+          "max_efcce_gap": 4.7664254637168335e-05,
+          "max_efce_gap": 4.7664254637168335e-05,
+          "max_nfcce_gap": 4.7664254637168335e-05,
+          "nfcce_gap_per_player": [
+            1.78205e-05,
+            1.19591e-05,
+            4.76643e-05
+          ],
+          "num_players": 3,
+          "social_welfare": 0.0,
+          "support_size": 500
+        },
+        "elapsed_seconds": 1.7838,
+        "iterations_executed": 500,
+        "marginal_product_certificate": {
+          "certificate_sha256": "f95be7b1d2b7b531659f6a76433208c54a40e1e9c2e02f284513e5a55255f8fa",
+          "certified_efcce_1e4": true,
+          "certified_efce_1e4": true,
+          "certified_nfcce_1e4": true,
+          "efcce_gap_per_player": [
+            1.92601e-05,
+            1.15217e-05,
+            4.18586e-05
+          ],
+          "efce_gap_per_player": [
+            1.92601e-05,
+            1.15217e-05,
+            4.18586e-05
+          ],
+          "ev_per_player": [
+            -0.03018379,
+            -0.02081836,
+            0.05100214
+          ],
+          "game_name": "kuhn_poker_3p",
+          "game_sha256": "ae835f49bf56e3528a20dc6e02d5958629098c00adef15017e0108ef30fe5c90",
+          "max_efcce_gap": 4.185861754763681e-05,
+          "max_efce_gap": 4.185861754763681e-05,
+          "max_nfcce_gap": 4.185861754763681e-05,
+          "nfcce_gap_per_player": [
+            1.92601e-05,
+            1.15217e-05,
+            4.18586e-05
+          ],
+          "num_players": 3,
+          "social_welfare": 0.0,
+          "support_size": 1
+        }
+      },
+      "pcfr_plus_nfcce": {
+        "algorithm": "nplayer_pcfr_plus_nfcce",
+        "converged_efcce": true,
+        "converged_efce": true,
+        "converged_nfcce": true,
+        "correlated_certificate": {
+          "certificate_sha256": "6a9e49bdfd43584e6e435c791ffd165eb710de7c19988dc67d1943f4d4ce4463",
+          "certified_efcce_1e4": true,
+          "certified_efce_1e4": true,
+          "certified_nfcce_1e4": true,
+          "efcce_gap_per_player": [
+            2.80232e-05,
+            2.9097e-05,
+            4.87906e-05
+          ],
+          "efce_gap_per_player": [
+            2.80232e-05,
+            2.9097e-05,
+            4.87906e-05
+          ],
+          "ev_per_player": [
+            -0.02976485,
+            -0.02082226,
+            0.05058711
+          ],
+          "game_name": "kuhn_poker_3p",
+          "game_sha256": "ae835f49bf56e3528a20dc6e02d5958629098c00adef15017e0108ef30fe5c90",
+          "max_efcce_gap": 4.879057919788404e-05,
+          "max_efce_gap": 4.879057919788404e-05,
+          "max_nfcce_gap": 4.879057919788404e-05,
+          "nfcce_gap_per_player": [
+            2.80232e-05,
+            2.9097e-05,
+            4.87906e-05
+          ],
+          "num_players": 3,
+          "social_welfare": 0.0,
+          "support_size": 500
+        },
+        "elapsed_seconds": 0.3716,
+        "iterations_executed": 500,
+        "marginal_product_certificate": {
+          "certificate_sha256": "f11be852b032091eccb00f5afdff58cab5b5d66dacfeb8a3007b809810a30216",
+          "certified_efcce_1e4": true,
+          "certified_efce_1e4": true,
+          "certified_nfcce_1e4": true,
+          "efcce_gap_per_player": [
+            3.1433e-05,
+            1.74361e-05,
+            3.43217e-05
+          ],
+          "efce_gap_per_player": [
+            3.1433e-05,
+            1.74361e-05,
+            3.43217e-05
+          ],
+          "ev_per_player": [
+            -0.02977896,
+            -0.0208086,
+            0.05058756
+          ],
+          "game_name": "kuhn_poker_3p",
+          "game_sha256": "ae835f49bf56e3528a20dc6e02d5958629098c00adef15017e0108ef30fe5c90",
+          "max_efcce_gap": 3.43216570386079e-05,
+          "max_efce_gap": 3.43216570386079e-05,
+          "max_nfcce_gap": 3.43216570386079e-05,
+          "nfcce_gap_per_player": [
+            3.1433e-05,
+            1.74361e-05,
+            3.43217e-05
+          ],
+          "num_players": 3,
+          "social_welfare": -0.0,
+          "support_size": 1
+        }
+      },
+      "structure": {
+        "infosets": [
+          16,
+          16,
+          16
+        ],
+        "is_zero_sum": true,
+        "nodes": 601,
+        "num_players": 3,
+        "sequences": [
+          33,
+          33,
+          33
+        ],
+        "terminals": 312
+      }
+    },
+    "procurement_rfq_3vendor": {
+      "game_sha256": "4ee41742b6a2744131d9d8d1c665816a00d097656dfa3f0997fa658f4bd97001",
+      "optimistic_icfr_efce": {
+        "algorithm": "nplayer_icfr_efce",
+        "converged_efcce": true,
+        "converged_efce": true,
+        "converged_nfcce": true,
+        "correlated_certificate": {
+          "certificate_sha256": "c2794f666a4ef8f5fe82d8ebbe1729ce8d459af76764a48fa4072bff699cdcbb",
+          "certified_efcce_1e4": true,
+          "certified_efce_1e4": true,
+          "certified_nfcce_1e4": true,
+          "efcce_gap_per_player": [
+            1.3412e-06,
+            1.3412e-06,
+            1.3412e-06
+          ],
+          "efce_gap_per_player": [
+            1.3412e-06,
+            1.3412e-06,
+            1.3412e-06
+          ],
+          "ev_per_player": [
+            2.89434163,
+            2.89434163,
+            2.89434163
+          ],
+          "game_name": "procurement_rfq_3vendor",
+          "game_sha256": "4ee41742b6a2744131d9d8d1c665816a00d097656dfa3f0997fa658f4bd97001",
+          "max_efcce_gap": 1.3412144754809674e-06,
+          "max_efce_gap": 1.3412144754809674e-06,
+          "max_nfcce_gap": 1.3412144754809674e-06,
+          "nfcce_gap_per_player": [
+            1.3412e-06,
+            1.3412e-06,
+            1.3412e-06
+          ],
+          "num_players": 3,
+          "social_welfare": 8.68302489,
+          "support_size": 250
+        },
+        "elapsed_seconds": 0.8872,
+        "iterations_executed": 250,
+        "marginal_product_certificate": {
+          "certificate_sha256": "47ad03ad1072736896a6a69bfdbf30c39bc1d719f3adb47a51bdd4453be19e12",
+          "certified_efcce_1e4": true,
+          "certified_efce_1e4": true,
+          "certified_nfcce_1e4": true,
+          "efcce_gap_per_player": [
+            1.421e-06,
+            1.421e-06,
+            1.421e-06
+          ],
+          "efce_gap_per_player": [
+            1.421e-06,
+            1.421e-06,
+            1.421e-06
+          ],
+          "ev_per_player": [
+            2.89433994,
+            2.89433994,
+            2.89433994
+          ],
+          "game_name": "procurement_rfq_3vendor",
+          "game_sha256": "4ee41742b6a2744131d9d8d1c665816a00d097656dfa3f0997fa658f4bd97001",
+          "max_efcce_gap": 1.4209772380979757e-06,
+          "max_efce_gap": 1.4209772380979757e-06,
+          "max_nfcce_gap": 1.4209772380979757e-06,
+          "nfcce_gap_per_player": [
+            1.421e-06,
+            1.421e-06,
+            1.421e-06
+          ],
+          "num_players": 3,
+          "social_welfare": 8.68301981,
+          "support_size": 1
+        }
+      },
+      "pcfr_plus_nfcce": {
+        "algorithm": "nplayer_pcfr_plus_nfcce",
+        "converged_efcce": true,
+        "converged_efce": true,
+        "converged_nfcce": true,
+        "correlated_certificate": {
+          "certificate_sha256": "6e4c793ef2f86d0f166e3876eae93b1ea11e4b32d32f6dbf2dfc412a94529ec8",
+          "certified_efcce_1e4": true,
+          "certified_efce_1e4": true,
+          "certified_nfcce_1e4": true,
+          "efcce_gap_per_player": [
+            7.173e-07,
+            7.173e-07,
+            7.173e-07
+          ],
+          "efce_gap_per_player": [
+            7.173e-07,
+            7.173e-07,
+            7.173e-07
+          ],
+          "ev_per_player": [
+            2.89434137,
+            2.89434137,
+            2.89434137
+          ],
+          "game_name": "procurement_rfq_3vendor",
+          "game_sha256": "4ee41742b6a2744131d9d8d1c665816a00d097656dfa3f0997fa658f4bd97001",
+          "max_efcce_gap": 7.172998888194115e-07,
+          "max_efce_gap": 7.172998888194115e-07,
+          "max_nfcce_gap": 7.172998888194115e-07,
+          "nfcce_gap_per_player": [
+            7.173e-07,
+            7.173e-07,
+            7.173e-07
+          ],
+          "num_players": 3,
+          "social_welfare": 8.68302412,
+          "support_size": 250
+        },
+        "elapsed_seconds": 0.1446,
+        "iterations_executed": 250,
+        "marginal_product_certificate": {
+          "certificate_sha256": "2f3156807198fa1acb53b0fadfe9b99d71c7231602199be333f638a74abc8270",
+          "certified_efcce_1e4": true,
+          "certified_efce_1e4": true,
+          "certified_nfcce_1e4": true,
+          "efcce_gap_per_player": [
+            6.926e-07,
+            6.926e-07,
+            6.926e-07
+          ],
+          "efce_gap_per_player": [
+            6.926e-07,
+            6.926e-07,
+            6.926e-07
+          ],
+          "ev_per_player": [
+            2.89433998,
+            2.89433998,
+            2.89433998
+          ],
+          "game_name": "procurement_rfq_3vendor",
+          "game_sha256": "4ee41742b6a2744131d9d8d1c665816a00d097656dfa3f0997fa658f4bd97001",
+          "max_efcce_gap": 6.925980788885511e-07,
+          "max_efce_gap": 6.925980788885511e-07,
+          "max_nfcce_gap": 6.925980788885511e-07,
+          "nfcce_gap_per_player": [
+            6.926e-07,
+            6.926e-07,
+            6.926e-07
+          ],
+          "num_players": 3,
+          "social_welfare": 8.68301995,
+          "support_size": 1
+        }
+      },
+      "structure": {
+        "infosets": [
+          10,
+          10,
+          10
+        ],
+        "is_zero_sum": false,
+        "nodes": 489,
+        "num_players": 3,
+        "sequences": [
+          21,
+          21,
+          21
+        ],
+        "terminals": 248
+      }
+    }
+  },
+  "receipt_sha256": "935934835e3821025edbf396f43a093b9479e8c6e35555499f2ec18c5b56bce2",
+  "schema_version": "win-anygame.gen7-proof.v1",
+  "summary": {
+    "all_3_nplayer_efgs_certified_efce_lt_1e4": true,
+    "congestion_chicken_ce_regret": 0.0,
+    "congestion_chicken_ce_welfare": 12.666667,
+    "congestion_chicken_nash_welfare": 7.125,
+    "congestion_chicken_strict_pareto_for_all_3": true,
+    "congestion_chicken_welfare_lift_pct": 77.78,
+    "ecb_usd_to_eur": 0.92362,
+    "ecb_usd_to_gbp": 0.7703,
+    "kuhn_3p_analytical_p1_neg_1_48_verified": true,
+    "kuhn_3p_p1_ev": -0.02082515,
+    "kuhn_3p_zero_sum_verified": true,
+    "max_efce_gap_across_all_3_efgs": 4.7664254637168335e-05,
+    "transatlantic_gpu_paired_skus": 10,
+    "transatlantic_gpu_regions": [
+      "eastus",
+      "westeurope"
+    ]
+  },
+  "total_elapsed_seconds": 3.806,
+  "transatlantic_gpu_and_ecb_fx_provenance": {
+    "ecb_fx_date": "2026-12-03",
+    "ecb_usd_to_eur": 0.92362,
+    "ecb_usd_to_gbp": 0.7703,
+    "ecb_usd_to_jpy": 160.35,
+    "gpu_mean_spot_discount_pct": 60.88,
+    "gpu_paired_sku_count": 10,
+    "gpu_regions": [
+      "eastus",
+      "westeurope"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "cik": "0000723125",
+  "company": "micron",
+  "cost_of_revenue_usd": 25684000000.0,
+  "cost_tag": "GrossProfit",
+  "entity_name": "Micron Technology,\u00a0Inc.",
+  "fiscal_end": "2026-09-03",
+  "gross_margin_ratio": 0.8072,
+  "marginal_cost_floor_ratio": 0.1928,
+  "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "revenue_usd": 133188000000.0
+}

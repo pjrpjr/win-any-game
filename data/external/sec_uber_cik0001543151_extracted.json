@@ -1,0 +1,12 @@
+{
+  "cik": "0001543151",
+  "company": "uber",
+  "cost_of_revenue_usd": 31338000000.0,
+  "cost_tag": "CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization",
+  "entity_name": "UBER TECHNOLOGIES, INC.",
+  "fiscal_end": "2025-12-31",
+  "gross_margin_ratio": 0.3975,
+  "marginal_cost_floor_ratio": 0.6025,
+  "revenue_tag": "Revenues",
+  "revenue_usd": 52017000000.0
+}

@@ -1,0 +1,460 @@
+{
+  "expanded_live_provenance_26_endpoints": {
+    "hyperscaler_and_ai_compute_vendors": [
+      {
+        "company": "microsoft",
+        "fiscal_end": "2026-06-30",
+        "gm": 0.6794,
+        "revenue_usd_b": 331.84
+      },
+      {
+        "company": "alphabet",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5965,
+        "revenue_usd_b": 402.84
+      },
+      {
+        "company": "amazon",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5029,
+        "revenue_usd_b": 716.92
+      },
+      {
+        "company": "nvidia",
+        "fiscal_end": "2026-01-25",
+        "gm": 0.7107,
+        "revenue_usd_b": 215.94
+      },
+      {
+        "company": "meta",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.82,
+        "revenue_usd_b": 200.97
+      },
+      {
+        "company": "apple",
+        "fiscal_end": "2026-09-26",
+        "gm": 0.4879,
+        "revenue_usd_b": 478.83
+      },
+      {
+        "company": "broadcom",
+        "fiscal_end": "2025-11-02",
+        "gm": 0.6777,
+        "revenue_usd_b": 63.89
+      },
+      {
+        "company": "amd",
+        "fiscal_end": "2025-12-27",
+        "gm": 0.4952,
+        "revenue_usd_b": 34.64
+      },
+      {
+        "company": "ibm",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5819,
+        "revenue_usd_b": 67.53
+      },
+      {
+        "company": "cisco",
+        "fiscal_end": "2026-07-25",
+        "gm": 0.6452,
+        "revenue_usd_b": 63.33
+      },
+      {
+        "company": "intel",
+        "fiscal_end": "2025-12-27",
+        "gm": 0.3477,
+        "revenue_usd_b": 52.85
+      },
+      {
+        "company": "qualcomm",
+        "fiscal_end": "2026-09-27",
+        "gm": 0.531,
+        "revenue_usd_b": 43.12
+      },
+      {
+        "company": "micron",
+        "fiscal_end": "2026-09-03",
+        "gm": 0.8072,
+        "revenue_usd_b": 133.19
+      },
+      {
+        "company": "accenture",
+        "fiscal_end": "2026-08-31",
+        "gm": 0.3205,
+        "revenue_usd_b": 74.18
+      }
+    ],
+    "hyperscaler_mean_gm": 0.586,
+    "live_http_200_endpoints": 48,
+    "sec_audited_companies_count": 23,
+    "sec_total_audited_revenue_usd_billions": 3036.06,
+    "worldbank_emu_gdp_latest_pct": 1.4111,
+    "worldbank_emu_gdp_latest_year": "2025",
+    "worldbank_us_gdp_latest_pct": 2.1614,
+    "worldbank_us_gdp_latest_year": "2025"
+  },
+  "external_provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+  "generated_at_utc": "2026-12-04T10:39:39.763152+00:00",
+  "multi_receiver_benchmarks": {
+    "cloud_gpu_capacity_disclosure_2r": {
+      "belief_grid_points": 104,
+      "certificate_sha256": "0b8b506326039e8786ad72499a8a127b6ffb240f22eec6f368b0f28870c572ee",
+      "elapsed_seconds": 4.689,
+      "full_disclosure_nash_ev": 13.8264,
+      "hierarchy_theorem_verified": true,
+      "lift_private_vs_full_disc_abs": 2.63499739,
+      "lift_private_vs_no_disc_abs": 1.41172954,
+      "lift_private_vs_public_ce_abs": 0.55525498,
+      "lift_private_vs_public_nash_abs": 1.05029414,
+      "lift_private_vs_public_nash_pct": 6.82,
+      "name": "cloud_gpu_capacity_disclosure_2r",
+      "no_disclosure_nash_ev": 15.04966785,
+      "num_receivers": 2,
+      "prior": [
+        0.58,
+        0.42
+      ],
+      "private_bce": {
+        "actions_per_receiver": [
+          [
+            "offload",
+            "spot_burst",
+            "reserved_commit"
+          ],
+          [
+            "offload",
+            "spot_burst",
+            "reserved_commit"
+          ]
+        ],
+        "certificate_sha256": "dc6abbf8e703e77e834b03cb830c9f86dc443a78b36f58ce39576e9f3da29375",
+        "certified_bce_1e4": true,
+        "dual_hyperplane_weights": [
+          19.90771973,
+          11.70219034
+        ],
+        "efg_independent_efce_gap": 0.0,
+        "efg_independent_nash_gap": 0.0,
+        "elapsed_seconds": 0.004,
+        "max_obedience_regret": 0.0,
+        "max_obedience_regret_per_receiver": [
+          0.0,
+          0.0
+        ],
+        "name": "cloud_gpu_capacity_disclosure_2r",
+        "num_receivers": 2,
+        "optimal_bce_sender_ev": 16.46139739,
+        "primal_dual_gap": 0.0,
+        "prior": [
+          0.58,
+          0.42
+        ],
+        "receiver_evs": [
+          4.172,
+          4.172
+        ],
+        "states": [
+          "tight_capacity",
+          "abundant_capacity"
+        ]
+      },
+      "public_persuasion_ce_ev": 15.90614241,
+      "public_persuasion_nash_ev": 15.41110324,
+      "states": [
+        "tight_capacity",
+        "abundant_capacity"
+      ]
+    },
+    "procurement_rfq_audit_disclosure_2r": {
+      "belief_grid_points": 105,
+      "certificate_sha256": "145715f235f5031afbfe462db09acd454eac1b32e19f26ca938dec8c880f8e76",
+      "elapsed_seconds": 4.9278,
+      "full_disclosure_nash_ev": 18.200106,
+      "hierarchy_theorem_verified": true,
+      "lift_private_vs_full_disc_abs": 7.22588747,
+      "lift_private_vs_no_disc_abs": 15.88599347,
+      "lift_private_vs_public_ce_abs": 0.64516374,
+      "lift_private_vs_public_nash_abs": 0.65623963,
+      "lift_private_vs_public_nash_pct": 2.65,
+      "name": "procurement_rfq_audit_disclosure_2r",
+      "no_disclosure_nash_ev": 9.54,
+      "num_receivers": 2,
+      "prior": [
+        0.5359,
+        0.4641
+      ],
+      "private_bce": {
+        "actions_per_receiver": [
+          [
+            "pass_rfq",
+            "high_bid",
+            "sharp_bid"
+          ],
+          [
+            "pass_rfq",
+            "high_bid",
+            "sharp_bid"
+          ]
+        ],
+        "certificate_sha256": "0ea41dccdd684dd8515a85abdf64f0b749e6e80d455af0f33e6765f509d93c5e",
+        "certified_bce_1e4": true,
+        "dual_hyperplane_weights": [
+          16.49168627,
+          35.7425098
+        ],
+        "efg_independent_efce_gap": 3.608224830031759e-16,
+        "efg_independent_nash_gap": 3.608224830031759e-16,
+        "elapsed_seconds": 0.0073,
+        "max_obedience_regret": 1.3877787807814457e-16,
+        "max_obedience_regret_per_receiver": [
+          0.0,
+          0.0
+        ],
+        "name": "procurement_rfq_audit_disclosure_2r",
+        "num_receivers": 2,
+        "optimal_bce_sender_ev": 25.42599347,
+        "primal_dual_gap": 0.0,
+        "prior": [
+          0.5359,
+          0.4641
+        ],
+        "receiver_evs": [
+          0.0,
+          0.0
+        ],
+        "states": [
+          "complex_spec",
+          "standard_spec"
+        ]
+      },
+      "public_persuasion_ce_ev": 24.78082973,
+      "public_persuasion_nash_ev": 24.76975385,
+      "states": [
+        "complex_spec",
+        "standard_spec"
+      ]
+    },
+    "taneva_two_bidder_anti_coordination": {
+      "belief_grid_points": 101,
+      "certificate_sha256": "37e5b384fd915005715e7e01407474bdd06f572bc693456dbaed9bcc3f4dfd21",
+      "elapsed_seconds": 1.1401,
+      "full_disclosure_nash_ev": 1.45,
+      "hierarchy_theorem_verified": true,
+      "lift_private_vs_full_disc_abs": 0.33571429,
+      "lift_private_vs_no_disc_abs": 0.64285714,
+      "lift_private_vs_public_ce_abs": 0.0,
+      "lift_private_vs_public_nash_abs": 0.03571429,
+      "lift_private_vs_public_nash_pct": 2.04,
+      "name": "taneva_two_bidder_anti_coordination",
+      "no_disclosure_nash_ev": 1.14285714,
+      "num_receivers": 2,
+      "prior": [
+        0.55,
+        0.45
+      ],
+      "private_bce": {
+        "actions_per_receiver": [
+          [
+            "stay",
+            "enter"
+          ],
+          [
+            "stay",
+            "enter"
+          ]
+        ],
+        "certificate_sha256": "a3c5888989dd3f6dce02743436c921d1291784b1733ecd18b0b3d3d7524132d9",
+        "certified_bce_1e4": true,
+        "dual_hyperplane_weights": [
+          1.14285714,
+          2.57142857
+        ],
+        "efg_independent_efce_gap": 2.220446049250313e-16,
+        "efg_independent_nash_gap": 2.220446049250313e-16,
+        "elapsed_seconds": 0.0054,
+        "max_obedience_regret": 0.0,
+        "max_obedience_regret_per_receiver": [
+          0.0,
+          0.0
+        ],
+        "name": "taneva_two_bidder_anti_coordination",
+        "num_receivers": 2,
+        "optimal_bce_sender_ev": 1.78571429,
+        "primal_dual_gap": 4.440892098500626e-16,
+        "prior": [
+          0.55,
+          0.45
+        ],
+        "receiver_evs": [
+          0.0,
+          0.0
+        ],
+        "states": [
+          "weak_market",
+          "strong_market"
+        ]
+      },
+      "public_persuasion_ce_ev": 1.78571429,
+      "public_persuasion_nash_ev": 1.75,
+      "states": [
+        "weak_market",
+        "strong_market"
+      ]
+    }
+  },
+  "receipt_sha256": "bcb49564ec320dfcdc7a4a8e472f36aad5a5713aa1a75ea9d11f35b50e81ab20",
+  "schema_version": "win-anygame.gen10-proof.v1",
+  "single_receiver_benchmarks": {
+    "kg_prosecutor_judge": {
+      "action_marginals": {
+        "acquit": 0.4,
+        "convict": 0.6
+      },
+      "actions": [
+        "acquit",
+        "convict"
+      ],
+      "certificate_sha256": "d46006bed36b032e2ccf4987f196700b943376f5484fa8ed87d8d386b1fa0ff0",
+      "certified_optimal_1e4": true,
+      "dual_concavification_value": 0.6,
+      "dual_hyperplane_weights": [
+        0.0,
+        2.0
+      ],
+      "elapsed_seconds": 0.0049,
+      "full_disclosure_ev": 0.3,
+      "induced_posteriors": {
+        "acquit": [
+          1.0,
+          0.0
+        ],
+        "convict": [
+          0.5,
+          0.5
+        ]
+      },
+      "lift_over_best_baseline_abs": 0.3,
+      "lift_over_best_baseline_pct": 100.0,
+      "lift_over_full_disclosure_abs": 0.3,
+      "lift_over_no_disclosure_abs": 0.6,
+      "max_bayes_plausibility_err": 0.0,
+      "max_dual_feasibility_violation": 0.0,
+      "max_obedience_regret": 0.0,
+      "max_posterior_tangency_err": 0.0,
+      "name": "kg_prosecutor_judge",
+      "no_disclosure_ev": 0.0,
+      "optimal_sender_ev": 0.6,
+      "primal_dual_gap": 0.0,
+      "prior": [
+        0.7,
+        0.3
+      ],
+      "signal_matrix": {
+        "guilty": {
+          "acquit": 0.0,
+          "convict": 1.0
+        },
+        "innocent": {
+          "acquit": 0.57142857,
+          "convict": 0.42857143
+        }
+      },
+      "states": [
+        "innocent",
+        "guilty"
+      ]
+    },
+    "saas_poc_disclosure": {
+      "action_marginals": {
+        "enterprise_commit": 0.44708571,
+        "pilot_tier": 0.55291429,
+        "walk_away": 0.0
+      },
+      "actions": [
+        "walk_away",
+        "pilot_tier",
+        "enterprise_commit"
+      ],
+      "certificate_sha256": "47a3e20200f3f40325f268cbb8289c49a83a2288e64ad05ce8c73458d25f6dcf",
+      "certified_optimal_1e4": true,
+      "dual_concavification_value": 4.76208624,
+      "dual_hyperplane_weights": [
+        0.63878444,
+        3.49087067,
+        13.37131222
+      ],
+      "elapsed_seconds": 0.0042,
+      "full_disclosure_ev": 2.7284728,
+      "induced_posteriors": {
+        "enterprise_commit": [
+          0.38445808,
+          0.07157464,
+          0.54396728
+        ],
+        "pilot_tier": [
+          0.40677966,
+          0.59322034,
+          0.0
+        ]
+      },
+      "lift_over_best_baseline_abs": 2.03361344,
+      "lift_over_best_baseline_pct": 74.53,
+      "lift_over_full_disclosure_abs": 2.03361344,
+      "lift_over_no_disclosure_abs": 2.43138624,
+      "max_bayes_plausibility_err": 5.551115123125783e-17,
+      "max_dual_feasibility_violation": 2.1094237467877974e-15,
+      "max_obedience_regret": 1.6653345369377348e-16,
+      "max_posterior_tangency_err": 8.881784197001252e-16,
+      "name": "saas_poc_disclosure",
+      "no_disclosure_ev": 2.3307,
+      "optimal_sender_ev": 4.76208624,
+      "primal_dual_gap": 0.0,
+      "prior": [
+        0.3968,
+        0.36,
+        0.2432
+      ],
+      "signal_matrix": {
+        "moderate_fit": {
+          "enterprise_commit": 0.08888889,
+          "pilot_tier": 0.91111111,
+          "walk_away": 0.0
+        },
+        "poor_fit": {
+          "enterprise_commit": 0.43317972,
+          "pilot_tier": 0.56682028,
+          "walk_away": 0.0
+        },
+        "strong_fit": {
+          "enterprise_commit": 1.0,
+          "pilot_tier": 0.0,
+          "walk_away": 0.0
+        }
+      },
+      "states": [
+        "poor_fit",
+        "moderate_fit",
+        "strong_fit"
+      ]
+    }
+  },
+  "summary": {
+    "all_5_information_design_benchmarks_certified": true,
+    "cloud_gpu_private_bce_lift_vs_public_nash_pct": 6.82,
+    "cloud_gpu_private_bce_strictly_beats_public_ce": true,
+    "kg_prosecutor_exact_060_and_hyperplane_0_2": true,
+    "live_http_200_endpoints": 48,
+    "max_independent_efg_efce_gap": 3.608224830031759e-16,
+    "max_obedience_regret": 1.6653345369377348e-16,
+    "max_primal_dual_gap": 4.440892098500626e-16,
+    "rfq_private_bce_lift_vs_full_disclosure_pct": 39.7,
+    "rfq_private_bce_strictly_beats_public_ce": true,
+    "saas_poc_lift_over_full_disclosure_pct": 74.53,
+    "sec_audited_companies_count": 23,
+    "sec_total_audited_revenue_usd_billions": 3036.06,
+    "taneva_exact_analytical_4way_separation": true
+  },
+  "total_elapsed_seconds": 10.797
+}

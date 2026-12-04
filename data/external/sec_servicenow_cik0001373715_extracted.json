@@ -1,0 +1,12 @@
+{
+  "cik": "0001373715",
+  "company": "servicenow",
+  "cost_of_revenue_usd": 2983000000.0,
+  "cost_tag": "GrossProfit",
+  "entity_name": "SERVICENOW, INC.",
+  "fiscal_end": "2025-12-31",
+  "gross_margin_ratio": 0.7753,
+  "marginal_cost_floor_ratio": 0.2247,
+  "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "revenue_usd": 13278000000.0
+}

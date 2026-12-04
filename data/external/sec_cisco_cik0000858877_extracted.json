@@ -1,0 +1,12 @@
+{
+  "cik": "0000858877",
+  "company": "cisco",
+  "cost_of_revenue_usd": 22465000000.0,
+  "cost_tag": "GrossProfit",
+  "entity_name": "CISCO SYSTEMS, INC.",
+  "fiscal_end": "2026-07-25",
+  "gross_margin_ratio": 0.6452,
+  "marginal_cost_floor_ratio": 0.3548,
+  "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "revenue_usd": 63325000000.0
+}

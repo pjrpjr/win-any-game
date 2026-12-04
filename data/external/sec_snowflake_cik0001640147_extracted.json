@@ -1,0 +1,12 @@
+{
+  "cik": "0001640147",
+  "company": "snowflake",
+  "cost_of_revenue_usd": 1537805000.0,
+  "cost_tag": "GrossProfit",
+  "entity_name": "SNOWFLAKE INC.",
+  "fiscal_end": "2026-01-31",
+  "gross_margin_ratio": 0.6717,
+  "marginal_cost_floor_ratio": 0.3283,
+  "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "revenue_usd": 4683946000.0
+}

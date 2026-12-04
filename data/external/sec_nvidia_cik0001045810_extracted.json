@@ -1,0 +1,12 @@
+{
+  "cik": "0001045810",
+  "company": "nvidia",
+  "cost_of_revenue_usd": 62475000000.0,
+  "cost_tag": "GrossProfit",
+  "entity_name": "NVIDIA CORP",
+  "fiscal_end": "2026-01-25",
+  "gross_margin_ratio": 0.7107,
+  "marginal_cost_floor_ratio": 0.2893,
+  "revenue_tag": "Revenues",
+  "revenue_usd": 215938000000.0
+}

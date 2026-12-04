@@ -1,0 +1,12 @@
+{
+  "cik": "0000804328",
+  "company": "qualcomm",
+  "cost_of_revenue_usd": 20222000000.0,
+  "cost_tag": "CostOfRevenue",
+  "entity_name": "QUALCOMM INC/DE",
+  "fiscal_end": "2026-09-27",
+  "gross_margin_ratio": 0.531,
+  "marginal_cost_floor_ratio": 0.469,
+  "revenue_tag": "Revenues",
+  "revenue_usd": 43120000000.0
+}

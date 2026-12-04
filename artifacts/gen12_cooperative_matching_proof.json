@@ -1,0 +1,1016 @@
+{
+  "cooperative_tu_games": {
+    "aumann_maschler_talmud_E100_nucleolus": {
+      "allocation": {
+        "Creditor_100": 33.3333333333,
+        "Creditor_200": 33.3333333333,
+        "Creditor_300": 33.3333333333
+      },
+      "efficiency_residual": 0.0,
+      "equals_prenucleolus": true,
+      "in_core": true,
+      "individually_rational": true,
+      "kohlberg_certificate": {
+        "certified": true,
+        "level_summaries": [
+          {
+            "balanced": true,
+            "cumulative_coalitions_count": 3,
+            "excess": -33.3333333333,
+            "level": 1,
+            "new_coalitions_count": 3,
+            "strict_balance_min_weight": 1.0
+          },
+          {
+            "balanced": true,
+            "cumulative_coalitions_count": 6,
+            "excess": -66.6666666667,
+            "level": 2,
+            "new_coalitions_count": 3,
+            "strict_balance_min_weight": 0.3333333333
+          }
+        ],
+        "max_balance_equation_residual": 0.0,
+        "min_strict_balance_weight": 0.3333333333,
+        "num_excess_levels": 2
+      },
+      "lp_rounds": 1,
+      "max_blocking_excess": 0.0,
+      "prenucleolus_allocation": {
+        "Creditor_100": 33.3333333333,
+        "Creditor_200": 33.3333333333,
+        "Creditor_300": 33.3333333333
+      },
+      "round_epsilons": [
+        -33.3333333333
+      ],
+      "sorted_excess_vector_top8": [
+        {
+          "coalition": [
+            "Creditor_300"
+          ],
+          "excess": -33.3333333333
+        },
+        {
+          "coalition": [
+            "Creditor_200"
+          ],
+          "excess": -33.3333333333
+        },
+        {
+          "coalition": [
+            "Creditor_100"
+          ],
+          "excess": -33.3333333333
+        },
+        {
+          "coalition": [
+            "Creditor_100",
+            "Creditor_300"
+          ],
+          "excess": -66.6666666667
+        },
+        {
+          "coalition": [
+            "Creditor_200",
+            "Creditor_300"
+          ],
+          "excess": -66.6666666667
+        },
+        {
+          "coalition": [
+            "Creditor_100",
+            "Creditor_200"
+          ],
+          "excess": -66.6666666667
+        }
+      ]
+    },
+    "aumann_maschler_talmud_E300_nucleolus": {
+      "allocation": {
+        "Creditor_100": 50.0,
+        "Creditor_200": 100.0,
+        "Creditor_300": 150.0
+      },
+      "efficiency_residual": 0.0,
+      "equals_prenucleolus": true,
+      "in_core": true,
+      "individually_rational": true,
+      "kohlberg_certificate": {
+        "certified": true,
+        "level_summaries": [
+          {
+            "balanced": true,
+            "cumulative_coalitions_count": 2,
+            "excess": -50.0,
+            "level": 1,
+            "new_coalitions_count": 2,
+            "strict_balance_min_weight": 1.0
+          },
+          {
+            "balanced": true,
+            "cumulative_coalitions_count": 4,
+            "excess": -100.0,
+            "level": 2,
+            "new_coalitions_count": 2,
+            "strict_balance_min_weight": 0.5
+          },
+          {
+            "balanced": true,
+            "cumulative_coalitions_count": 6,
+            "excess": -150.0,
+            "level": 3,
+            "new_coalitions_count": 2,
+            "strict_balance_min_weight": 0.3333333333
+          }
+        ],
+        "max_balance_equation_residual": 0.0,
+        "min_strict_balance_weight": 0.3333333333,
+        "num_excess_levels": 3
+      },
+      "lp_rounds": 2,
+      "max_blocking_excess": 0.0,
+      "prenucleolus_allocation": {
+        "Creditor_100": 50.0,
+        "Creditor_200": 100.0,
+        "Creditor_300": 150.0
+      },
+      "round_epsilons": [
+        -50.0,
+        -100.0
+      ],
+      "sorted_excess_vector_top8": [
+        {
+          "coalition": [
+            "Creditor_100"
+          ],
+          "excess": -50.0
+        },
+        {
+          "coalition": [
+            "Creditor_200",
+            "Creditor_300"
+          ],
+          "excess": -50.0
+        },
+        {
+          "coalition": [
+            "Creditor_200"
+          ],
+          "excess": -100.0
+        },
+        {
+          "coalition": [
+            "Creditor_100",
+            "Creditor_300"
+          ],
+          "excess": -100.0
+        },
+        {
+          "coalition": [
+            "Creditor_100",
+            "Creditor_200"
+          ],
+          "excess": -150.0
+        },
+        {
+          "coalition": [
+            "Creditor_300"
+          ],
+          "excess": -150.0
+        }
+      ]
+    },
+    "aumann_maschler_talmud_bankruptcy_E200": {
+      "convexity_violation": 0.0,
+      "core": {
+        "bondareva_shapley_balance_residual": 0.0,
+        "bondareva_shapley_balanced_weights": {
+          "Creditor_100": 1.0,
+          "Creditor_200,Creditor_300": 1.0
+        },
+        "bondareva_shapley_violation": -100.0,
+        "bondareva_shapley_weighted_sum": 100.0,
+        "core_nonempty": true,
+        "dual_duality_gap": 0.0,
+        "dual_mu": 0.5,
+        "efficiency_residual": 0.0,
+        "grand_coalition_value": 200.0,
+        "imputation_set_nonempty": true,
+        "least_core_allocation": {
+          "Creditor_100": 50.0,
+          "Creditor_200": 50.0,
+          "Creditor_300": 100.0
+        },
+        "least_core_epsilon": -50.0,
+        "max_blocking_excess": 0.0,
+        "worst_blocking_coalition": [
+          "Creditor_100"
+        ]
+      },
+      "game_name": "aumann_maschler_talmud_bankruptcy",
+      "grand_coalition_value": 200.0,
+      "is_convex": true,
+      "is_superadditive": true,
+      "metadata": {
+        "category": "canonical_cooperative_tu",
+        "claims": [
+          100.0,
+          200.0,
+          300.0
+        ],
+        "estate": 200.0,
+        "expected_nucleolus_E200": [
+          50.0,
+          75.0,
+          75.0
+        ],
+        "reference": "Aumann & Maschler (1985), Journal of Economic Theory 36(2): 195-213"
+      },
+      "nucleolus": {
+        "allocation": {
+          "Creditor_100": 50.0,
+          "Creditor_200": 75.0,
+          "Creditor_300": 75.0
+        },
+        "efficiency_residual": 0.0,
+        "equals_prenucleolus": true,
+        "in_core": true,
+        "individually_rational": true,
+        "kohlberg_certificate": {
+          "certified": true,
+          "level_summaries": [
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 2,
+              "excess": -50.0,
+              "level": 1,
+              "new_coalitions_count": 2,
+              "strict_balance_min_weight": 1.0
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 4,
+              "excess": -75.0,
+              "level": 2,
+              "new_coalitions_count": 2,
+              "strict_balance_min_weight": 0.5
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 6,
+              "excess": -125.0,
+              "level": 3,
+              "new_coalitions_count": 2,
+              "strict_balance_min_weight": 0.3333333333
+            }
+          ],
+          "max_balance_equation_residual": 0.0,
+          "min_strict_balance_weight": 0.3333333333,
+          "num_excess_levels": 3
+        },
+        "lp_rounds": 2,
+        "max_blocking_excess": 0.0,
+        "prenucleolus_allocation": {
+          "Creditor_100": 50.0,
+          "Creditor_200": 75.0,
+          "Creditor_300": 75.0
+        },
+        "round_epsilons": [
+          -50.0,
+          -75.0
+        ],
+        "sorted_excess_vector_top8": [
+          {
+            "coalition": [
+              "Creditor_100"
+            ],
+            "excess": -50.0
+          },
+          {
+            "coalition": [
+              "Creditor_200",
+              "Creditor_300"
+            ],
+            "excess": -50.0
+          },
+          {
+            "coalition": [
+              "Creditor_200"
+            ],
+            "excess": -75.0
+          },
+          {
+            "coalition": [
+              "Creditor_300"
+            ],
+            "excess": -75.0
+          },
+          {
+            "coalition": [
+              "Creditor_100",
+              "Creditor_200"
+            ],
+            "excess": -125.0
+          },
+          {
+            "coalition": [
+              "Creditor_100",
+              "Creditor_300"
+            ],
+            "excess": -125.0
+          }
+        ]
+      },
+      "nucleolus_strictly_dominates_shapley_stability": false,
+      "num_players": 3,
+      "players": [
+        "Creditor_100",
+        "Creditor_200",
+        "Creditor_300"
+      ],
+      "shapley": {
+        "allocation": {
+          "Creditor_100": 33.3333333333,
+          "Creditor_200": 83.3333333333,
+          "Creditor_300": 83.3333333333
+        },
+        "efficiency_residual": 5.684341886080802e-14,
+        "in_core": true,
+        "individually_rational": true,
+        "max_blocking_excess": 0.0,
+        "worst_blocking_coalition": [
+          "Creditor_100"
+        ]
+      },
+      "shapley_nucleolus_l1_distance": 33.3333333333,
+      "superadditivity_violation": 0.0
+    },
+    "cloud_consortium_gpu_pooling_coop": {
+      "convexity_violation": 34.94900000000001,
+      "core": {
+        "bondareva_shapley_balance_residual": 0.0,
+        "bondareva_shapley_balanced_weights": {
+          "Anchor_Hyperscaler,EU_AI_Tenant,APAC_AI_Tenant": 0.3333333333,
+          "Anchor_Hyperscaler,US_AI_Tenant,APAC_AI_Tenant": 0.3333333333,
+          "Anchor_Hyperscaler,US_AI_Tenant,EU_AI_Tenant": 0.3333333333,
+          "US_AI_Tenant,EU_AI_Tenant,APAC_AI_Tenant": 0.3333333333
+        },
+        "bondareva_shapley_violation": -4.997,
+        "bondareva_shapley_weighted_sum": 134.919,
+        "core_nonempty": true,
+        "dual_duality_gap": 0.0,
+        "dual_mu": 0.75,
+        "efficiency_residual": 0.0,
+        "grand_coalition_value": 139.916,
+        "imputation_set_nonempty": true,
+        "least_core_allocation": {
+          "APAC_AI_Tenant": 11.24325,
+          "Anchor_Hyperscaler": 91.19525,
+          "EU_AI_Tenant": 16.24025,
+          "US_AI_Tenant": 21.23725
+        },
+        "least_core_epsilon": -3.74775,
+        "max_blocking_excess": 0.0,
+        "worst_blocking_coalition": [
+          "US_AI_Tenant",
+          "EU_AI_Tenant",
+          "APAC_AI_Tenant"
+        ]
+      },
+      "game_name": "cloud_consortium_gpu_pooling_coop",
+      "grand_coalition_value": 139.916,
+      "is_convex": false,
+      "is_superadditive": true,
+      "metadata": {
+        "calibration": {
+          "azure_a100_eastus_savings_usd_hr": 2.9942,
+          "azure_a100_westeurope_savings_usd_hr": 3.8047,
+          "base_scale_usd_k_mo": 99.94,
+          "ecb_usd_to_eur": 0.92362,
+          "ecb_usd_to_jpy": 160.35,
+          "hyperscaler_mean_gross_margin_ratio": 0.586,
+          "worldbank_jpn_gdp_latest_pct": 1.1931
+        },
+        "category": "live_calibrated_cooperative_tu",
+        "provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+        "units": "USD_thousands_per_month_pooling_surplus"
+      },
+      "nucleolus": {
+        "allocation": {
+          "APAC_AI_Tenant": 11.24325,
+          "Anchor_Hyperscaler": 91.19525,
+          "EU_AI_Tenant": 16.24025,
+          "US_AI_Tenant": 21.23725
+        },
+        "efficiency_residual": 0.0,
+        "equals_prenucleolus": true,
+        "in_core": true,
+        "individually_rational": true,
+        "kohlberg_certificate": {
+          "certified": true,
+          "level_summaries": [
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 4,
+              "excess": -3.74775,
+              "level": 1,
+              "new_coalitions_count": 4,
+              "strict_balance_min_weight": 0.3333333333
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 5,
+              "excess": -11.24325,
+              "level": 2,
+              "new_coalitions_count": 1,
+              "strict_balance_min_weight": 0.25
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 6,
+              "excess": -16.24025,
+              "level": 3,
+              "new_coalitions_count": 1,
+              "strict_balance_min_weight": 0.2
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 7,
+              "excess": -17.4895,
+              "level": 4,
+              "new_coalitions_count": 1,
+              "strict_balance_min_weight": 0.1428571429
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 8,
+              "excess": -20.4877,
+              "level": 5,
+              "new_coalitions_count": 1,
+              "strict_balance_min_weight": 0.1111111111
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 9,
+              "excess": -21.23725,
+              "level": 6,
+              "new_coalitions_count": 1,
+              "strict_balance_min_weight": 0.1
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 10,
+              "excess": -22.4865,
+              "level": 7,
+              "new_coalitions_count": 1,
+              "strict_balance_min_weight": 0.0833333333
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 11,
+              "excess": -41.8749,
+              "level": 8,
+              "new_coalitions_count": 1,
+              "strict_balance_min_weight": 0.1111111111
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 12,
+              "excess": -42.3246,
+              "level": 9,
+              "new_coalitions_count": 1,
+              "strict_balance_min_weight": 0.1111111111
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 13,
+              "excess": -42.4445,
+              "level": 10,
+              "new_coalitions_count": 1,
+              "strict_balance_min_weight": 0.1333333333
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 14,
+              "excess": -91.19525,
+              "level": 11,
+              "new_coalitions_count": 1,
+              "strict_balance_min_weight": 0.1428571429
+            }
+          ],
+          "max_balance_equation_residual": 2.220446049250313e-16,
+          "min_strict_balance_weight": 0.0833333333,
+          "num_excess_levels": 11
+        },
+        "lp_rounds": 1,
+        "max_blocking_excess": 0.0,
+        "prenucleolus_allocation": {
+          "APAC_AI_Tenant": 11.24325,
+          "Anchor_Hyperscaler": 91.19525,
+          "EU_AI_Tenant": 16.24025,
+          "US_AI_Tenant": 21.23725
+        },
+        "round_epsilons": [
+          -3.74775
+        ],
+        "sorted_excess_vector_top8": [
+          {
+            "coalition": [
+              "Anchor_Hyperscaler",
+              "US_AI_Tenant",
+              "APAC_AI_Tenant"
+            ],
+            "excess": -3.74775
+          },
+          {
+            "coalition": [
+              "Anchor_Hyperscaler",
+              "EU_AI_Tenant",
+              "APAC_AI_Tenant"
+            ],
+            "excess": -3.74775
+          },
+          {
+            "coalition": [
+              "US_AI_Tenant",
+              "EU_AI_Tenant",
+              "APAC_AI_Tenant"
+            ],
+            "excess": -3.74775
+          },
+          {
+            "coalition": [
+              "Anchor_Hyperscaler",
+              "US_AI_Tenant",
+              "EU_AI_Tenant"
+            ],
+            "excess": -3.74775
+          },
+          {
+            "coalition": [
+              "APAC_AI_Tenant"
+            ],
+            "excess": -11.24325
+          },
+          {
+            "coalition": [
+              "EU_AI_Tenant"
+            ],
+            "excess": -16.24025
+          },
+          {
+            "coalition": [
+              "EU_AI_Tenant",
+              "APAC_AI_Tenant"
+            ],
+            "excess": -17.4895
+          },
+          {
+            "coalition": [
+              "US_AI_Tenant",
+              "APAC_AI_Tenant"
+            ],
+            "excess": -20.4877
+          }
+        ]
+      },
+      "nucleolus_strictly_dominates_shapley_stability": true,
+      "num_players": 4,
+      "players": [
+        "Anchor_Hyperscaler",
+        "US_AI_Tenant",
+        "EU_AI_Tenant",
+        "APAC_AI_Tenant"
+      ],
+      "shapley": {
+        "allocation": {
+          "APAC_AI_Tenant": 21.4387916667,
+          "Anchor_Hyperscaler": 66.941475,
+          "EU_AI_Tenant": 24.3620416667,
+          "US_AI_Tenant": 27.1736916667
+        },
+        "efficiency_residual": 0.0,
+        "in_core": false,
+        "individually_rational": true,
+        "max_blocking_excess": 6.447791666666674,
+        "worst_blocking_coalition": [
+          "Anchor_Hyperscaler",
+          "US_AI_Tenant",
+          "EU_AI_Tenant"
+        ]
+      },
+      "shapley_nucleolus_l1_distance": 48.50755,
+      "superadditivity_violation": 0.0
+    },
+    "three_player_majority_empty_core": {
+      "convexity_violation": 1.0,
+      "core": {
+        "bondareva_shapley_balance_residual": 2.220446049250313e-16,
+        "bondareva_shapley_balanced_weights": {
+          "Voter_A,Voter_B": 0.5,
+          "Voter_A,Voter_C": 0.5,
+          "Voter_B,Voter_C": 0.5
+        },
+        "bondareva_shapley_violation": 0.5,
+        "bondareva_shapley_weighted_sum": 1.5,
+        "core_nonempty": false,
+        "dual_duality_gap": 0.0,
+        "dual_mu": 0.666666666667,
+        "efficiency_residual": 0.0,
+        "grand_coalition_value": 1.0,
+        "imputation_set_nonempty": true,
+        "least_core_allocation": {
+          "Voter_A": 0.3333333333,
+          "Voter_B": 0.3333333333,
+          "Voter_C": 0.3333333333
+        },
+        "least_core_epsilon": 0.333333333333,
+        "max_blocking_excess": 0.33333333333333326,
+        "worst_blocking_coalition": [
+          "Voter_A",
+          "Voter_B"
+        ]
+      },
+      "game_name": "three_player_majority_empty_core",
+      "grand_coalition_value": 1.0,
+      "is_convex": false,
+      "is_superadditive": true,
+      "metadata": {
+        "category": "canonical_cooperative_tu",
+        "expected_bondareva_shapley_weighted_sum": 1.5,
+        "expected_core_nonempty": false,
+        "expected_least_core_epsilon": 0.3333333333333333,
+        "expected_nucleolus": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "reference": "von Neumann\u2013Morgenstern (1944); Bondareva (1963); Shapley (1967)"
+      },
+      "nucleolus": {
+        "allocation": {
+          "Voter_A": 0.3333333333,
+          "Voter_B": 0.3333333333,
+          "Voter_C": 0.3333333333
+        },
+        "efficiency_residual": 0.0,
+        "equals_prenucleolus": true,
+        "in_core": false,
+        "individually_rational": true,
+        "kohlberg_certificate": {
+          "certified": true,
+          "level_summaries": [
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 3,
+              "excess": 0.3333333333,
+              "level": 1,
+              "new_coalitions_count": 3,
+              "strict_balance_min_weight": 0.5
+            },
+            {
+              "balanced": true,
+              "cumulative_coalitions_count": 6,
+              "excess": -0.3333333333,
+              "level": 2,
+              "new_coalitions_count": 3,
+              "strict_balance_min_weight": 0.3333333333
+            }
+          ],
+          "max_balance_equation_residual": 0.0,
+          "min_strict_balance_weight": 0.3333333333,
+          "num_excess_levels": 2
+        },
+        "lp_rounds": 1,
+        "max_blocking_excess": 0.33333333333333337,
+        "prenucleolus_allocation": {
+          "Voter_A": 0.3333333333,
+          "Voter_B": 0.3333333333,
+          "Voter_C": 0.3333333333
+        },
+        "round_epsilons": [
+          0.3333333333
+        ],
+        "sorted_excess_vector_top8": [
+          {
+            "coalition": [
+              "Voter_A",
+              "Voter_B"
+            ],
+            "excess": 0.3333333333
+          },
+          {
+            "coalition": [
+              "Voter_A",
+              "Voter_C"
+            ],
+            "excess": 0.3333333333
+          },
+          {
+            "coalition": [
+              "Voter_B",
+              "Voter_C"
+            ],
+            "excess": 0.3333333333
+          },
+          {
+            "coalition": [
+              "Voter_A"
+            ],
+            "excess": -0.3333333333
+          },
+          {
+            "coalition": [
+              "Voter_B"
+            ],
+            "excess": -0.3333333333
+          },
+          {
+            "coalition": [
+              "Voter_C"
+            ],
+            "excess": -0.3333333333
+          }
+        ]
+      },
+      "nucleolus_strictly_dominates_shapley_stability": false,
+      "num_players": 3,
+      "players": [
+        "Voter_A",
+        "Voter_B",
+        "Voter_C"
+      ],
+      "shapley": {
+        "allocation": {
+          "Voter_A": 0.3333333333,
+          "Voter_B": 0.3333333333,
+          "Voter_C": 0.3333333333
+        },
+        "efficiency_residual": 0.0,
+        "in_core": false,
+        "individually_rational": true,
+        "max_blocking_excess": 0.33333333333333337,
+        "worst_blocking_coalition": [
+          "Voter_A",
+          "Voter_B"
+        ]
+      },
+      "shapley_nucleolus_l1_distance": 0.0,
+      "superadditivity_violation": 0.0
+    }
+  },
+  "expanded_live_provenance_32_endpoints": {
+    "hyperscaler_and_ecosystem_vendors": [
+      {
+        "company": "microsoft",
+        "fiscal_end": "2026-06-30",
+        "gm": 0.6794,
+        "revenue_usd_b": 331.84
+      },
+      {
+        "company": "alphabet",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5965,
+        "revenue_usd_b": 402.84
+      },
+      {
+        "company": "amazon",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5029,
+        "revenue_usd_b": 716.92
+      },
+      {
+        "company": "nvidia",
+        "fiscal_end": "2026-01-25",
+        "gm": 0.7107,
+        "revenue_usd_b": 215.94
+      },
+      {
+        "company": "meta",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.82,
+        "revenue_usd_b": 200.97
+      },
+      {
+        "company": "apple",
+        "fiscal_end": "2026-09-26",
+        "gm": 0.4879,
+        "revenue_usd_b": 478.83
+      },
+      {
+        "company": "broadcom",
+        "fiscal_end": "2025-11-02",
+        "gm": 0.6777,
+        "revenue_usd_b": 63.89
+      },
+      {
+        "company": "amd",
+        "fiscal_end": "2025-12-27",
+        "gm": 0.4952,
+        "revenue_usd_b": 34.64
+      },
+      {
+        "company": "ibm",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5819,
+        "revenue_usd_b": 67.53
+      },
+      {
+        "company": "cisco",
+        "fiscal_end": "2026-07-25",
+        "gm": 0.6452,
+        "revenue_usd_b": 63.33
+      },
+      {
+        "company": "intel",
+        "fiscal_end": "2025-12-27",
+        "gm": 0.3477,
+        "revenue_usd_b": 52.85
+      },
+      {
+        "company": "qualcomm",
+        "fiscal_end": "2026-09-27",
+        "gm": 0.531,
+        "revenue_usd_b": 43.12
+      },
+      {
+        "company": "micron",
+        "fiscal_end": "2026-09-03",
+        "gm": 0.8072,
+        "revenue_usd_b": 133.19
+      },
+      {
+        "company": "accenture",
+        "fiscal_end": "2026-08-31",
+        "gm": 0.3205,
+        "revenue_usd_b": 74.18
+      }
+    ],
+    "live_http_200_endpoints": 48,
+    "sec_audited_companies_count": 23,
+    "sec_total_audited_revenue_usd_billions": 3036.06,
+    "worldbank_jpn_cpi_latest_pct": 3.1725,
+    "worldbank_jpn_cpi_latest_year": "2025",
+    "worldbank_jpn_gdp_latest_pct": 1.1931,
+    "worldbank_jpn_gdp_latest_year": "2025"
+  },
+  "external_provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+  "generated_at_utc": "2026-12-04T10:39:44.162452+00:00",
+  "receipt_sha256": "afe5123baa1ef960de5fa922ca577831fe9dcfb7bae429d34534830a418d72fc",
+  "schema_version": "win-anygame.gen12-proof.v1",
+  "summary": {
+    "all_5_cooperative_and_matching_benchmarks_certified": true,
+    "cloud_gpu_consortium_nucleolus_beats_shapley_core_stability": true,
+    "cloud_gpu_nucleolus_blocking_excess_usd_k_mo": 0.0,
+    "cloud_gpu_shapley_blocking_excess_usd_k_mo": 6.4478,
+    "gale_shapley_da_all_4_theorems_and_roth_impossibility_verified": true,
+    "gale_shapley_lattice_separation_proposers": 4,
+    "gale_shapley_proposer_misreports_tested": 80,
+    "live_http_200_endpoints": 48,
+    "majority_empty_core_bondareva_shapley_certified": true,
+    "max_bondareva_shapley_duality_gap": 0.0,
+    "max_kohlberg_balance_equation_residual": 2.220446049250313e-16,
+    "sec_audited_companies_count": 23,
+    "sec_total_audited_revenue_usd_billions": 3036.06,
+    "talmud_all_3_estates_exact_and_kohlberg_certified": true,
+    "ttc_agents_strictly_improved": 5,
+    "ttc_strict_core_0_blocking_of_31_and_600_sp_verified": true
+  },
+  "total_elapsed_seconds": 0.122,
+  "ttc_exchange_markets": {
+    "multi_tenant_gpu_slot_exchange_ttc": {
+      "agents_strictly_improved": 5,
+      "allocation": {
+        "Tenant_EU_West": "Slot_EU_A100",
+        "Tenant_JP_Auto": "Slot_JP_T4",
+        "Tenant_UK_Fin": "Slot_UK_T4",
+        "Tenant_US_East": "Slot_US_East_A100",
+        "Tenant_US_West": "Slot_US_West_A100"
+      },
+      "coalitions_audited": 31,
+      "cycles": [
+        [
+          "Tenant_EU_West",
+          "Tenant_US_East",
+          "Tenant_US_West"
+        ],
+        [
+          "Tenant_JP_Auto",
+          "Tenant_UK_Fin"
+        ]
+      ],
+      "individually_rational": true,
+      "market_name": "multi_tenant_gpu_slot_exchange_ttc",
+      "metadata": {
+        "calibration": {
+          "azure_gpu_mean_spot_discount_pct": 60.88,
+          "azure_mean_spot_discount_pct": 80.54,
+          "ecb_usd_to_eur": 0.92362,
+          "ecb_usd_to_gbp": 0.7703,
+          "ecb_usd_to_jpy": 160.35,
+          "worldbank_jpn_cpi_latest_pct": 3.1725,
+          "worldbank_jpn_gdp_latest_pct": 1.1931
+        },
+        "category": "live_calibrated_ttc_exchange",
+        "provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb"
+      },
+      "misreports_tested": 600,
+      "pareto_efficient": true,
+      "strategy_proof_audited": true,
+      "strategy_proof_verified": true,
+      "strict_core_blocking_coalitions": 0,
+      "strict_core_certified": true,
+      "total_rank_improvement": 11
+    }
+  },
+  "two_sided_matching_markets": {
+    "enterprise_saas_vendor_matching_da": {
+      "da_proposer_rounds": 1,
+      "da_receiver_rounds": 4,
+      "ir_violations": 0,
+      "lattice_optimality_verified": true,
+      "lattice_separation_proposers": 4,
+      "market_name": "enterprise_saas_vendor_matching_da",
+      "metadata": {
+        "calibration": {
+          "apple_benchmark_gross_margin": 0.4879,
+          "microsoft_gross_margin": 0.6794,
+          "salesforce_gross_margin": 0.7768,
+          "snowflake_gross_margin": 0.6717,
+          "worldbank_emu_cpi_pct": 2.4661,
+          "worldbank_jpn_cpi_pct": 3.1725,
+          "worldbank_uk_cpi_pct": 3.8831,
+          "worldbank_us_cpi_pct": 2.9495
+        },
+        "category": "live_calibrated_two_sided_matching",
+        "provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb"
+      },
+      "proposer_mean_rank_da_proposer": 1.0,
+      "proposer_mean_rank_da_receiver": 1.8,
+      "proposer_misreports_tested": 80,
+      "proposer_optimal_blocking_pairs": 0,
+      "proposer_optimal_by_receiver": {
+        "Microsoft_Azure_AI": [
+          "FinTech_US",
+          "AutoOEM_EU"
+        ],
+        "Salesforce_Cloud": [
+          "HealthSys_UK",
+          "Retail_US"
+        ],
+        "Snowflake_Data": [
+          "Robotics_JP"
+        ]
+      },
+      "proposer_optimal_matching": {
+        "AutoOEM_EU": "Microsoft_Azure_AI",
+        "FinTech_US": "Microsoft_Azure_AI",
+        "HealthSys_UK": "Salesforce_Cloud",
+        "Retail_US": "Salesforce_Cloud",
+        "Robotics_JP": "Snowflake_Data"
+      },
+      "proposer_strategy_proof_audited": true,
+      "proposer_strategy_proof_verified": true,
+      "receiver_manipulation_example": {
+        "manipulated_matches": [
+          "Retail_US",
+          "FinTech_US"
+        ],
+        "receiver": "Microsoft_Azure_AI",
+        "truncated_list": [
+          "HealthSys_UK",
+          "Retail_US",
+          "FinTech_US"
+        ],
+        "truthful_matches": [
+          "FinTech_US",
+          "AutoOEM_EU"
+        ]
+      },
+      "receiver_manipulation_exists": true,
+      "receiver_optimal_blocking_pairs": 0,
+      "receiver_optimal_by_receiver": {
+        "Microsoft_Azure_AI": [
+          "HealthSys_UK",
+          "Retail_US"
+        ],
+        "Salesforce_Cloud": [
+          "FinTech_US",
+          "AutoOEM_EU"
+        ],
+        "Snowflake_Data": [
+          "Robotics_JP"
+        ]
+      },
+      "receiver_optimal_matching": {
+        "AutoOEM_EU": "Salesforce_Cloud",
+        "FinTech_US": "Salesforce_Cloud",
+        "HealthSys_UK": "Microsoft_Azure_AI",
+        "Retail_US": "Microsoft_Azure_AI",
+        "Robotics_JP": "Snowflake_Data"
+      },
+      "rural_hospitals_theorem_verified": true
+    }
+  }
+}

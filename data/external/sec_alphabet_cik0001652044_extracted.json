@@ -1,0 +1,12 @@
+{
+  "cik": "0001652044",
+  "company": "alphabet",
+  "cost_of_revenue_usd": 162535000000.0,
+  "cost_tag": "CostOfRevenue",
+  "entity_name": "Alphabet Inc.",
+  "fiscal_end": "2025-12-31",
+  "gross_margin_ratio": 0.5965,
+  "marginal_cost_floor_ratio": 0.4035,
+  "revenue_tag": "Revenues",
+  "revenue_usd": 402836000000.0
+}

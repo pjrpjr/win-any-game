@@ -1,0 +1,12 @@
+{
+  "cik": "0001467373",
+  "company": "accenture",
+  "cost_of_revenue_usd": 50407847000.0,
+  "cost_tag": "CostOfGoodsAndServicesSold",
+  "entity_name": "Accenture plc",
+  "fiscal_end": "2026-08-31",
+  "gross_margin_ratio": 0.3205,
+  "marginal_cost_floor_ratio": 0.6795,
+  "revenue_tag": "Revenues",
+  "revenue_usd": 74183445000.0
+}

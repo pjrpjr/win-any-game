@@ -1,0 +1,12 @@
+{
+  "cik": "0000051143",
+  "company": "ibm",
+  "cost_of_revenue_usd": 28238000000.0,
+  "cost_tag": "GrossProfit",
+  "entity_name": "INTERNATIONAL BUSINESS MACHINES CORP",
+  "fiscal_end": "2025-12-31",
+  "gross_margin_ratio": 0.5819,
+  "marginal_cost_floor_ratio": 0.4181,
+  "revenue_tag": "Revenues",
+  "revenue_usd": 67535000000.0
+}

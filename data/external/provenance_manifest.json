@@ -1,0 +1,1450 @@
+{
+  "harvested_at_utc": "2026-12-04T10:30:45.637309+00:00",
+  "manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+  "schema_version": "win-anygame.provenance.v1",
+  "sources": {
+    "cloud_spot": {
+      "game_target": "cloud_spot_bidding_war",
+      "metrics": {
+        "gpu_mean_spot_discount_pct": 60.88,
+        "gpu_paired_sku_count": 10,
+        "gpu_paired_skus": [
+          {
+            "arm_sku": "Standard_NC4as_T4_v3",
+            "discount_pct": 65.7,
+            "on_demand_usd_hr": 0.526,
+            "region": "eastus",
+            "spot_ratio": 0.343,
+            "spot_usd_hr": 0.180418
+          },
+          {
+            "arm_sku": "Standard_NC8as_T4_v3",
+            "discount_pct": 65.7,
+            "on_demand_usd_hr": 0.752,
+            "region": "eastus",
+            "spot_ratio": 0.343,
+            "spot_usd_hr": 0.257936
+          },
+          {
+            "arm_sku": "Standard_NC16as_T4_v3",
+            "discount_pct": 65.7,
+            "on_demand_usd_hr": 1.204,
+            "region": "eastus",
+            "spot_ratio": 0.343,
+            "spot_usd_hr": 0.412972
+          },
+          {
+            "arm_sku": "Standard_NC64as_T4_v3",
+            "discount_pct": 65.7,
+            "on_demand_usd_hr": 4.352,
+            "region": "eastus",
+            "spot_ratio": 0.343,
+            "spot_usd_hr": 1.492736
+          },
+          {
+            "arm_sku": "Standard_NC24ads_A100_v4",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 3.673,
+            "region": "eastus",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.67877
+          },
+          {
+            "arm_sku": "Standard_NC4as_T4_v3",
+            "discount_pct": 46.21,
+            "on_demand_usd_hr": 0.658,
+            "region": "westeurope",
+            "spot_ratio": 0.5379,
+            "spot_usd_hr": 0.353938
+          },
+          {
+            "arm_sku": "Standard_NC8as_T4_v3",
+            "discount_pct": 46.21,
+            "on_demand_usd_hr": 0.94,
+            "region": "westeurope",
+            "spot_ratio": 0.5379,
+            "spot_usd_hr": 0.505626
+          },
+          {
+            "arm_sku": "Standard_NC16as_T4_v3",
+            "discount_pct": 46.22,
+            "on_demand_usd_hr": 1.505,
+            "region": "westeurope",
+            "spot_ratio": 0.5378,
+            "spot_usd_hr": 0.809389
+          },
+          {
+            "arm_sku": "Standard_NC64as_T4_v3",
+            "discount_pct": 46.21,
+            "on_demand_usd_hr": 5.44,
+            "region": "westeurope",
+            "spot_ratio": 0.5379,
+            "spot_usd_hr": 2.926176
+          },
+          {
+            "arm_sku": "Standard_NC24ads_A100_v4",
+            "discount_pct": 79.68,
+            "on_demand_usd_hr": 4.775,
+            "region": "westeurope",
+            "spot_ratio": 0.2032,
+            "spot_usd_hr": 0.97028
+          }
+        ],
+        "gpu_regions": [
+          "eastus",
+          "westeurope"
+        ],
+        "hyperscaler_cloud_vendors": [
+          {
+            "cik": "0000789019",
+            "company": "microsoft",
+            "cost_of_revenue_usd": 106374000000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "MICROSOFT CORP",
+            "fiscal_end": "2026-06-30",
+            "gross_margin_ratio": 0.6794,
+            "marginal_cost_floor_ratio": 0.3206,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 331839000000.0
+          },
+          {
+            "cik": "0001652044",
+            "company": "alphabet",
+            "cost_of_revenue_usd": 162535000000.0,
+            "cost_tag": "CostOfRevenue",
+            "entity_name": "Alphabet Inc.",
+            "fiscal_end": "2025-12-31",
+            "gross_margin_ratio": 0.5965,
+            "marginal_cost_floor_ratio": 0.4035,
+            "revenue_tag": "Revenues",
+            "revenue_usd": 402836000000.0
+          },
+          {
+            "cik": "0001018724",
+            "company": "amazon",
+            "cost_of_revenue_usd": 356414000000.0,
+            "cost_tag": "CostOfGoodsAndServicesSold",
+            "entity_name": "AMAZON.COM, INC.",
+            "fiscal_end": "2025-12-31",
+            "gross_margin_ratio": 0.5029,
+            "marginal_cost_floor_ratio": 0.4971,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 716924000000.0
+          },
+          {
+            "cik": "0001045810",
+            "company": "nvidia",
+            "cost_of_revenue_usd": 62475000000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "NVIDIA CORP",
+            "fiscal_end": "2026-01-25",
+            "gross_margin_ratio": 0.7107,
+            "marginal_cost_floor_ratio": 0.2893,
+            "revenue_tag": "Revenues",
+            "revenue_usd": 215938000000.0
+          },
+          {
+            "cik": "0001326801",
+            "company": "meta",
+            "cost_of_revenue_usd": 36175000000.0,
+            "cost_tag": "CostOfRevenue",
+            "entity_name": "Meta Platforms, Inc.",
+            "fiscal_end": "2025-12-31",
+            "gross_margin_ratio": 0.82,
+            "marginal_cost_floor_ratio": 0.18,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 200966000000.0
+          },
+          {
+            "cik": "0000320193",
+            "company": "apple",
+            "cost_of_revenue_usd": 245232000000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "Apple Inc.",
+            "fiscal_end": "2026-09-26",
+            "gross_margin_ratio": 0.4879,
+            "marginal_cost_floor_ratio": 0.5121,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 478834000000.0
+          },
+          {
+            "cik": "0001730168",
+            "company": "broadcom",
+            "cost_of_revenue_usd": 20593000000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "Broadcom Inc.",
+            "fiscal_end": "2025-11-02",
+            "gross_margin_ratio": 0.6777,
+            "marginal_cost_floor_ratio": 0.3223,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 63887000000.0
+          },
+          {
+            "cik": "0000002488",
+            "company": "amd",
+            "cost_of_revenue_usd": 17487000000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "ADVANCED MICRO DEVICES INC",
+            "fiscal_end": "2025-12-27",
+            "gross_margin_ratio": 0.4952,
+            "marginal_cost_floor_ratio": 0.5048,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 34639000000.0
+          },
+          {
+            "cik": "0000051143",
+            "company": "ibm",
+            "cost_of_revenue_usd": 28238000000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "INTERNATIONAL BUSINESS MACHINES CORP",
+            "fiscal_end": "2025-12-31",
+            "gross_margin_ratio": 0.5819,
+            "marginal_cost_floor_ratio": 0.4181,
+            "revenue_tag": "Revenues",
+            "revenue_usd": 67535000000.0
+          },
+          {
+            "cik": "0000858877",
+            "company": "cisco",
+            "cost_of_revenue_usd": 22465000000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "CISCO SYSTEMS, INC.",
+            "fiscal_end": "2026-07-25",
+            "gross_margin_ratio": 0.6452,
+            "marginal_cost_floor_ratio": 0.3548,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 63325000000.0
+          },
+          {
+            "cik": "0000050863",
+            "company": "intel",
+            "cost_of_revenue_usd": 34478000000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "Intel Corporation",
+            "fiscal_end": "2025-12-27",
+            "gross_margin_ratio": 0.3477,
+            "marginal_cost_floor_ratio": 0.6523,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 52853000000.0
+          },
+          {
+            "cik": "0000804328",
+            "company": "qualcomm",
+            "cost_of_revenue_usd": 20222000000.0,
+            "cost_tag": "CostOfRevenue",
+            "entity_name": "QUALCOMM INC/DE",
+            "fiscal_end": "2026-09-27",
+            "gross_margin_ratio": 0.531,
+            "marginal_cost_floor_ratio": 0.469,
+            "revenue_tag": "Revenues",
+            "revenue_usd": 43120000000.0
+          },
+          {
+            "cik": "0000723125",
+            "company": "micron",
+            "cost_of_revenue_usd": 25684000000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "Micron Technology,\u00a0Inc.",
+            "fiscal_end": "2026-09-03",
+            "gross_margin_ratio": 0.8072,
+            "marginal_cost_floor_ratio": 0.1928,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 133188000000.0
+          },
+          {
+            "cik": "0001467373",
+            "company": "accenture",
+            "cost_of_revenue_usd": 50407847000.0,
+            "cost_tag": "CostOfGoodsAndServicesSold",
+            "entity_name": "Accenture plc",
+            "fiscal_end": "2026-08-31",
+            "gross_margin_ratio": 0.3205,
+            "marginal_cost_floor_ratio": 0.6795,
+            "revenue_tag": "Revenues",
+            "revenue_usd": 74183445000.0
+          }
+        ],
+        "hyperscaler_mean_gross_margin_ratio": 0.586,
+        "mean_spot_discount_pct": 80.54,
+        "mean_spot_to_ondemand_ratio": 0.1946,
+        "median_ondemand_usd_hr": 0.321,
+        "median_spot_usd_hr": 0.0593,
+        "paired_sku_count": 24,
+        "paired_skus": [
+          {
+            "arm_sku": "Standard_D2s_v5",
+            "discount_pct": 78.89,
+            "on_demand_usd_hr": 0.096,
+            "region": "eastus",
+            "spot_ratio": 0.2111,
+            "spot_usd_hr": 0.020266
+          },
+          {
+            "arm_sku": "Standard_D4s_v5",
+            "discount_pct": 78.89,
+            "on_demand_usd_hr": 0.192,
+            "region": "eastus",
+            "spot_ratio": 0.2111,
+            "spot_usd_hr": 0.040531
+          },
+          {
+            "arm_sku": "Standard_D8s_v5",
+            "discount_pct": 78.89,
+            "on_demand_usd_hr": 0.384,
+            "region": "eastus",
+            "spot_ratio": 0.2111,
+            "spot_usd_hr": 0.081062
+          },
+          {
+            "arm_sku": "Standard_D16s_v5",
+            "discount_pct": 78.89,
+            "on_demand_usd_hr": 0.768,
+            "region": "eastus",
+            "spot_ratio": 0.2111,
+            "spot_usd_hr": 0.162125
+          },
+          {
+            "arm_sku": "Standard_E4s_v5",
+            "discount_pct": 78.94,
+            "on_demand_usd_hr": 0.252,
+            "region": "eastus",
+            "spot_ratio": 0.2106,
+            "spot_usd_hr": 0.053071
+          },
+          {
+            "arm_sku": "Standard_E8s_v5",
+            "discount_pct": 78.94,
+            "on_demand_usd_hr": 0.504,
+            "region": "eastus",
+            "spot_ratio": 0.2106,
+            "spot_usd_hr": 0.106142
+          },
+          {
+            "arm_sku": "Standard_F4s_v2",
+            "discount_pct": 77.59,
+            "on_demand_usd_hr": 0.169,
+            "region": "eastus",
+            "spot_ratio": 0.2241,
+            "spot_usd_hr": 0.037873
+          },
+          {
+            "arm_sku": "Standard_F8s_v2",
+            "discount_pct": 77.59,
+            "on_demand_usd_hr": 0.338,
+            "region": "eastus",
+            "spot_ratio": 0.2241,
+            "spot_usd_hr": 0.075746
+          },
+          {
+            "arm_sku": "Standard_D2s_v5",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.096,
+            "region": "westus2",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.017741
+          },
+          {
+            "arm_sku": "Standard_D4s_v5",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.192,
+            "region": "westus2",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.035482
+          },
+          {
+            "arm_sku": "Standard_D8s_v5",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.384,
+            "region": "westus2",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.070963
+          },
+          {
+            "arm_sku": "Standard_D16s_v5",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.768,
+            "region": "westus2",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.141926
+          },
+          {
+            "arm_sku": "Standard_E4s_v5",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.252,
+            "region": "westus2",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.04657
+          },
+          {
+            "arm_sku": "Standard_E8s_v5",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.504,
+            "region": "westus2",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.093139
+          },
+          {
+            "arm_sku": "Standard_F4s_v2",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.169,
+            "region": "westus2",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.031231
+          },
+          {
+            "arm_sku": "Standard_F8s_v2",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.338,
+            "region": "westus2",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.062462
+          },
+          {
+            "arm_sku": "Standard_D2s_v5",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.115,
+            "region": "westeurope",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.021252
+          },
+          {
+            "arm_sku": "Standard_D4s_v5",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.23,
+            "region": "westeurope",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.042504
+          },
+          {
+            "arm_sku": "Standard_D8s_v5",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.46,
+            "region": "westeurope",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.085008
+          },
+          {
+            "arm_sku": "Standard_D16s_v5",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.92,
+            "region": "westeurope",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.170016
+          },
+          {
+            "arm_sku": "Standard_E4s_v5",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.304,
+            "region": "westeurope",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.056179
+          },
+          {
+            "arm_sku": "Standard_E8s_v5",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.608,
+            "region": "westeurope",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.112358
+          },
+          {
+            "arm_sku": "Standard_F4s_v2",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.194,
+            "region": "westeurope",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.035851
+          },
+          {
+            "arm_sku": "Standard_F8s_v2",
+            "discount_pct": 81.52,
+            "on_demand_usd_hr": 0.388,
+            "region": "westeurope",
+            "spot_ratio": 0.1848,
+            "spot_usd_hr": 0.071702
+          }
+        ],
+        "region": "multi_region_eastus_westus2_westeurope",
+        "region_summary": {
+          "eastus": {
+            "mean_discount_pct": 78.58,
+            "mean_spot_ratio": 0.2142,
+            "paired_skus": 8
+          },
+          "westeurope": {
+            "mean_discount_pct": 81.52,
+            "mean_spot_ratio": 0.1848,
+            "paired_skus": 8
+          },
+          "westus2": {
+            "mean_discount_pct": 81.52,
+            "mean_spot_ratio": 0.1848,
+            "paired_skus": 8
+          }
+        },
+        "regions": [
+          "eastus",
+          "westeurope",
+          "westus2"
+        ],
+        "spot_items_sampled": 24
+      },
+      "receipts": [
+        {
+          "bytes": 86970,
+          "file": "azure_vm_spot_ondemand_raw.json",
+          "http_status": 200,
+          "sha256": "c41016e30ceb957b4ad04dff9a7685942baaa1a66a561acf6fe5ac4c98d45233",
+          "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&%24filter=%28armRegionName%20eq%20%27eastus%27%20or%20armRegionName%20eq%20%27westus2%27%20or%20armRegionName%20eq%20%27westeurope%27%29%20and%20serviceName%20eq%20%27Virtual%20Machines%27%20and%20priceType%20eq%20%27Consumption%27%20and%20%28armSkuName%20eq%20%27Standard_D2s_v5%27%20or%20armSkuName%20eq%20%27Standard_D4s_v5%27%20or%20armSkuName%20eq%20%27Standard_D8s_v5%27%20or%20armSkuName%20eq%20%27Standard_D16s_v5%27%20or%20armSkuName%20eq%20%27Standard_E4s_v5%27%20or%20armSkuName%20eq%20%27Standard_E8s_v5%27%20or%20armSkuName%20eq%20%27Standard_F4s_v2%27%20or%20armSkuName%20eq%20%27Standard_F8s_v2%27%29"
+        },
+        {
+          "bytes": 18668,
+          "file": "azure_gpu_spot_ondemand_raw.json",
+          "http_status": 200,
+          "sha256": "87d0879ab03820005ed772f26dbe2393898c6cd795ea3c1b47c0180aa5de509d",
+          "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&%24filter=armRegionName%20eq%20%27eastus%27%20and%20serviceName%20eq%20%27Virtual%20Machines%27%20and%20priceType%20eq%20%27Consumption%27%20and%20%28armSkuName%20eq%20%27Standard_NC4as_T4_v3%27%20or%20armSkuName%20eq%20%27Standard_NC8as_T4_v3%27%20or%20armSkuName%20eq%20%27Standard_NC16as_T4_v3%27%20or%20armSkuName%20eq%20%27Standard_NC64as_T4_v3%27%20or%20armSkuName%20eq%20%27Standard_NC24ads_A100_v4%27%29"
+        },
+        {
+          "bytes": 18786,
+          "file": "azure_gpu_eu_spot_raw.json",
+          "http_status": 200,
+          "sha256": "252862611910a123978dd543b484bc95bea1dfec6302f333ea3f091ef63e07c2",
+          "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&%24filter=armRegionName%20eq%20%27westeurope%27%20and%20serviceName%20eq%20%27Virtual%20Machines%27%20and%20priceType%20eq%20%27Consumption%27%20and%20%28armSkuName%20eq%20%27Standard_NC4as_T4_v3%27%20or%20armSkuName%20eq%20%27Standard_NC8as_T4_v3%27%20or%20armSkuName%20eq%20%27Standard_NC16as_T4_v3%27%20or%20armSkuName%20eq%20%27Standard_NC64as_T4_v3%27%20or%20armSkuName%20eq%20%27Standard_NC24ads_A100_v4%27%29"
+        },
+        {
+          "file": "sec_microsoft_cik0000789019_extracted.json",
+          "file_sha256": "4e1ea51f663f00a120ff5deeda35038b2794c63dc15be97c2e1aa62c7035eb34",
+          "http_status": 200,
+          "raw_payload_bytes": 4938072,
+          "raw_payload_sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json"
+        },
+        {
+          "file": "sec_alphabet_cik0001652044_extracted.json",
+          "file_sha256": "72f6b0e8d4a5f2c69eceec3d2fa4ddd38dc9998e0d66d64351f453a460d7cfca",
+          "http_status": 200,
+          "raw_payload_bytes": 3251685,
+          "raw_payload_sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json"
+        },
+        {
+          "file": "sec_amazon_cik0001018724_extracted.json",
+          "file_sha256": "2c43df2a6ea9e526c17cab46cce2b2aa2d696cca073c3274e5ae2544f75f8b6f",
+          "http_status": 200,
+          "raw_payload_bytes": 4554378,
+          "raw_payload_sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json"
+        },
+        {
+          "file": "sec_nvidia_cik0001045810_extracted.json",
+          "file_sha256": "fd36e3adac6d348f30bff05e0147acd99d6fe9ae5a041e8e97580fcc6aff408b",
+          "http_status": 200,
+          "raw_payload_bytes": 4092966,
+          "raw_payload_sha256": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
+        },
+        {
+          "file": "sec_meta_cik0001326801_extracted.json",
+          "file_sha256": "92f999b477a096d4ccbfd9bd109ba7bc01dadc658f3f89e12f8ac6bc800c4ebf",
+          "http_status": 200,
+          "raw_payload_bytes": 2810958,
+          "raw_payload_sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json"
+        },
+        {
+          "file": "sec_apple_cik0000320193_extracted.json",
+          "file_sha256": "293f13ae3ef21355af61f176dbef76ac9f8f09ce9eefa6fb7393be1604a67a23",
+          "http_status": 200,
+          "raw_payload_bytes": 3859564,
+          "raw_payload_sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json"
+        },
+        {
+          "file": "sec_broadcom_cik0001730168_extracted.json",
+          "file_sha256": "764cb3cbc9ca93a11f56525fc5e8790191a4b3bb797d52e5dd807f2bcc1bd6ff",
+          "http_status": 200,
+          "raw_payload_bytes": 2351559,
+          "raw_payload_sha256": "3bdb6644c12addf1e63c4dc861008d7804fbf3d3f5aa6eb9b97f72c0e89a7adf",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json"
+        },
+        {
+          "file": "sec_amd_cik0000002488_extracted.json",
+          "file_sha256": "55ec8bb1ddf439674ba51154d7f2a3fdfc06c9ea2ca8fbe3facc4fb21e07cf4c",
+          "http_status": 200,
+          "raw_payload_bytes": 3733700,
+          "raw_payload_sha256": "dcde3491321ccee802ee64ede0c7253ea4f7e4708709122b685ba2a1d7488be8",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json"
+        },
+        {
+          "file": "sec_ibm_cik0000051143_extracted.json",
+          "file_sha256": "69749c2edb2560d05468fcb0353ea78fe48cd5587a9388cec3cf7aa54deaa11b",
+          "http_status": 200,
+          "raw_payload_bytes": 5720236,
+          "raw_payload_sha256": "1bfd701ddbd3a171d7e1279a78f8ba305d85784ff0335a3c736ffec460750ab2",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000051143.json"
+        },
+        {
+          "file": "sec_cisco_cik0000858877_extracted.json",
+          "file_sha256": "0566459d98b4f61f4667e0c9b96e60a5ee1a65cf95e642b4839cac93ee52c4cb",
+          "http_status": 200,
+          "raw_payload_bytes": 6243408,
+          "raw_payload_sha256": "b3d819b7b4a3677b36c3e3ee385d868aac6730501150dba541c542de17af7250",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000858877.json"
+        },
+        {
+          "file": "sec_intel_cik0000050863_extracted.json",
+          "file_sha256": "6d7829ec0b1227f4f2972657e91dc1383352082b85d70eb36d31a555cb2f2714",
+          "http_status": 200,
+          "raw_payload_bytes": 4363467,
+          "raw_payload_sha256": "9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json"
+        },
+        {
+          "file": "sec_qualcomm_cik0000804328_extracted.json",
+          "file_sha256": "42511a43d94eb3887a50045f26bd7c8140c8c11018775a9eee68a36a6086d651",
+          "http_status": 200,
+          "raw_payload_bytes": 4438530,
+          "raw_payload_sha256": "8815957bbed4b0e3fedfd885ab4f8eba03cecf735a67aca37f6e7c0467541fbe",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000804328.json"
+        },
+        {
+          "file": "sec_micron_cik0000723125_extracted.json",
+          "file_sha256": "620b830e07137a2b21fbe336508657d7c4a31d1b6444b1cfc69bd5ec0ff4dd89",
+          "http_status": 200,
+          "raw_payload_bytes": 4157290,
+          "raw_payload_sha256": "56d14301d93e62b0bef324765be8c70ac7519413b0ba005836886532ceb2aa5f",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json"
+        },
+        {
+          "file": "sec_accenture_cik0001467373_extracted.json",
+          "file_sha256": "613ee0b0ab307c42e9b4ebf8ebd3f5ea690983bd7283f58fba796280eca4d680",
+          "http_status": 200,
+          "raw_payload_bytes": 4491185,
+          "raw_payload_sha256": "83258e85f0e5ef6d55fe62cb43365d5bb764c3eb0786f05c13c57becd99d5fd8",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467373.json"
+        }
+      ],
+      "source_id": "azure_retail_vm_spot_pricing"
+    },
+    "macro_discount_and_priors": {
+      "game_target": "multi_round_discounting_and_bayesian_priors",
+      "metrics": {
+        "ecb_fx_date": "2026-12-03",
+        "ecb_usd_to_eur": 0.92362,
+        "ecb_usd_to_gbp": 0.7703,
+        "ecb_usd_to_jpy": 160.35,
+        "implied_annual_discount_factor": 0.961409,
+        "polymarket_active_markets_sampled": 10,
+        "polymarket_top_priors": [
+          {
+            "outcome_probs": [
+              0.9995,
+              0.0005
+            ],
+            "question": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+            "volume_24hr_usd": 2306358.69
+          },
+          {
+            "outcome_probs": [
+              0.0015,
+              0.9985
+            ],
+            "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+            "volume_24hr_usd": 1648411.09
+          },
+          {
+            "outcome_probs": [
+              0.0135,
+              0.9865
+            ],
+            "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+            "volume_24hr_usd": 1413042.74
+          },
+          {
+            "outcome_probs": [
+              0.877,
+              0.123
+            ],
+            "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+            "volume_24hr_usd": 1184115.02
+          },
+          {
+            "outcome_probs": [
+              0.471,
+              0.529
+            ],
+            "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+            "volume_24hr_usd": 1164253.1
+          }
+        ],
+        "polymarket_total_24hr_volume_usd": 12151394.95,
+        "treasury_bills_pct": 4.014,
+        "treasury_notes_pct": 3.399,
+        "treasury_record_date": "2026-10-31",
+        "treasury_total_marketable_pct": 3.57,
+        "worldbank_aus_cpi_latest_pct": 2.874,
+        "worldbank_aus_cpi_latest_year": "2025",
+        "worldbank_aus_cpi_series": [
+          {
+            "aus_cpi_pct": 2.874,
+            "year": "2025"
+          },
+          {
+            "aus_cpi_pct": 3.1666,
+            "year": "2024"
+          },
+          {
+            "aus_cpi_pct": 5.597,
+            "year": "2023"
+          },
+          {
+            "aus_cpi_pct": 6.5941,
+            "year": "2022"
+          },
+          {
+            "aus_cpi_pct": 2.8639,
+            "year": "2021"
+          }
+        ],
+        "worldbank_aus_gdp_latest_pct": 1.3504,
+        "worldbank_aus_gdp_latest_year": "2025",
+        "worldbank_aus_gdp_series": [
+          {
+            "aus_gdp_growth_pct": 1.3504,
+            "year": "2025"
+          },
+          {
+            "aus_gdp_growth_pct": 1.3734,
+            "year": "2024"
+          },
+          {
+            "aus_gdp_growth_pct": 3.5838,
+            "year": "2023"
+          },
+          {
+            "aus_gdp_growth_pct": 4.253,
+            "year": "2022"
+          },
+          {
+            "aus_gdp_growth_pct": 2.0069,
+            "year": "2021"
+          }
+        ],
+        "worldbank_can_cpi_latest_pct": 2.0723,
+        "worldbank_can_cpi_latest_year": "2025",
+        "worldbank_can_cpi_series": [
+          {
+            "can_cpi_pct": 2.0723,
+            "year": "2025"
+          },
+          {
+            "can_cpi_pct": 2.3816,
+            "year": "2024"
+          },
+          {
+            "can_cpi_pct": 3.879,
+            "year": "2023"
+          },
+          {
+            "can_cpi_pct": 6.8028,
+            "year": "2022"
+          },
+          {
+            "can_cpi_pct": 3.3952,
+            "year": "2021"
+          }
+        ],
+        "worldbank_can_gdp_latest_pct": 1.7427,
+        "worldbank_can_gdp_latest_year": "2025",
+        "worldbank_can_gdp_series": [
+          {
+            "can_gdp_growth_pct": 1.7427,
+            "year": "2025"
+          },
+          {
+            "can_gdp_growth_pct": 2.0463,
+            "year": "2024"
+          },
+          {
+            "can_gdp_growth_pct": 1.9531,
+            "year": "2023"
+          },
+          {
+            "can_gdp_growth_pct": 4.6954,
+            "year": "2022"
+          },
+          {
+            "can_gdp_growth_pct": 5.9505,
+            "year": "2021"
+          }
+        ],
+        "worldbank_emu_cpi_latest_pct": 2.4661,
+        "worldbank_emu_cpi_latest_year": "2025",
+        "worldbank_emu_cpi_series": [
+          {
+            "emu_cpi_pct": 2.4661,
+            "year": "2025"
+          },
+          {
+            "emu_cpi_pct": 2.2565,
+            "year": "2024"
+          },
+          {
+            "emu_cpi_pct": 5.9464,
+            "year": "2023"
+          },
+          {
+            "emu_cpi_pct": 8.5469,
+            "year": "2022"
+          },
+          {
+            "emu_cpi_pct": 2.5269,
+            "year": "2021"
+          }
+        ],
+        "worldbank_emu_gdp_latest_pct": 1.4111,
+        "worldbank_emu_gdp_latest_year": "2025",
+        "worldbank_emu_gdp_series": [
+          {
+            "emu_gdp_growth_pct": 1.4111,
+            "year": "2025"
+          },
+          {
+            "emu_gdp_growth_pct": 0.9387,
+            "year": "2024"
+          },
+          {
+            "emu_gdp_growth_pct": 0.4601,
+            "year": "2023"
+          },
+          {
+            "emu_gdp_growth_pct": 3.6647,
+            "year": "2022"
+          },
+          {
+            "emu_gdp_growth_pct": 6.4435,
+            "year": "2021"
+          }
+        ],
+        "worldbank_jpn_cpi_latest_pct": 3.1725,
+        "worldbank_jpn_cpi_latest_year": "2025",
+        "worldbank_jpn_cpi_series": [
+          {
+            "jpn_cpi_pct": 3.1725,
+            "year": "2025"
+          },
+          {
+            "jpn_cpi_pct": 2.7385,
+            "year": "2024"
+          },
+          {
+            "jpn_cpi_pct": 3.2681,
+            "year": "2023"
+          },
+          {
+            "jpn_cpi_pct": 2.4977,
+            "year": "2022"
+          },
+          {
+            "jpn_cpi_pct": -0.2334,
+            "year": "2021"
+          }
+        ],
+        "worldbank_jpn_gdp_latest_pct": 1.1931,
+        "worldbank_jpn_gdp_latest_year": "2025",
+        "worldbank_jpn_gdp_series": [
+          {
+            "jpn_gdp_growth_pct": 1.1931,
+            "year": "2025"
+          },
+          {
+            "jpn_gdp_growth_pct": -0.2401,
+            "year": "2024"
+          },
+          {
+            "jpn_gdp_growth_pct": 0.7208,
+            "year": "2023"
+          },
+          {
+            "jpn_gdp_growth_pct": 1.3316,
+            "year": "2022"
+          },
+          {
+            "jpn_gdp_growth_pct": 3.5642,
+            "year": "2021"
+          }
+        ],
+        "worldbank_kor_cpi_latest_pct": 2.1231,
+        "worldbank_kor_cpi_latest_year": "2025",
+        "worldbank_kor_cpi_series": [
+          {
+            "kor_cpi_pct": 2.1231,
+            "year": "2025"
+          },
+          {
+            "kor_cpi_pct": 2.3217,
+            "year": "2024"
+          },
+          {
+            "kor_cpi_pct": 3.5975,
+            "year": "2023"
+          },
+          {
+            "kor_cpi_pct": 5.0895,
+            "year": "2022"
+          },
+          {
+            "kor_cpi_pct": 2.4983,
+            "year": "2021"
+          }
+        ],
+        "worldbank_kor_gdp_latest_pct": 1.007,
+        "worldbank_kor_gdp_latest_year": "2025",
+        "worldbank_kor_gdp_series": [
+          {
+            "kor_gdp_growth_pct": 1.007,
+            "year": "2025"
+          },
+          {
+            "kor_gdp_growth_pct": 2.0036,
+            "year": "2024"
+          },
+          {
+            "kor_gdp_growth_pct": 1.583,
+            "year": "2023"
+          },
+          {
+            "kor_gdp_growth_pct": 2.7276,
+            "year": "2022"
+          },
+          {
+            "kor_gdp_growth_pct": 4.613,
+            "year": "2021"
+          }
+        ],
+        "worldbank_sgp_cpi_latest_pct": 0.903,
+        "worldbank_sgp_cpi_latest_year": "2025",
+        "worldbank_sgp_cpi_series": [
+          {
+            "sgp_cpi_pct": 0.903,
+            "year": "2025"
+          },
+          {
+            "sgp_cpi_pct": 2.3895,
+            "year": "2024"
+          },
+          {
+            "sgp_cpi_pct": 4.8337,
+            "year": "2023"
+          },
+          {
+            "sgp_cpi_pct": 6.131,
+            "year": "2022"
+          },
+          {
+            "sgp_cpi_pct": 2.3161,
+            "year": "2021"
+          }
+        ],
+        "worldbank_sgp_gdp_latest_pct": 5.0259,
+        "worldbank_sgp_gdp_latest_year": "2025",
+        "worldbank_sgp_gdp_series": [
+          {
+            "sgp_gdp_growth_pct": 5.0259,
+            "year": "2025"
+          },
+          {
+            "sgp_gdp_growth_pct": 5.3435,
+            "year": "2024"
+          },
+          {
+            "sgp_gdp_growth_pct": 1.4503,
+            "year": "2023"
+          },
+          {
+            "sgp_gdp_growth_pct": 4.0103,
+            "year": "2022"
+          },
+          {
+            "sgp_gdp_growth_pct": 10.1411,
+            "year": "2021"
+          }
+        ],
+        "worldbank_uk_cpi_latest_pct": 3.8831,
+        "worldbank_uk_cpi_latest_year": "2025",
+        "worldbank_uk_cpi_series": [
+          {
+            "uk_cpi_pct": 3.8831,
+            "year": "2025"
+          },
+          {
+            "uk_cpi_pct": 3.2716,
+            "year": "2024"
+          },
+          {
+            "uk_cpi_pct": 6.794,
+            "year": "2023"
+          },
+          {
+            "uk_cpi_pct": 7.922,
+            "year": "2022"
+          },
+          {
+            "uk_cpi_pct": 2.5184,
+            "year": "2021"
+          }
+        ],
+        "worldbank_uk_gdp_latest_pct": 1.3884,
+        "worldbank_uk_gdp_latest_year": "2025",
+        "worldbank_uk_gdp_series": [
+          {
+            "uk_gdp_growth_pct": 1.3884,
+            "year": "2025"
+          },
+          {
+            "uk_gdp_growth_pct": 1.0803,
+            "year": "2024"
+          },
+          {
+            "uk_gdp_growth_pct": 0.2717,
+            "year": "2023"
+          },
+          {
+            "uk_gdp_growth_pct": 5.1497,
+            "year": "2022"
+          },
+          {
+            "uk_gdp_growth_pct": 8.5431,
+            "year": "2021"
+          }
+        ],
+        "worldbank_us_cpi_latest_pct": 2.9495,
+        "worldbank_us_cpi_latest_year": "2024",
+        "worldbank_us_cpi_series": [
+          {
+            "us_cpi_pct": 2.9495,
+            "year": "2024"
+          },
+          {
+            "us_cpi_pct": 4.1163,
+            "year": "2023"
+          },
+          {
+            "us_cpi_pct": 8.0028,
+            "year": "2022"
+          },
+          {
+            "us_cpi_pct": 4.6979,
+            "year": "2021"
+          }
+        ],
+        "worldbank_us_gdp_latest_pct": 2.1614,
+        "worldbank_us_gdp_latest_year": "2025",
+        "worldbank_us_gdp_series": [
+          {
+            "us_gdp_growth_pct": 2.1614,
+            "year": "2025"
+          },
+          {
+            "us_gdp_growth_pct": 2.7932,
+            "year": "2024"
+          },
+          {
+            "us_gdp_growth_pct": 2.9344,
+            "year": "2023"
+          },
+          {
+            "us_gdp_growth_pct": 2.5242,
+            "year": "2022"
+          },
+          {
+            "us_gdp_growth_pct": 6.152,
+            "year": "2021"
+          }
+        ]
+      },
+      "receipts": [
+        {
+          "bytes": 6435,
+          "file": "us_treasury_rates_raw.json",
+          "http_status": 200,
+          "sha256": "982639243247396c32cc3a84508304ea03e46220541b630d74d892ed74475f45",
+          "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/avg_interest_rates?sort=-record_date&page[size]=15"
+        },
+        {
+          "bytes": 91660,
+          "file": "polymarket_macro_priors_raw.json",
+          "http_status": 200,
+          "sha256": "018809b3faeac66b2c56495d6f007144754138aef785958a5e6376efdc0e4bf3",
+          "url": "https://gamma-api.polymarket.com/markets?active=true&closed=false&limit=10&order=volume24hr&ascending=false"
+        },
+        {
+          "bytes": 97,
+          "file": "ecb_fx_rates_raw.json",
+          "http_status": 200,
+          "sha256": "9c8572d02827e8420faca87de8a9a2529aea79a951e53c0629075ba67c58c832",
+          "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=EUR,GBP,JPY"
+        },
+        {
+          "bytes": 1244,
+          "file": "worldbank_us_cpi_raw.json",
+          "http_status": 200,
+          "sha256": "98db1754a16c492732255bb2f1615527d07c6e2e6328275a93dbfeab4e13e2e9",
+          "url": "https://api.worldbank.org/v2/country/USA/indicator/FP.CPI.TOTL.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1235,
+          "file": "worldbank_emu_cpi_raw.json",
+          "http_status": 200,
+          "sha256": "18426d5e22a96011e08ad0883a75295e5f599449300140deaddd3077cb65e989",
+          "url": "https://api.worldbank.org/v2/country/EMU/indicator/FP.CPI.TOTL.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1191,
+          "file": "worldbank_us_gdp_raw.json",
+          "http_status": 200,
+          "sha256": "828bea4a2d5385e8487e2e26fc7f4380252aca047f8b619eb44ea8d1e7895ed4",
+          "url": "https://api.worldbank.org/v2/country/USA/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1172,
+          "file": "worldbank_emu_gdp_raw.json",
+          "http_status": 200,
+          "sha256": "57fdb847764e2f95657cf59683f95649fc4650763d48146a9f38763631d985de",
+          "url": "https://api.worldbank.org/v2/country/EMU/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1260,
+          "file": "worldbank_uk_cpi_raw.json",
+          "http_status": 200,
+          "sha256": "8865e85323bb4062ac3a899d1e87deccfcda059602c4fd0265fc1f48a9c73f05",
+          "url": "https://api.worldbank.org/v2/country/GBR/indicator/FP.CPI.TOTL.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1196,
+          "file": "worldbank_uk_gdp_raw.json",
+          "http_status": 200,
+          "sha256": "8528165cc1ba4cdca2eefdae0ea52dc74f086eb67ddd801108e4e92ad6b2fe86",
+          "url": "https://api.worldbank.org/v2/country/GBR/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1217,
+          "file": "worldbank_jpn_cpi_raw.json",
+          "http_status": 200,
+          "sha256": "1f2d63e511db02b4e4caf879be6ec5a9cf0042fcd314358ed9a2ef0bb0100273",
+          "url": "https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1154,
+          "file": "worldbank_jpn_gdp_raw.json",
+          "http_status": 200,
+          "sha256": "f8061774513d31e8fce23533626cfceac64f883089ff39f4e82a2257c5e68627",
+          "url": "https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1221,
+          "file": "worldbank_can_cpi_raw.json",
+          "http_status": 200,
+          "sha256": "29b126651fb330429e0cc3b721c0e5c27c84b0c864e2bfb374df095d7fb4e6df",
+          "url": "https://api.worldbank.org/v2/country/CAN/indicator/FP.CPI.TOTL.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1156,
+          "file": "worldbank_can_gdp_raw.json",
+          "http_status": 200,
+          "sha256": "326affee740fe070658be1f4c2b847d69e28e84e05be5dfa890bfc11063fc2c9",
+          "url": "https://api.worldbank.org/v2/country/CAN/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1236,
+          "file": "worldbank_aus_cpi_raw.json",
+          "http_status": 200,
+          "sha256": "a8cdb7731ba956c7936da5ac706a82f77b3756dbf6ec8728fa305c6a696af3c9",
+          "url": "https://api.worldbank.org/v2/country/AUS/indicator/FP.CPI.TOTL.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1171,
+          "file": "worldbank_aus_gdp_raw.json",
+          "http_status": 200,
+          "sha256": "0d8ac11c611047d7eb8bf5d7ce62fd44d56363f459b6c0aa2eaaa908242f27ac",
+          "url": "https://api.worldbank.org/v2/country/AUS/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1245,
+          "file": "worldbank_kor_cpi_raw.json",
+          "http_status": 200,
+          "sha256": "a1b5f720612a7077fdee759df328f39357a74ef612edde70dd92f79f8c877ee4",
+          "url": "https://api.worldbank.org/v2/country/KOR/indicator/FP.CPI.TOTL.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1181,
+          "file": "worldbank_kor_gdp_raw.json",
+          "http_status": 200,
+          "sha256": "5715b035ebed504508c437ec496f34ded512711b71604d68a24f7082ebad0cc4",
+          "url": "https://api.worldbank.org/v2/country/KOR/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1237,
+          "file": "worldbank_sgp_cpi_raw.json",
+          "http_status": 200,
+          "sha256": "6fb001326ac8d7fbead709bf7aee7b6feb7c92e042a1c76a9c61a24baa5b5c89",
+          "url": "https://api.worldbank.org/v2/country/SGP/indicator/FP.CPI.TOTL.ZG?format=json&per_page=5"
+        },
+        {
+          "bytes": 1170,
+          "file": "worldbank_sgp_gdp_raw.json",
+          "http_status": 200,
+          "sha256": "981801c6acc481bf5e4c204f9dd2e0072e4d63301b75f5870c76fe125ada4787",
+          "url": "https://api.worldbank.org/v2/country/SGP/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=5"
+        }
+      ],
+      "source_id": "us_treasury_ecb_fx_worldbank_cpi_gdp_and_polymarket_priors"
+    },
+    "marketplace_take_rate": {
+      "game_target": "two_sided_marketplace_take_rate_duel",
+      "metrics": {
+        "companies": [
+          {
+            "cik": "0001543151",
+            "company": "uber",
+            "cost_of_revenue_usd": 31338000000.0,
+            "cost_tag": "CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization",
+            "entity_name": "UBER TECHNOLOGIES, INC.",
+            "fiscal_end": "2025-12-31",
+            "gross_margin_ratio": 0.3975,
+            "marginal_cost_floor_ratio": 0.6025,
+            "revenue_tag": "Revenues",
+            "revenue_usd": 52017000000.0
+          },
+          {
+            "cik": "0001370637",
+            "company": "etsy",
+            "cost_of_revenue_usd": 817800000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "ETSY, INC",
+            "fiscal_end": "2025-12-31",
+            "gross_margin_ratio": 0.7164,
+            "marginal_cost_floor_ratio": 0.2836,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 2883501000.0
+          },
+          {
+            "cik": "0001559720",
+            "company": "airbnb",
+            "cost_of_revenue_usd": 2086000000.0,
+            "cost_tag": "CostOfRevenue",
+            "entity_name": "Airbnb, Inc.",
+            "fiscal_end": "2025-12-31",
+            "gross_margin_ratio": 0.8296,
+            "marginal_cost_floor_ratio": 0.1704,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 12241000000.0
+          }
+        ],
+        "implied_competitive_take_rate_band": [
+          0.12,
+          0.25
+        ],
+        "mean_gross_margin_ratio": 0.6478
+      },
+      "receipts": [
+        {
+          "file": "sec_uber_cik0001543151_extracted.json",
+          "file_sha256": "89f3e02677c416f46b398e8428f370987c00a81522e8802139488d57b783c94b",
+          "http_status": 200,
+          "raw_payload_bytes": 2189366,
+          "raw_payload_sha256": "0bab135a40ee6e9c564e1eab82b9951bce782bdaa4cb13eacdc091f251ed8529",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json"
+        },
+        {
+          "file": "sec_etsy_cik0001370637_extracted.json",
+          "file_sha256": "009785e781c0689fb49bb9fe6b4388c06d652d06fce6611d8f911e52fc98259f",
+          "http_status": 200,
+          "raw_payload_bytes": 2626958,
+          "raw_payload_sha256": "f2fa649ea3b99ecd48386255ae45259b545549d51281f0a32f8b36036e14a3b8",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001370637.json"
+        },
+        {
+          "file": "sec_airbnb_cik0001559720_extracted.json",
+          "file_sha256": "c250ddbb5da54bc80f81543e595fc2bbf11c7b15b84e5658cc95b830c3885130",
+          "http_status": 200,
+          "raw_payload_bytes": 1316924,
+          "raw_payload_sha256": "84c3ff1f4d1c2a59b9ec83e7712f507ba202df8dab48dabd673a7856a5795b28",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json"
+        }
+      ],
+      "source_id": "sec_edgar_marketplace_xbrl_economics"
+    },
+    "procurement_rfq": {
+      "game_target": "multi_vendor_sealed_bid_rfq",
+      "metrics": {
+        "eu_ted_cpv72_sampled": 15,
+        "eu_ted_cpv72_total_notices": 406456,
+        "gsa_iqr_dispersion_ratio": 0.1226,
+        "gsa_rate_median_usd_hr": 34.25,
+        "gsa_rate_q25_usd_hr": 31.74,
+        "gsa_rate_q75_usd_hr": 35.94,
+        "gsa_rate_samples": 15,
+        "uk_award_values_count": 4,
+        "uk_median_contract_value": 2240238.4,
+        "uk_ocds_releases_sampled": 15
+      },
+      "receipts": [
+        {
+          "bytes": 64757,
+          "file": "gsa_calc_software_raw.json",
+          "http_status": 200,
+          "sha256": "4433fb3000dd2d1f7cd51aeaf186bb75c534c848959c61bcf1750cd119fcd801",
+          "url": "https://api.gsa.gov/acquisition/calc/v3/api/ceilingrates/?page_size=50&keyword=software"
+        },
+        {
+          "bytes": 113952,
+          "file": "uk_fts_ocds_raw.json",
+          "http_status": 200,
+          "sha256": "fe67c2bf61bf97dd2062902ec72cb863584fc5cc1cf88a882b14d40d7938bb54",
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages?limit=15"
+        },
+        {
+          "bytes": 66787,
+          "file": "eu_ted_it_procurement_raw.json",
+          "http_status": 200,
+          "sha256": "04a4240591500c5ab563fbe169de979bc283c63a436c47eeee44b702f6421bb1",
+          "url": "https://api.ted.europa.eu/v3/notices/search"
+        }
+      ],
+      "source_id": "gsa_calc_uk_fts_and_eu_ted_procurement"
+    },
+    "saas_renewal": {
+      "game_target": "enterprise_saas_renewal_bargaining",
+      "metrics": {
+        "companies": [
+          {
+            "cik": "0001561550",
+            "company": "datadog",
+            "cost_of_revenue_usd": 686957000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "Datadog, Inc.",
+            "fiscal_end": "2025-12-31",
+            "gross_margin_ratio": 0.7996,
+            "marginal_cost_floor_ratio": 0.2004,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 3427158000.0
+          },
+          {
+            "cik": "0001108524",
+            "company": "salesforce",
+            "cost_of_revenue_usd": 9270000000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "Salesforce, Inc.",
+            "fiscal_end": "2026-01-31",
+            "gross_margin_ratio": 0.7768,
+            "marginal_cost_floor_ratio": 0.2232,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 41525000000.0
+          },
+          {
+            "cik": "0001640147",
+            "company": "snowflake",
+            "cost_of_revenue_usd": 1537805000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "SNOWFLAKE INC.",
+            "fiscal_end": "2026-01-31",
+            "gross_margin_ratio": 0.6717,
+            "marginal_cost_floor_ratio": 0.3283,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 4683946000.0
+          },
+          {
+            "cik": "0001477333",
+            "company": "cloudflare",
+            "cost_of_revenue_usd": 552525000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "Cloudflare, Inc.",
+            "fiscal_end": "2025-12-31",
+            "gross_margin_ratio": 0.7451,
+            "marginal_cost_floor_ratio": 0.2549,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 2167937000.0
+          },
+          {
+            "cik": "0001373715",
+            "company": "servicenow",
+            "cost_of_revenue_usd": 2983000000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "SERVICENOW, INC.",
+            "fiscal_end": "2025-12-31",
+            "gross_margin_ratio": 0.7753,
+            "marginal_cost_floor_ratio": 0.2247,
+            "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "revenue_usd": 13278000000.0
+          },
+          {
+            "cik": "0000796343",
+            "company": "adobe",
+            "cost_of_revenue_usd": 2551000000.0,
+            "cost_tag": "GrossProfit",
+            "entity_name": "ADOBE INC.",
+            "fiscal_end": "2025-11-28",
+            "gross_margin_ratio": 0.8927,
+            "marginal_cost_floor_ratio": 0.1073,
+            "revenue_tag": "Revenues",
+            "revenue_usd": 23769000000.0
+          }
+        ],
+        "mean_cost_floor_ratio": 0.2231,
+        "mean_gross_margin_ratio": 0.7769
+      },
+      "receipts": [
+        {
+          "file": "sec_datadog_cik0001561550_extracted.json",
+          "file_sha256": "96677363e515423e045ac42297704673dd90785680db58853993fdf61f73882b",
+          "http_status": 200,
+          "raw_payload_bytes": 1628725,
+          "raw_payload_sha256": "fb081a2414449772b46ce0ff959acb927a0945b160f2b100b567a32b811583d9",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json"
+        },
+        {
+          "file": "sec_salesforce_cik0001108524_extracted.json",
+          "file_sha256": "1583c6fcbc9b9b1eaccf9d54662dc2bb59d9fc1764aa558798bbc126b1ce2902",
+          "http_status": 200,
+          "raw_payload_bytes": 4797628,
+          "raw_payload_sha256": "b3dcfe9190ea38765fe8752e5cf2a9727b1ee31e9586595521f09dde5fcc29e4",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001108524.json"
+        },
+        {
+          "file": "sec_snowflake_cik0001640147_extracted.json",
+          "file_sha256": "8a6b4f0dc0f86566ed9fd4bd862f829ef9c955dec4e875d68bc744a77eb7a87a",
+          "http_status": 200,
+          "raw_payload_bytes": 1621510,
+          "raw_payload_sha256": "9d2289f4d9810ef19dfd4f5eef8c90b406db14947ca4b6fcb36dca6c41383144",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001640147.json"
+        },
+        {
+          "file": "sec_cloudflare_cik0001477333_extracted.json",
+          "file_sha256": "4eaca5d15e66575f9d41d6639a5f34aa1e6ac79183c81eee2edc8c8bf016aa93",
+          "http_status": 200,
+          "raw_payload_bytes": 1716502,
+          "raw_payload_sha256": "133dc2f16d0c041aed84439f6f5569235b26a75006c02a74aa8cd2d891994fc0",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001477333.json"
+        },
+        {
+          "file": "sec_servicenow_cik0001373715_extracted.json",
+          "file_sha256": "a7956bbb8e10f852f87477f6b0753fac8dd5fcfc77cad0473c2c885a413c9a0f",
+          "http_status": 200,
+          "raw_payload_bytes": 3321069,
+          "raw_payload_sha256": "427e2a9a58b944b34e0c7bb9560fdb7183de326e4fa9d880b5957e3025a0687e",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001373715.json"
+        },
+        {
+          "file": "sec_adobe_cik0000796343_extracted.json",
+          "file_sha256": "cec5b7bec2d39a067348ea3e55b4c350a1d771a1586f4cd4cd35852596c69ff8",
+          "http_status": 200,
+          "raw_payload_bytes": 4334956,
+          "raw_payload_sha256": "86a5689aa9aa7b0f9e95be21b48b0305376e014c8dbf3b8bb3b4b131f1b6a0c4",
+          "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json"
+        }
+      ],
+      "source_id": "sec_edgar_saas_xbrl_margins"
+    }
+  }
+}

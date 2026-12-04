@@ -1,0 +1,332 @@
+{
+  "axiomatic_bargaining_benchmarks": {
+    "enterprise_ai_joint_venture_bargaining": {
+      "certified": true,
+      "disagreement": {
+        "AI_Semiconductor": 12.1541,
+        "Enterprise_SaaS": 14.5998,
+        "Hyperscaler_Cloud": 11.8587
+      },
+      "kalai_smorodinsky_solution": {
+        "AI_Semiconductor": 51.8260675709,
+        "Enterprise_SaaS": 46.1040095416,
+        "Hyperscaler_Cloud": 48.0301998441
+      },
+      "ksbs_pareto_gap": 0.0,
+      "ksbs_proportionality_err": 2.220446049250313e-16,
+      "ksbs_relative_gain_ratio": 0.5834112878,
+      "metadata": {
+        "calibration_sources": {
+          "cloud_mean_gm": 0.5929,
+          "intel_gm": 0.3477,
+          "manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+          "qualcomm_gm": 0.531,
+          "saas_mean_gm": 0.8111,
+          "semiconductor_mean_gm": 0.5525
+        },
+        "category": "live_calibrated_3p_bargaining"
+      },
+      "nash_affine_covariance_err": 2.1088908397359774e-11,
+      "nash_iia_invariance_err": 1.524824710941175e-11,
+      "nash_iia_tested": true,
+      "nash_product": 35.4667524814,
+      "nash_solution": {
+        "AI_Semiconductor": 48.4766931465,
+        "Enterprise_SaaS": 46.0550738859,
+        "Hyperscaler_Cloud": 51.3406636051
+      },
+      "nash_supporting_hyperplane_gap": 2.971234369653075e-14,
+      "nbs_vs_ksbs_l1_distance": 6.7087738412,
+      "players": [
+        "Hyperscaler_Cloud",
+        "AI_Semiconductor",
+        "Enterprise_SaaS"
+      ],
+      "problem_name": "enterprise_ai_joint_venture_bargaining",
+      "utopia_point": {
+        "AI_Semiconductor": 80.1541,
+        "Enterprise_SaaS": 68.5998,
+        "Hyperscaler_Cloud": 73.8587
+      },
+      "weights": {
+        "AI_Semiconductor": 0.3009087086,
+        "Enterprise_SaaS": 0.3614582515,
+        "Hyperscaler_Cloud": 0.3376330399
+      }
+    },
+    "nash_vs_kalai_smorodinsky_asymmetric_frontier": {
+      "certified": true,
+      "disagreement": {
+        "Firm_Alpha": 0.0,
+        "Firm_Beta": 0.0
+      },
+      "kalai_smorodinsky_solution": {
+        "Firm_Alpha": 7.2222222222,
+        "Firm_Beta": 2.8888888889
+      },
+      "ksbs_pareto_gap": 0.0,
+      "ksbs_proportionality_err": 0.0,
+      "ksbs_relative_gain_ratio": 0.7222222222,
+      "metadata": {
+        "analytical_ksbs": [
+          7.222222222222222,
+          2.888888888888889
+        ],
+        "analytical_nbs": [
+          6.5,
+          3.25
+        ],
+        "analytical_utopia": [
+          10.0,
+          4.0
+        ],
+        "category": "canonical_axiomatic_bargaining",
+        "reference": "Nash (1950); Kalai & Smorodinsky (1975)"
+      },
+      "nash_affine_covariance_err": 3.552713678800501e-15,
+      "nash_iia_invariance_err": 6.483702463810914e-14,
+      "nash_iia_tested": true,
+      "nash_product": 4.5961940777,
+      "nash_solution": {
+        "Firm_Alpha": 6.5,
+        "Firm_Beta": 3.25
+      },
+      "nash_supporting_hyperplane_gap": 5.828670879282072e-16,
+      "nbs_vs_ksbs_l1_distance": 1.0833333333,
+      "players": [
+        "Firm_Alpha",
+        "Firm_Beta"
+      ],
+      "problem_name": "nash_vs_kalai_smorodinsky_asymmetric_frontier",
+      "utopia_point": {
+        "Firm_Alpha": 10.0,
+        "Firm_Beta": 4.0
+      },
+      "weights": {
+        "Firm_Alpha": 0.5,
+        "Firm_Beta": 0.5
+      }
+    }
+  },
+  "external_provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+  "fisher_market_ceei_benchmarks": {
+    "fisher_market_ceei_equal_incomes_canonical": {
+      "allocations": {
+        "Alice": {
+          "GPU_Cluster": 0.2666666667,
+          "Storage_Fabric": 0.7
+        },
+        "Bob": {
+          "GPU_Cluster": 0.7333333333
+        },
+        "Carol": {
+          "Network_Backbone": 1.0,
+          "Storage_Fabric": 0.3
+        }
+      },
+      "budget_exhaustion_max_err": 2.220446049250313e-16,
+      "buyer_bang_per_buck": {
+        "Alice": 4.4,
+        "Bob": 4.4,
+        "Carol": 5.5
+      },
+      "buyer_utilities": {
+        "Alice": 4.4,
+        "Bob": 4.4,
+        "Carol": 5.5
+      },
+      "certified": true,
+      "dual_eisenberg_gale_value": 4.6679571741,
+      "eisenberg_gale_duality_gap": 0.0,
+      "envy_free_verified": true,
+      "equilibrium_prices": {
+        "GPU_Cluster": 1.3636363636,
+        "Network_Backbone": 0.7272727273,
+        "Storage_Fabric": 0.9090909091
+      },
+      "is_ceei_equal_incomes": true,
+      "market_clearing_max_err": 0.0,
+      "market_name": "fisher_market_ceei_equal_incomes_canonical",
+      "max_mbb_utility_regret": 0.0,
+      "max_weighted_envy": 0.0,
+      "metadata": {
+        "analytical_prices": [
+          1.3636363636363635,
+          0.9090909090909091,
+          0.7272727272727273
+        ],
+        "category": "canonical_ceei_fair_division",
+        "reference": "Eisenberg & Gale (1959); Varian (1974) CEEI"
+      },
+      "min_proportionality_ratio": 1.2,
+      "pareto_improvement_gap": 0.0,
+      "primal_nash_social_welfare_log": 4.6679571741,
+      "proportional_verified": true
+    },
+    "multi_tenant_cloud_gpu_fisher_market": {
+      "allocations": {
+        "AI_Foundation_Lab": {
+          "EastUS_A100_Spot": 14.0,
+          "WestEU_A100_Spot": 11.0
+        },
+        "APAC_FinTech_Cloud": {
+          "WestEU_T4_Spot": 18.107446293
+        },
+        "Global_SaaS_Suite": {
+          "EastUS_T4_Spot": 13.7692804786,
+          "WestEU_T4_Spot": 3.892553707
+        },
+        "Semiconductor_EDA": {
+          "EastUS_T4_Spot": 12.2307195214
+        }
+      },
+      "budget_exhaustion_max_err": 3.552713678800501e-15,
+      "buyer_bang_per_buck": {
+        "AI_Foundation_Lab": 6.1035875,
+        "APAC_FinTech_Cloud": 4.1890753933,
+        "Global_SaaS_Suite": 4.9091756098,
+        "Semiconductor_EDA": 6.0247113126
+      },
+      "buyer_utilities": {
+        "AI_Foundation_Lab": 292.9722,
+        "APAC_FinTech_Cloud": 92.1596586529,
+        "Global_SaaS_Suite": 166.9119707317,
+        "Semiconductor_EDA": 156.6424941268
+      },
+      "certified": true,
+      "dual_eisenberg_gale_value": 677.5582070033,
+      "eisenberg_gale_duality_gap": 0.0,
+      "envy_free_verified": true,
+      "equilibrium_prices": {
+        "EastUS_A100_Spot": 2.2710578,
+        "EastUS_T4_Spot": 2.1257948034,
+        "WestEU_A100_Spot": 1.4731991636,
+        "WestEU_T4_Spot": 1.2149697778
+      },
+      "is_ceei_equal_incomes": false,
+      "market_clearing_max_err": 0.0,
+      "market_name": "multi_tenant_cloud_gpu_fisher_market",
+      "max_mbb_utility_regret": 0.0,
+      "max_weighted_envy": 8.881784197001252e-16,
+      "metadata": {
+        "calibration_sources": {
+          "eastus_a100_spot_usd_hr": 0.67877,
+          "eastus_t4_spot_usd_hr": 0.180418,
+          "emu_gdp_pct": 1.4111,
+          "intel_gm": 0.3477,
+          "kor_gdp_pct": 1.007,
+          "manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+          "nvidia_gm": 0.7107,
+          "qualcomm_gm": 0.531,
+          "us_gdp_pct": 2.1614,
+          "westeu_a100_spot_usd_hr": 0.97028,
+          "westeu_t4_spot_usd_hr": 0.353938
+        },
+        "category": "live_calibrated_cloud_gpu_fisher_market"
+      },
+      "min_proportionality_ratio": 1.1425644025,
+      "pareto_improvement_gap": 0.0,
+      "primal_nash_social_welfare_log": 677.5582070033,
+      "proportional_verified": true
+    }
+  },
+  "generated_at_utc": "2026-12-04T10:39:54.956343+00:00",
+  "live_provenance_depth": {
+    "audited_sec_edgar_companies": 23,
+    "combined_sec_annual_revenue_billions_usd": 3036.06,
+    "new_gen15_sec_companies": [
+      {
+        "cik": "0000050863",
+        "company": "intel",
+        "fiscal_end": "2025-12-27",
+        "gross_margin_ratio": 0.3477,
+        "revenue_billions_usd": 52.85
+      },
+      {
+        "cik": "0000804328",
+        "company": "qualcomm",
+        "fiscal_end": "2026-09-27",
+        "gross_margin_ratio": 0.531,
+        "revenue_billions_usd": 43.12
+      }
+    ],
+    "total_live_http_200_endpoints": 48,
+    "worldbank_kor_cpi_latest": {
+      "pct": 2.1231,
+      "year": "2025"
+    },
+    "worldbank_kor_gdp_latest": {
+      "pct": 1.007,
+      "year": "2025"
+    }
+  },
+  "receipt_sha256": "a2f6a6a508fdbc7565fb8d73d7a39307a522a5a800d23ac275753c77d40294d2",
+  "schema_version": "win-anygame.gen15-proof.v1",
+  "strategic_rubinstein_benchmarks": {
+    "rubinstein_outside_option_saas_renewal": {
+      "brw_continuous_limit_share_p0": 0.6756795005,
+      "brw_limit_convergence_err": 1.329578814490695e-06,
+      "brw_limit_nbs_weights": [
+        0.6756781709,
+        0.3243218291
+      ],
+      "certified": true,
+      "delta_p0": 0.961409,
+      "delta_p1": 0.92128,
+      "game_name": "rubinstein_outside_option_saas_renewal",
+      "metadata": {
+        "calibration_sources": {
+          "emu_cpi_pct": 2.4661,
+          "kor_cpi_pct": 2.1231,
+          "manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+          "saas_mean_gross_margin": 0.7769,
+          "us_cpi_pct": 2.9495,
+          "us_treasury_discount_factor": 0.961409
+        },
+        "category": "live_calibrated_rubinstein_bargaining",
+        "players": [
+          "Enterprise_Buyer",
+          "SaaS_Vendor"
+        ]
+      },
+      "outside_option_p0_binds": false,
+      "outside_option_p1_binds": false,
+      "outside_option_principle_verified": true,
+      "outside_options": [
+        29.4353,
+        11.1342
+      ],
+      "spe_fixed_point_residual": 7.105427357601002e-15,
+      "spe_max_one_shot_deviation_gain": 0.0,
+      "spe_round0_p0_offer_shares": [
+        53.518771417,
+        24.171228583
+      ],
+      "spe_round1_p1_offer_shares": [
+        51.4534285092,
+        26.2365714908
+      ],
+      "surplus": 77.69,
+      "unconstrained_rubinstein_shares": [
+        53.518771417,
+        24.171228583
+      ]
+    }
+  },
+  "summary": {
+    "all_five_benchmarks_certified": true,
+    "canonical_ceei_exact_rational_verified": true,
+    "canonical_nbs_vs_ksbs_exact_verified": true,
+    "elapsed_seconds": 0.37,
+    "live_3p_enterprise_ai_jv_verified": true,
+    "live_4x4_cloud_gpu_fisher_market_verified": true,
+    "max_fisher_eisenberg_gale_duality_gap": 0.0,
+    "max_fisher_market_clearing_err": 0.0,
+    "max_fisher_mbb_utility_regret": 0.0,
+    "max_fisher_weighted_envy": 8.881784197001252e-16,
+    "max_nash_supporting_hyperplane_gap": 2.971234369653075e-14,
+    "rubinstein_brw_limit_convergence_err": 1.329578814490695e-06,
+    "rubinstein_one_shot_deviation_gain": 0.0,
+    "rubinstein_outside_option_and_brw_verified": true
+  }
+}

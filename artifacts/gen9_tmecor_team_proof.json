@@ -1,0 +1,540 @@
+{
+  "cloud_gpu_spot_3tenant_coalition_audit": {
+    "adversary": 2,
+    "certificate_sha256": "13fcac2433304cec4cc49960841c56cadb6600e4d16deb97a3ebc706170fb98e",
+    "game_name": "cloud_gpu_spot_3tenant",
+    "game_sha256": "ab28b2fdbe2f1e8bff58e051a045dd2c617a102c09c0888497dd70c1329aa522",
+    "hierarchy_theorem_verified": true,
+    "omniscient_comm": {
+      "adversary": 2,
+      "elapsed_seconds": 0.024,
+      "game_name": "cloud_gpu_spot_3tenant",
+      "lp_exploitability_eps": 0.0,
+      "meta_team_infosets": 26,
+      "meta_team_sequences": 67,
+      "omniscient_team_value": 87.00701211,
+      "team_players": [
+        0,
+        1
+      ]
+    },
+    "payoff_mode": "team_sum",
+    "price_of_imperfect_recall_abs": 0.26154383,
+    "team_players": [
+      0,
+      1
+    ],
+    "tme_uncorrelated": {
+      "adversary": 2,
+      "elapsed_seconds": 0.2767,
+      "game_name": "cloud_gpu_spot_3tenant",
+      "starts_evaluated": 15,
+      "team_players": [
+        0,
+        1
+      ],
+      "tme_security_value": 86.34429066
+    },
+    "tmecor": {
+      "adversary": 2,
+      "adversary_upper_bound": 86.74546828,
+      "certificate_sha256": "35eb829099e66ed87b9cda53f169c3685d7e8faaf8db8abd5d892c1e088a0227",
+      "certified_duality_gap": 0.0,
+      "certified_tmecor_1e4": true,
+      "columns_generated": 8,
+      "elapsed_seconds": 0.2434,
+      "game_name": "cloud_gpu_spot_3tenant",
+      "game_sha256": "ab28b2fdbe2f1e8bff58e051a045dd2c617a102c09c0888497dd70c1329aa522",
+      "iterations": 2,
+      "milp_calls": 2,
+      "payoff_mode": "team_sum",
+      "support_size": 2,
+      "team_players": [
+        0,
+        1
+      ],
+      "team_security_value": 86.74546828
+    },
+    "value_of_correlation_abs": 0.40117761,
+    "value_of_correlation_pct": 0.46
+  },
+  "enterprise_dual_buyer_defense_2v1": {
+    "adversary": 2,
+    "certificate_sha256": "3fd007702b4978f2427836cfa475f20184d8f8a5037048ef5563207d26c49821",
+    "game_name": "enterprise_dual_buyer_defense_2v1",
+    "game_sha256": "c69967e65d7ba4e8aa2b9819c7665fbde517da14273558998b17fe4bee2a13fb",
+    "hierarchy_theorem_verified": true,
+    "omniscient_comm": {
+      "adversary": 2,
+      "elapsed_seconds": 0.0208,
+      "game_name": "enterprise_dual_buyer_defense_2v1",
+      "lp_exploitability_eps": 0.0,
+      "meta_team_infosets": 14,
+      "meta_team_sequences": 43,
+      "omniscient_team_value": 32.96629824,
+      "team_players": [
+        0,
+        1
+      ]
+    },
+    "payoff_mode": "team_sum",
+    "price_of_imperfect_recall_abs": 3.84406162,
+    "team_players": [
+      0,
+      1
+    ],
+    "tme_uncorrelated": {
+      "adversary": 2,
+      "elapsed_seconds": 0.2407,
+      "game_name": "enterprise_dual_buyer_defense_2v1",
+      "starts_evaluated": 19,
+      "team_players": [
+        0,
+        1
+      ],
+      "tme_security_value": 26.9754242
+    },
+    "tmecor": {
+      "adversary": 2,
+      "adversary_upper_bound": 29.12223662,
+      "certificate_sha256": "f857a204a11c46fc32873c2c2a3c3173168be0ef256730998041d51409aab051",
+      "certified_duality_gap": 3.552713678800501e-15,
+      "certified_tmecor_1e4": true,
+      "columns_generated": 8,
+      "elapsed_seconds": 0.0458,
+      "game_name": "enterprise_dual_buyer_defense_2v1",
+      "game_sha256": "c69967e65d7ba4e8aa2b9819c7665fbde517da14273558998b17fe4bee2a13fb",
+      "iterations": 3,
+      "milp_calls": 2,
+      "payoff_mode": "team_sum",
+      "support_size": 2,
+      "team_players": [
+        0,
+        1
+      ],
+      "team_security_value": 29.12223662
+    },
+    "value_of_correlation_abs": 2.14681242,
+    "value_of_correlation_pct": 7.96
+  },
+  "expanded_live_provenance_22_endpoints": {
+    "hyperscaler_cloud_vendors": [
+      {
+        "company": "microsoft",
+        "fiscal_end": "2026-06-30",
+        "gm": 0.6794,
+        "revenue_usd_b": 331.84
+      },
+      {
+        "company": "alphabet",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5965,
+        "revenue_usd_b": 402.84
+      },
+      {
+        "company": "amazon",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5029,
+        "revenue_usd_b": 716.92
+      },
+      {
+        "company": "nvidia",
+        "fiscal_end": "2026-01-25",
+        "gm": 0.7107,
+        "revenue_usd_b": 215.94
+      },
+      {
+        "company": "meta",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.82,
+        "revenue_usd_b": 200.97
+      },
+      {
+        "company": "apple",
+        "fiscal_end": "2026-09-26",
+        "gm": 0.4879,
+        "revenue_usd_b": 478.83
+      },
+      {
+        "company": "broadcom",
+        "fiscal_end": "2025-11-02",
+        "gm": 0.6777,
+        "revenue_usd_b": 63.89
+      },
+      {
+        "company": "amd",
+        "fiscal_end": "2025-12-27",
+        "gm": 0.4952,
+        "revenue_usd_b": 34.64
+      },
+      {
+        "company": "ibm",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5819,
+        "revenue_usd_b": 67.53
+      },
+      {
+        "company": "cisco",
+        "fiscal_end": "2026-07-25",
+        "gm": 0.6452,
+        "revenue_usd_b": 63.33
+      },
+      {
+        "company": "intel",
+        "fiscal_end": "2025-12-27",
+        "gm": 0.3477,
+        "revenue_usd_b": 52.85
+      },
+      {
+        "company": "qualcomm",
+        "fiscal_end": "2026-09-27",
+        "gm": 0.531,
+        "revenue_usd_b": 43.12
+      },
+      {
+        "company": "micron",
+        "fiscal_end": "2026-09-03",
+        "gm": 0.8072,
+        "revenue_usd_b": 133.19
+      },
+      {
+        "company": "accenture",
+        "fiscal_end": "2026-08-31",
+        "gm": 0.3205,
+        "revenue_usd_b": 74.18
+      }
+    ],
+    "hyperscaler_mean_gm": 0.586,
+    "live_http_200_endpoints": 48,
+    "sec_audited_companies_count": 23,
+    "sec_total_audited_revenue_usd_billions": 3036.06,
+    "worldbank_emu_cpi_latest_pct": 2.4661,
+    "worldbank_emu_cpi_latest_year": "2025",
+    "worldbank_us_cpi_latest_pct": 2.9495,
+    "worldbank_us_cpi_latest_year": "2024"
+  },
+  "external_provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+  "generated_at_utc": "2026-12-04T10:39:27.080978+00:00",
+  "kuhn_poker_3p_all_partitions": {
+    "team_0_1_vs_2": {
+      "abs_err_vs_published_rational": 1.3877787807814457e-17,
+      "adversary": 2,
+      "analytical_published_tmecor": -0.0416666667,
+      "certificate_sha256": "2de899021be219a994b1ee5c32e7afb67a1934b181724ed343cbf850b74b7291",
+      "game_name": "kuhn_poker_3p",
+      "game_sha256": "ae835f49bf56e3528a20dc6e02d5958629098c00adef15017e0108ef30fe5c90",
+      "hierarchy_theorem_verified": true,
+      "matches_published_rational_1e9": true,
+      "omniscient_comm": {
+        "adversary": 2,
+        "elapsed_seconds": 0.0348,
+        "game_name": "kuhn_poker_3p",
+        "lp_exploitability_eps": 2.7755575615628914e-17,
+        "meta_team_infosets": 88,
+        "meta_team_sequences": 177,
+        "omniscient_team_value": -0.0,
+        "team_players": [
+          0,
+          1
+        ]
+      },
+      "payoff_mode": "team_sum",
+      "price_of_imperfect_recall_abs": 0.04166667,
+      "team_players": [
+        0,
+        1
+      ],
+      "tme_uncorrelated": {
+        "adversary": 2,
+        "elapsed_seconds": 0.4765,
+        "game_name": "kuhn_poker_3p",
+        "starts_evaluated": 15,
+        "team_players": [
+          0,
+          1
+        ],
+        "tme_security_value": -0.04166667
+      },
+      "tmecor": {
+        "adversary": 2,
+        "adversary_upper_bound": -0.04166667,
+        "certificate_sha256": "937509413960df157fbd6837cb46eb28d7fe79a7bc1329fc7718d616121eebce",
+        "certified_duality_gap": 1.8735013540549517e-16,
+        "certified_tmecor_1e4": true,
+        "columns_generated": 19,
+        "elapsed_seconds": 2.0956,
+        "game_name": "kuhn_poker_3p",
+        "game_sha256": "ae835f49bf56e3528a20dc6e02d5958629098c00adef15017e0108ef30fe5c90",
+        "iterations": 13,
+        "milp_calls": 2,
+        "payoff_mode": "team_sum",
+        "support_size": 4,
+        "team_players": [
+          0,
+          1
+        ],
+        "team_security_value": -0.04166667
+      },
+      "value_of_correlation_abs": -0.0,
+      "value_of_correlation_pct": -0.0
+    },
+    "team_0_2_vs_1": {
+      "abs_err_vs_published_rational": 4.85722573273506e-17,
+      "adversary": 1,
+      "analytical_published_tmecor": 0.0265151515,
+      "certificate_sha256": "e99e0ae35e98a9762141018ef02d492a8ab8bdae003b2a08f355c0c3f75f037b",
+      "game_name": "kuhn_poker_3p",
+      "game_sha256": "ae835f49bf56e3528a20dc6e02d5958629098c00adef15017e0108ef30fe5c90",
+      "hierarchy_theorem_verified": true,
+      "matches_published_rational_1e9": true,
+      "omniscient_comm": {
+        "adversary": 1,
+        "elapsed_seconds": 0.0305,
+        "game_name": "kuhn_poker_3p",
+        "lp_exploitability_eps": 5.551115123125783e-17,
+        "meta_team_infosets": 88,
+        "meta_team_sequences": 177,
+        "omniscient_team_value": 0.05833333,
+        "team_players": [
+          0,
+          2
+        ]
+      },
+      "payoff_mode": "team_sum",
+      "price_of_imperfect_recall_abs": 0.03181818,
+      "team_players": [
+        0,
+        2
+      ],
+      "tme_uncorrelated": {
+        "adversary": 1,
+        "elapsed_seconds": 0.6389,
+        "game_name": "kuhn_poker_3p",
+        "starts_evaluated": 15,
+        "team_players": [
+          0,
+          2
+        ],
+        "tme_security_value": 0.02083333
+      },
+      "tmecor": {
+        "adversary": 1,
+        "adversary_upper_bound": 0.02651515,
+        "certificate_sha256": "d221d748ed2b9a4e63bc72505175dc3fe2ec093fbdc666fbb40c174626e893b5",
+        "certified_duality_gap": 0.0,
+        "certified_tmecor_1e4": true,
+        "columns_generated": 22,
+        "elapsed_seconds": 0.578,
+        "game_name": "kuhn_poker_3p",
+        "game_sha256": "ae835f49bf56e3528a20dc6e02d5958629098c00adef15017e0108ef30fe5c90",
+        "iterations": 16,
+        "milp_calls": 3,
+        "payoff_mode": "team_sum",
+        "support_size": 7,
+        "team_players": [
+          0,
+          2
+        ],
+        "team_security_value": 0.02651515
+      },
+      "value_of_correlation_abs": 0.00568182,
+      "value_of_correlation_pct": 27.27
+    },
+    "team_1_2_vs_0": {
+      "abs_err_vs_published_rational": 3.469446951953614e-17,
+      "adversary": 0,
+      "analytical_published_tmecor": 0.0378787879,
+      "certificate_sha256": "4dcfb0ebb8abbc66d935f372cc348f835aedb0f91265a9093f59a2fcddca7b95",
+      "game_name": "kuhn_poker_3p",
+      "game_sha256": "ae835f49bf56e3528a20dc6e02d5958629098c00adef15017e0108ef30fe5c90",
+      "hierarchy_theorem_verified": true,
+      "matches_published_rational_1e9": true,
+      "omniscient_comm": {
+        "adversary": 0,
+        "elapsed_seconds": 0.0263,
+        "game_name": "kuhn_poker_3p",
+        "lp_exploitability_eps": 2.7755575615628914e-17,
+        "meta_team_infosets": 80,
+        "meta_team_sequences": 161,
+        "omniscient_team_value": 0.08333333,
+        "team_players": [
+          1,
+          2
+        ]
+      },
+      "payoff_mode": "team_sum",
+      "price_of_imperfect_recall_abs": 0.04545455,
+      "team_players": [
+        1,
+        2
+      ],
+      "tme_uncorrelated": {
+        "adversary": 0,
+        "elapsed_seconds": 0.7171,
+        "game_name": "kuhn_poker_3p",
+        "starts_evaluated": 15,
+        "team_players": [
+          1,
+          2
+        ],
+        "tme_security_value": 0.03645833
+      },
+      "tmecor": {
+        "adversary": 0,
+        "adversary_upper_bound": 0.03787879,
+        "certificate_sha256": "d15f6d0758559071a5def9f1fd02a787bc423d0a23d3600ac3667e4ce13011b2",
+        "certified_duality_gap": 1.6653345369377348e-16,
+        "certified_tmecor_1e4": true,
+        "columns_generated": 15,
+        "elapsed_seconds": 0.4795,
+        "game_name": "kuhn_poker_3p",
+        "game_sha256": "ae835f49bf56e3528a20dc6e02d5958629098c00adef15017e0108ef30fe5c90",
+        "iterations": 9,
+        "milp_calls": 2,
+        "payoff_mode": "team_sum",
+        "support_size": 4,
+        "team_players": [
+          1,
+          2
+        ],
+        "team_security_value": 0.03787879
+      },
+      "value_of_correlation_abs": 0.00142045,
+      "value_of_correlation_pct": 3.9
+    }
+  },
+  "private_signal_team_defense_2v1": {
+    "adversary": 2,
+    "certificate_sha256": "8cfd514839515863cca303385a26ce39feebf19b153995bce62ccf8b52e9c3db",
+    "game_name": "private_signal_team_defense_2v1",
+    "game_sha256": "424e073468f1fd0920708543171662568389d51e32bd093d445431f48e288c66",
+    "hierarchy_theorem_verified": true,
+    "omniscient_comm": {
+      "adversary": 2,
+      "elapsed_seconds": 0.0269,
+      "game_name": "private_signal_team_defense_2v1",
+      "lp_exploitability_eps": 0.0,
+      "meta_team_infosets": 6,
+      "meta_team_sequences": 13,
+      "omniscient_team_value": 1.0,
+      "team_players": [
+        0,
+        1
+      ]
+    },
+    "payoff_mode": "team_sum",
+    "price_of_imperfect_recall_abs": 0.25,
+    "team_players": [
+      0,
+      1
+    ],
+    "tme_uncorrelated": {
+      "adversary": 2,
+      "elapsed_seconds": 0.4804,
+      "game_name": "private_signal_team_defense_2v1",
+      "starts_evaluated": 19,
+      "team_players": [
+        0,
+        1
+      ],
+      "tme_security_value": 0.5
+    },
+    "tmecor": {
+      "adversary": 2,
+      "adversary_upper_bound": 0.75,
+      "certificate_sha256": "a7e6db5846a1e3c2d2a09711f2d34d2eaa4befab4885a9dc88c50271948ed3e8",
+      "certified_duality_gap": 0.0,
+      "certified_tmecor_1e4": true,
+      "columns_generated": 6,
+      "elapsed_seconds": 0.2468,
+      "game_name": "private_signal_team_defense_2v1",
+      "game_sha256": "424e073468f1fd0920708543171662568389d51e32bd093d445431f48e288c66",
+      "iterations": 1,
+      "milp_calls": 2,
+      "payoff_mode": "team_sum",
+      "support_size": 2,
+      "team_players": [
+        0,
+        1
+      ],
+      "team_security_value": 0.75
+    },
+    "value_of_correlation_abs": 0.25,
+    "value_of_correlation_pct": 50.0
+  },
+  "procurement_rfq_3vendor_coalition_audit": {
+    "adversary": 2,
+    "certificate_sha256": "15d1b771bd9e16911a4adfccd7df660ed745e484935c2c7e33ca5902d7b8c66a",
+    "game_name": "procurement_rfq_3vendor",
+    "game_sha256": "4ee41742b6a2744131d9d8d1c665816a00d097656dfa3f0997fa658f4bd97001",
+    "hierarchy_theorem_verified": true,
+    "omniscient_comm": {
+      "adversary": 2,
+      "elapsed_seconds": 0.0132,
+      "game_name": "procurement_rfq_3vendor",
+      "lp_exploitability_eps": 0.0,
+      "meta_team_infosets": 54,
+      "meta_team_sequences": 109,
+      "omniscient_team_value": 3.64797031,
+      "team_players": [
+        0,
+        1
+      ]
+    },
+    "payoff_mode": "team_sum",
+    "price_of_imperfect_recall_abs": -0.0,
+    "team_players": [
+      0,
+      1
+    ],
+    "tme_uncorrelated": {
+      "adversary": 2,
+      "elapsed_seconds": 0.3298,
+      "game_name": "procurement_rfq_3vendor",
+      "starts_evaluated": 15,
+      "team_players": [
+        0,
+        1
+      ],
+      "tme_security_value": 3.64797031
+    },
+    "tmecor": {
+      "adversary": 2,
+      "adversary_upper_bound": 3.64797031,
+      "certificate_sha256": "0a0f6f705864b1011f37f9fe1fbd1ae5945edf63dfb0935cf1e7c4bee67fa515",
+      "certified_duality_gap": 0.0,
+      "certified_tmecor_1e4": true,
+      "columns_generated": 7,
+      "elapsed_seconds": 0.0787,
+      "game_name": "procurement_rfq_3vendor",
+      "game_sha256": "4ee41742b6a2744131d9d8d1c665816a00d097656dfa3f0997fa658f4bd97001",
+      "iterations": 1,
+      "milp_calls": 2,
+      "payoff_mode": "team_sum",
+      "support_size": 1,
+      "team_players": [
+        0,
+        1
+      ],
+      "team_security_value": 3.64797031
+    },
+    "value_of_correlation_abs": 0.0,
+    "value_of_correlation_pct": 0.0
+  },
+  "receipt_sha256": "8c854f026e14849a1866aee318aab54ea89597d4ecbb91cd891c712fe49f9b62",
+  "schema_version": "win-anygame.gen9-proof.v1",
+  "summary": {
+    "all_7_team_games_hierarchy_verified": true,
+    "all_7_tmecor_certified_lt_1e4": true,
+    "enterprise_dual_buyer_correlation_lift_pct": 7.96,
+    "enterprise_dual_buyer_strict_3way_separation": true,
+    "kuhn_3p_all_3_partitions_match_published_rationals": true,
+    "kuhn_3p_team_0_2_correlation_lift_pct": 27.27,
+    "live_http_200_endpoints": 48,
+    "max_tmecor_duality_gap": 3.552713678800501e-15,
+    "private_signal_exact_050_075_100": true,
+    "sec_audited_companies_count": 23,
+    "sec_total_audited_revenue_usd_billions": 3036.06
+  },
+  "total_elapsed_seconds": 7.199
+}

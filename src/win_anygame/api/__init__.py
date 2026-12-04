@@ -1,0 +1,41 @@
+"""Emperor Shell HTTP/JSON and Stdio MCP interfaces."""
+
+from .server import (
+    EmperorShellServer,
+    get_api_schema,
+    handle_bargaining_markets_request,
+    handle_congestion_routing_request,
+    handle_contract_theory_request,
+    handle_cooperative_matching_request,
+    handle_efce_welfare_request,
+    handle_mechanism_design_request,
+    handle_persuasion_request,
+    handle_resolve_subgame_request,
+    handle_solve_nplayer_request,
+    handle_solve_request,
+    handle_stackelberg_request,
+    handle_stochastic_game_request,
+    handle_tmecor_request,
+    handle_verify_request,
+    list_registered_games,
+)
+
+__all__ = [
+    "EmperorShellServer",
+    "get_api_schema",
+    "handle_bargaining_markets_request",
+    "handle_congestion_routing_request",
+    "handle_contract_theory_request",
+    "handle_cooperative_matching_request",
+    "handle_efce_welfare_request",
+    "handle_mechanism_design_request",
+    "handle_persuasion_request",
+    "handle_resolve_subgame_request",
+    "handle_solve_nplayer_request",
+    "handle_solve_request",
+    "handle_stackelberg_request",
+    "handle_stochastic_game_request",
+    "handle_tmecor_request",
+    "handle_verify_request",
+    "list_registered_games",
+]

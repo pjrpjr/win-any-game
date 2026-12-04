@@ -1,0 +1,780 @@
+{
+  "burch_unsafe_vs_safe_counterexample": {
+    "maxmargin": {
+      "blueprint_opp_br_ev": 1.3,
+      "blueprint_player_ev_vs_bp": -1.3,
+      "blueprint_player_exploitability": 0.3,
+      "certificate_sha256": "7ca55ee09da6c6bd3b5e4007a78bc287983d468e63720990023514bb383cbb5e",
+      "elapsed_seconds": 0.00295,
+      "exploitability_delta": -0.0,
+      "exploitability_reduction_pct": 0.0,
+      "game_name": "burch_unsafe_subgame_counterexample",
+      "method": "maxmargin",
+      "min_safety_margin": 0.0,
+      "num_opponent_entry_classes": 2,
+      "num_subgame_nodes": 6,
+      "player": 0,
+      "resolved_opp_br_ev": 1.3,
+      "resolved_p0_sub_probs": [
+        0.6,
+        0.4
+      ],
+      "resolved_player_ev_vs_bp": -1.3,
+      "resolved_player_exploitability": 0.3,
+      "safety_theorem_verified": true,
+      "subgame_id": "burch_subgame_S",
+      "total_gift_margin": 0.0,
+      "total_trunk_reach_gifts": 0.3
+    },
+    "reach_maxmargin": {
+      "blueprint_opp_br_ev": 1.3,
+      "blueprint_player_ev_vs_bp": -1.3,
+      "blueprint_player_exploitability": 0.3,
+      "certificate_sha256": "a53214de52ea63448c49ba1d05cfdca88567e5e6d345c1560311a4f615ba0b6e",
+      "elapsed_seconds": 0.00397,
+      "exploitability_delta": -0.3,
+      "exploitability_reduction_pct": 100.0,
+      "game_name": "burch_unsafe_subgame_counterexample",
+      "method": "reach_maxmargin",
+      "min_safety_margin": 0.6,
+      "num_opponent_entry_classes": 2,
+      "num_subgame_nodes": 6,
+      "player": 0,
+      "resolved_opp_br_ev": 1.0,
+      "resolved_p0_sub_probs": [
+        0.5,
+        0.5
+      ],
+      "resolved_player_ev_vs_bp": -1.0,
+      "resolved_player_exploitability": 0.0,
+      "safety_theorem_verified": true,
+      "subgame_id": "burch_subgame_S",
+      "total_gift_margin": 0.3,
+      "total_trunk_reach_gifts": 0.3
+    },
+    "resolve": {
+      "blueprint_opp_br_ev": 1.3,
+      "blueprint_player_ev_vs_bp": -1.3,
+      "blueprint_player_exploitability": 0.3,
+      "certificate_sha256": "2e7a987051447050ce87a917f034277c093c59d89d37cb2fcad43f29ce42cbb6",
+      "elapsed_seconds": 0.01109,
+      "exploitability_delta": 0.0,
+      "exploitability_reduction_pct": 0.0,
+      "game_name": "burch_unsafe_subgame_counterexample",
+      "method": "resolve",
+      "min_safety_margin": 0.0,
+      "num_opponent_entry_classes": 2,
+      "num_subgame_nodes": 6,
+      "player": 0,
+      "resolved_opp_br_ev": 1.3,
+      "resolved_p0_sub_probs": [
+        0.6,
+        0.4
+      ],
+      "resolved_player_ev_vs_bp": -1.3,
+      "resolved_player_exploitability": 0.3,
+      "safety_theorem_verified": true,
+      "subgame_id": "burch_subgame_S",
+      "total_gift_margin": 0.0,
+      "total_trunk_reach_gifts": 0.3
+    },
+    "unsafe": {
+      "blueprint_opp_br_ev": 1.3,
+      "blueprint_player_ev_vs_bp": -1.3,
+      "blueprint_player_exploitability": 0.3,
+      "certificate_sha256": "8c02ec5ed052e84d6504cc18327e661bc469bae4289cb7f90e85b7f34896b744",
+      "elapsed_seconds": 0.0257,
+      "exploitability_delta": 1.2,
+      "exploitability_reduction_pct": -400.0,
+      "game_name": "burch_unsafe_subgame_counterexample",
+      "method": "unsafe",
+      "min_safety_margin": 0.0,
+      "num_opponent_entry_classes": 2,
+      "num_subgame_nodes": 6,
+      "player": 0,
+      "resolved_opp_br_ev": 2.5,
+      "resolved_p0_sub_probs": [
+        0.0,
+        1.0
+      ],
+      "resolved_player_ev_vs_bp": 0.5,
+      "resolved_player_exploitability": 1.5,
+      "safety_theorem_verified": false,
+      "subgame_id": "burch_subgame_S",
+      "total_gift_margin": 0.0,
+      "total_trunk_reach_gifts": 0.3
+    }
+  },
+  "enterprise_saas_general_sum_subgame": {
+    "general_sum_safe": {
+      "blueprint_opp_br_ev": 28.1089525,
+      "blueprint_player_ev_vs_bp": -5.173925,
+      "blueprint_player_exploitability": 0.47113677,
+      "certificate_sha256": "3196de83ac638087448e8c8344fa8f3bc50e37ecd07550ddcb6b28111f6674d3",
+      "elapsed_seconds": 0.01229,
+      "exploitability_delta": -0.47113677,
+      "exploitability_reduction_pct": 100.0,
+      "game_name": "enterprise_saas_renewal",
+      "method": "general_sum_safe",
+      "min_safety_margin": 6.91152017,
+      "num_opponent_entry_classes": 3,
+      "num_subgame_nodes": 315,
+      "player": 0,
+      "resolved_opp_br_ev": 16.9980435,
+      "resolved_player_ev_vs_bp": 5.0901,
+      "resolved_player_exploitability": 0.0,
+      "safety_theorem_verified": true,
+      "subgame_id": "saas_quote_92",
+      "total_gift_margin": 11.110909,
+      "total_trunk_reach_gifts": 0.0
+    },
+    "maxmargin": {
+      "blueprint_opp_br_ev": 28.1089525,
+      "blueprint_player_ev_vs_bp": -5.173925,
+      "blueprint_player_exploitability": 0.47113677,
+      "certificate_sha256": "fe501fbdf8072b6faee6efd4337144a21e46dab4051efea34b856f1697356b13",
+      "elapsed_seconds": 0.01491,
+      "exploitability_delta": 13.10530673,
+      "exploitability_reduction_pct": -2781.64,
+      "game_name": "enterprise_saas_renewal",
+      "method": "maxmargin",
+      "min_safety_margin": 16.57096017,
+      "num_opponent_entry_classes": 3,
+      "num_subgame_nodes": 315,
+      "player": 0,
+      "resolved_opp_br_ev": 13.5764435,
+      "resolved_player_ev_vs_bp": 0.0,
+      "resolved_player_exploitability": 13.5764435,
+      "safety_theorem_verified": true,
+      "subgame_id": "saas_quote_92",
+      "total_gift_margin": 28.1089525,
+      "total_trunk_reach_gifts": 0.0
+    },
+    "reach_maxmargin": {
+      "blueprint_opp_br_ev": 28.1089525,
+      "blueprint_player_ev_vs_bp": -5.173925,
+      "blueprint_player_exploitability": 0.47113677,
+      "certificate_sha256": "9a7ad43aab0ad97353631252f6586134d69708e19fb060f916940fd6107343e3",
+      "elapsed_seconds": 0.01685,
+      "exploitability_delta": 13.10530673,
+      "exploitability_reduction_pct": -2781.64,
+      "game_name": "enterprise_saas_renewal",
+      "method": "reach_maxmargin",
+      "min_safety_margin": 16.57096017,
+      "num_opponent_entry_classes": 3,
+      "num_subgame_nodes": 315,
+      "player": 0,
+      "resolved_opp_br_ev": 13.5764435,
+      "resolved_player_ev_vs_bp": 0.0,
+      "resolved_player_exploitability": 13.5764435,
+      "safety_theorem_verified": true,
+      "subgame_id": "saas_quote_92",
+      "total_gift_margin": 28.1089525,
+      "total_trunk_reach_gifts": 0.0
+    },
+    "unsafe": {
+      "blueprint_opp_br_ev": 28.1089525,
+      "blueprint_player_ev_vs_bp": -5.173925,
+      "blueprint_player_exploitability": 0.47113677,
+      "certificate_sha256": "360b639c648c08ebb3c177d160b5876f067ac079fdab2ca13bd0ca0c921dad6f",
+      "elapsed_seconds": 0.22695,
+      "exploitability_delta": 0.2290849,
+      "exploitability_reduction_pct": -48.62,
+      "game_name": "enterprise_saas_renewal",
+      "method": "unsafe",
+      "min_safety_margin": 0.0,
+      "num_opponent_entry_classes": 3,
+      "num_subgame_nodes": 315,
+      "player": 0,
+      "resolved_opp_br_ev": 16.9980435,
+      "resolved_player_ev_vs_bp": 2.54653128,
+      "resolved_player_exploitability": 0.70022167,
+      "safety_theorem_verified": true,
+      "subgame_id": "saas_quote_92",
+      "total_gift_margin": 0.0,
+      "total_trunk_reach_gifts": 0.0
+    }
+  },
+  "external_provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+  "generated_at_utc": "2026-12-04T10:37:41.542911+00:00",
+  "leduc_coarse_cfr_continual_subgames": {
+    "initial_p0_exploitability": 0.19640022,
+    "methods": {
+      "maxmargin": {
+        "all_steps_safe": true,
+        "avg_ms_per_subgame": 15.37,
+        "exploitability_delta": -0.08613877,
+        "exploitability_reduction_pct": 43.86,
+        "final_p0_exploitability": 0.11026145,
+        "safety_violations": 0,
+        "total_elapsed_seconds": 0.2306
+      },
+      "reach_maxmargin": {
+        "all_steps_safe": true,
+        "avg_ms_per_subgame": 18.17,
+        "exploitability_delta": -0.10745783,
+        "exploitability_reduction_pct": 54.71,
+        "final_p0_exploitability": 0.08894239,
+        "safety_violations": 0,
+        "total_elapsed_seconds": 0.2725
+      },
+      "resolve": {
+        "all_steps_safe": true,
+        "avg_ms_per_subgame": 18.5,
+        "exploitability_delta": -0.01635587,
+        "exploitability_reduction_pct": 8.33,
+        "final_p0_exploitability": 0.18004435,
+        "safety_violations": 0,
+        "total_elapsed_seconds": 0.2775
+      },
+      "unsafe": {
+        "all_steps_safe": false,
+        "avg_ms_per_subgame": 19.47,
+        "exploitability_delta": -0.1376481,
+        "exploitability_reduction_pct": 70.09,
+        "final_p0_exploitability": 0.05875211,
+        "safety_violations": 1,
+        "total_elapsed_seconds": 0.2921
+      }
+    },
+    "num_flop_subgames": 15
+  },
+  "leduc_exact_nash_continual_subgames": {
+    "initial_p0_exploitability": 0.0,
+    "methods": {
+      "maxmargin": {
+        "all_steps_safe": true,
+        "avg_ms_per_subgame": 15.6,
+        "exploitability_delta": 0.0,
+        "exploitability_reduction_pct": 0.0,
+        "final_p0_exploitability": 0.0,
+        "safety_violations": 0,
+        "total_elapsed_seconds": 0.2341
+      },
+      "reach_maxmargin": {
+        "all_steps_safe": true,
+        "avg_ms_per_subgame": 16.34,
+        "exploitability_delta": 0.0,
+        "exploitability_reduction_pct": 0.0,
+        "final_p0_exploitability": 0.0,
+        "safety_violations": 0,
+        "total_elapsed_seconds": 0.2451
+      },
+      "resolve": {
+        "all_steps_safe": true,
+        "avg_ms_per_subgame": 24.43,
+        "exploitability_delta": 0.0,
+        "exploitability_reduction_pct": 0.0,
+        "final_p0_exploitability": 0.0,
+        "safety_violations": 0,
+        "total_elapsed_seconds": 0.3664
+      },
+      "unsafe": {
+        "all_steps_safe": false,
+        "avg_ms_per_subgame": 28.62,
+        "exploitability_delta": 0.0789692,
+        "exploitability_reduction_pct": -999.0,
+        "final_p0_exploitability": 0.0789692,
+        "safety_violations": 4,
+        "total_elapsed_seconds": 0.4293
+      }
+    },
+    "num_flop_subgames": 15
+  },
+  "leduc_nested_fine_action_subgames": {
+    "coarse_nodes": 1216,
+    "fine_nodes": 1936,
+    "initial_p0_exploitability": 1.13430817,
+    "methods": {
+      "maxmargin": {
+        "all_steps_safe": true,
+        "avg_ms_per_subgame": 15.63,
+        "exploitability_delta": -0.98331987,
+        "exploitability_reduction_pct": 86.69,
+        "final_p0_exploitability": 0.1509883,
+        "safety_violations": 0,
+        "total_elapsed_seconds": 0.2345
+      },
+      "reach_maxmargin": {
+        "all_steps_safe": true,
+        "avg_ms_per_subgame": 18.79,
+        "exploitability_delta": -0.87155845,
+        "exploitability_reduction_pct": 76.84,
+        "final_p0_exploitability": 0.26274972,
+        "safety_violations": 0,
+        "total_elapsed_seconds": 0.2819
+      },
+      "resolve": {
+        "all_steps_safe": true,
+        "avg_ms_per_subgame": 21.55,
+        "exploitability_delta": -0.41810033,
+        "exploitability_reduction_pct": 36.86,
+        "final_p0_exploitability": 0.71620784,
+        "safety_violations": 0,
+        "total_elapsed_seconds": 0.3233
+      },
+      "unsafe": {
+        "all_steps_safe": true,
+        "avg_ms_per_subgame": 19.9,
+        "exploitability_delta": -1.01882139,
+        "exploitability_reduction_pct": 89.82,
+        "final_p0_exploitability": 0.11548678,
+        "safety_violations": 0,
+        "total_elapsed_seconds": 0.2984
+      }
+    },
+    "num_flop_subgames": 15
+  },
+  "macro_discount_and_market_priors": {
+    "ecb_fx_date": "2026-12-03",
+    "ecb_usd_to_eur": 0.92362,
+    "ecb_usd_to_gbp": 0.7703,
+    "ecb_usd_to_jpy": 160.35,
+    "implied_annual_discount_factor": 0.961409,
+    "polymarket_active_markets_sampled": 10,
+    "polymarket_top_priors": [
+      {
+        "outcome_probs": [
+          0.9995,
+          0.0005
+        ],
+        "question": "Counter-Strike: G2 vs Legacy (BO3) - PGL Major Singapore Stage 3",
+        "volume_24hr_usd": 2306358.69
+      },
+      {
+        "outcome_probs": [
+          0.0015,
+          0.9985
+        ],
+        "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+        "volume_24hr_usd": 1648411.09
+      },
+      {
+        "outcome_probs": [
+          0.0135,
+          0.9865
+        ],
+        "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+        "volume_24hr_usd": 1413042.74
+      },
+      {
+        "outcome_probs": [
+          0.877,
+          0.123
+        ],
+        "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+        "volume_24hr_usd": 1184115.02
+      },
+      {
+        "outcome_probs": [
+          0.471,
+          0.529
+        ],
+        "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+        "volume_24hr_usd": 1164253.1
+      }
+    ],
+    "polymarket_total_24hr_volume_usd": 12151394.95,
+    "treasury_bills_pct": 4.014,
+    "treasury_notes_pct": 3.399,
+    "treasury_record_date": "2026-10-31",
+    "treasury_total_marketable_pct": 3.57,
+    "worldbank_aus_cpi_latest_pct": 2.874,
+    "worldbank_aus_cpi_latest_year": "2025",
+    "worldbank_aus_cpi_series": [
+      {
+        "aus_cpi_pct": 2.874,
+        "year": "2025"
+      },
+      {
+        "aus_cpi_pct": 3.1666,
+        "year": "2024"
+      },
+      {
+        "aus_cpi_pct": 5.597,
+        "year": "2023"
+      },
+      {
+        "aus_cpi_pct": 6.5941,
+        "year": "2022"
+      },
+      {
+        "aus_cpi_pct": 2.8639,
+        "year": "2021"
+      }
+    ],
+    "worldbank_aus_gdp_latest_pct": 1.3504,
+    "worldbank_aus_gdp_latest_year": "2025",
+    "worldbank_aus_gdp_series": [
+      {
+        "aus_gdp_growth_pct": 1.3504,
+        "year": "2025"
+      },
+      {
+        "aus_gdp_growth_pct": 1.3734,
+        "year": "2024"
+      },
+      {
+        "aus_gdp_growth_pct": 3.5838,
+        "year": "2023"
+      },
+      {
+        "aus_gdp_growth_pct": 4.253,
+        "year": "2022"
+      },
+      {
+        "aus_gdp_growth_pct": 2.0069,
+        "year": "2021"
+      }
+    ],
+    "worldbank_can_cpi_latest_pct": 2.0723,
+    "worldbank_can_cpi_latest_year": "2025",
+    "worldbank_can_cpi_series": [
+      {
+        "can_cpi_pct": 2.0723,
+        "year": "2025"
+      },
+      {
+        "can_cpi_pct": 2.3816,
+        "year": "2024"
+      },
+      {
+        "can_cpi_pct": 3.879,
+        "year": "2023"
+      },
+      {
+        "can_cpi_pct": 6.8028,
+        "year": "2022"
+      },
+      {
+        "can_cpi_pct": 3.3952,
+        "year": "2021"
+      }
+    ],
+    "worldbank_can_gdp_latest_pct": 1.7427,
+    "worldbank_can_gdp_latest_year": "2025",
+    "worldbank_can_gdp_series": [
+      {
+        "can_gdp_growth_pct": 1.7427,
+        "year": "2025"
+      },
+      {
+        "can_gdp_growth_pct": 2.0463,
+        "year": "2024"
+      },
+      {
+        "can_gdp_growth_pct": 1.9531,
+        "year": "2023"
+      },
+      {
+        "can_gdp_growth_pct": 4.6954,
+        "year": "2022"
+      },
+      {
+        "can_gdp_growth_pct": 5.9505,
+        "year": "2021"
+      }
+    ],
+    "worldbank_emu_cpi_latest_pct": 2.4661,
+    "worldbank_emu_cpi_latest_year": "2025",
+    "worldbank_emu_cpi_series": [
+      {
+        "emu_cpi_pct": 2.4661,
+        "year": "2025"
+      },
+      {
+        "emu_cpi_pct": 2.2565,
+        "year": "2024"
+      },
+      {
+        "emu_cpi_pct": 5.9464,
+        "year": "2023"
+      },
+      {
+        "emu_cpi_pct": 8.5469,
+        "year": "2022"
+      },
+      {
+        "emu_cpi_pct": 2.5269,
+        "year": "2021"
+      }
+    ],
+    "worldbank_emu_gdp_latest_pct": 1.4111,
+    "worldbank_emu_gdp_latest_year": "2025",
+    "worldbank_emu_gdp_series": [
+      {
+        "emu_gdp_growth_pct": 1.4111,
+        "year": "2025"
+      },
+      {
+        "emu_gdp_growth_pct": 0.9387,
+        "year": "2024"
+      },
+      {
+        "emu_gdp_growth_pct": 0.4601,
+        "year": "2023"
+      },
+      {
+        "emu_gdp_growth_pct": 3.6647,
+        "year": "2022"
+      },
+      {
+        "emu_gdp_growth_pct": 6.4435,
+        "year": "2021"
+      }
+    ],
+    "worldbank_jpn_cpi_latest_pct": 3.1725,
+    "worldbank_jpn_cpi_latest_year": "2025",
+    "worldbank_jpn_cpi_series": [
+      {
+        "jpn_cpi_pct": 3.1725,
+        "year": "2025"
+      },
+      {
+        "jpn_cpi_pct": 2.7385,
+        "year": "2024"
+      },
+      {
+        "jpn_cpi_pct": 3.2681,
+        "year": "2023"
+      },
+      {
+        "jpn_cpi_pct": 2.4977,
+        "year": "2022"
+      },
+      {
+        "jpn_cpi_pct": -0.2334,
+        "year": "2021"
+      }
+    ],
+    "worldbank_jpn_gdp_latest_pct": 1.1931,
+    "worldbank_jpn_gdp_latest_year": "2025",
+    "worldbank_jpn_gdp_series": [
+      {
+        "jpn_gdp_growth_pct": 1.1931,
+        "year": "2025"
+      },
+      {
+        "jpn_gdp_growth_pct": -0.2401,
+        "year": "2024"
+      },
+      {
+        "jpn_gdp_growth_pct": 0.7208,
+        "year": "2023"
+      },
+      {
+        "jpn_gdp_growth_pct": 1.3316,
+        "year": "2022"
+      },
+      {
+        "jpn_gdp_growth_pct": 3.5642,
+        "year": "2021"
+      }
+    ],
+    "worldbank_kor_cpi_latest_pct": 2.1231,
+    "worldbank_kor_cpi_latest_year": "2025",
+    "worldbank_kor_cpi_series": [
+      {
+        "kor_cpi_pct": 2.1231,
+        "year": "2025"
+      },
+      {
+        "kor_cpi_pct": 2.3217,
+        "year": "2024"
+      },
+      {
+        "kor_cpi_pct": 3.5975,
+        "year": "2023"
+      },
+      {
+        "kor_cpi_pct": 5.0895,
+        "year": "2022"
+      },
+      {
+        "kor_cpi_pct": 2.4983,
+        "year": "2021"
+      }
+    ],
+    "worldbank_kor_gdp_latest_pct": 1.007,
+    "worldbank_kor_gdp_latest_year": "2025",
+    "worldbank_kor_gdp_series": [
+      {
+        "kor_gdp_growth_pct": 1.007,
+        "year": "2025"
+      },
+      {
+        "kor_gdp_growth_pct": 2.0036,
+        "year": "2024"
+      },
+      {
+        "kor_gdp_growth_pct": 1.583,
+        "year": "2023"
+      },
+      {
+        "kor_gdp_growth_pct": 2.7276,
+        "year": "2022"
+      },
+      {
+        "kor_gdp_growth_pct": 4.613,
+        "year": "2021"
+      }
+    ],
+    "worldbank_sgp_cpi_latest_pct": 0.903,
+    "worldbank_sgp_cpi_latest_year": "2025",
+    "worldbank_sgp_cpi_series": [
+      {
+        "sgp_cpi_pct": 0.903,
+        "year": "2025"
+      },
+      {
+        "sgp_cpi_pct": 2.3895,
+        "year": "2024"
+      },
+      {
+        "sgp_cpi_pct": 4.8337,
+        "year": "2023"
+      },
+      {
+        "sgp_cpi_pct": 6.131,
+        "year": "2022"
+      },
+      {
+        "sgp_cpi_pct": 2.3161,
+        "year": "2021"
+      }
+    ],
+    "worldbank_sgp_gdp_latest_pct": 5.0259,
+    "worldbank_sgp_gdp_latest_year": "2025",
+    "worldbank_sgp_gdp_series": [
+      {
+        "sgp_gdp_growth_pct": 5.0259,
+        "year": "2025"
+      },
+      {
+        "sgp_gdp_growth_pct": 5.3435,
+        "year": "2024"
+      },
+      {
+        "sgp_gdp_growth_pct": 1.4503,
+        "year": "2023"
+      },
+      {
+        "sgp_gdp_growth_pct": 4.0103,
+        "year": "2022"
+      },
+      {
+        "sgp_gdp_growth_pct": 10.1411,
+        "year": "2021"
+      }
+    ],
+    "worldbank_uk_cpi_latest_pct": 3.8831,
+    "worldbank_uk_cpi_latest_year": "2025",
+    "worldbank_uk_cpi_series": [
+      {
+        "uk_cpi_pct": 3.8831,
+        "year": "2025"
+      },
+      {
+        "uk_cpi_pct": 3.2716,
+        "year": "2024"
+      },
+      {
+        "uk_cpi_pct": 6.794,
+        "year": "2023"
+      },
+      {
+        "uk_cpi_pct": 7.922,
+        "year": "2022"
+      },
+      {
+        "uk_cpi_pct": 2.5184,
+        "year": "2021"
+      }
+    ],
+    "worldbank_uk_gdp_latest_pct": 1.3884,
+    "worldbank_uk_gdp_latest_year": "2025",
+    "worldbank_uk_gdp_series": [
+      {
+        "uk_gdp_growth_pct": 1.3884,
+        "year": "2025"
+      },
+      {
+        "uk_gdp_growth_pct": 1.0803,
+        "year": "2024"
+      },
+      {
+        "uk_gdp_growth_pct": 0.2717,
+        "year": "2023"
+      },
+      {
+        "uk_gdp_growth_pct": 5.1497,
+        "year": "2022"
+      },
+      {
+        "uk_gdp_growth_pct": 8.5431,
+        "year": "2021"
+      }
+    ],
+    "worldbank_us_cpi_latest_pct": 2.9495,
+    "worldbank_us_cpi_latest_year": "2024",
+    "worldbank_us_cpi_series": [
+      {
+        "us_cpi_pct": 2.9495,
+        "year": "2024"
+      },
+      {
+        "us_cpi_pct": 4.1163,
+        "year": "2023"
+      },
+      {
+        "us_cpi_pct": 8.0028,
+        "year": "2022"
+      },
+      {
+        "us_cpi_pct": 4.6979,
+        "year": "2021"
+      }
+    ],
+    "worldbank_us_gdp_latest_pct": 2.1614,
+    "worldbank_us_gdp_latest_year": "2025",
+    "worldbank_us_gdp_series": [
+      {
+        "us_gdp_growth_pct": 2.1614,
+        "year": "2025"
+      },
+      {
+        "us_gdp_growth_pct": 2.7932,
+        "year": "2024"
+      },
+      {
+        "us_gdp_growth_pct": 2.9344,
+        "year": "2023"
+      },
+      {
+        "us_gdp_growth_pct": 2.5242,
+        "year": "2022"
+      },
+      {
+        "us_gdp_growth_pct": 6.152,
+        "year": "2021"
+      }
+    ]
+  },
+  "receipt_sha256": "92972d43bb1d50f9b6efe286f9e4778c7a2d654ae422e22aa6de810b3d74b41d",
+  "schema_version": "win-anygame.gen6-proof.v1",
+  "summary": {
+    "burch_reach_maxmargin_exact_zero_nash": true,
+    "burch_unsafe_blowup_verified": true,
+    "leduc_coarse_cfr_reach_maxmargin_reduction_pct": 54.71,
+    "leduc_nash_all_safe_methods_exact_zero": true,
+    "leduc_nash_unsafe_violations": 4,
+    "leduc_nested_action_maxmargin_reduction_pct": 86.69,
+    "polymarket_active_markets_sampled": 10,
+    "polymarket_total_24hr_volume_usd": 12151394.95,
+    "saas_general_sum_safe_opp_delta_zero": true,
+    "saas_general_sum_safe_recovers_exact_nash_ev": true,
+    "us_treasury_annual_discount_factor": 0.961409,
+    "us_treasury_tbill_pct": 4.014
+  },
+  "total_elapsed_seconds": 5.452
+}

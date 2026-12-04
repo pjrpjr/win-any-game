@@ -1,0 +1,12 @@
+{
+  "cik": "0001559720",
+  "company": "airbnb",
+  "cost_of_revenue_usd": 2086000000.0,
+  "cost_tag": "CostOfRevenue",
+  "entity_name": "Airbnb, Inc.",
+  "fiscal_end": "2025-12-31",
+  "gross_margin_ratio": 0.8296,
+  "marginal_cost_floor_ratio": 0.1704,
+  "revenue_tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+  "revenue_usd": 12241000000.0
+}

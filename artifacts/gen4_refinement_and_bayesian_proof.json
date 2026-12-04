@@ -1,0 +1,539 @@
+{
+  "eight_game_refinement_audit": {
+    "cloud_spot_bidding_war": {
+      "after_max_cond_regret": 0.0,
+      "before_max_cond_regret": 12.091812,
+      "ev_vs_human_after": 96.8728,
+      "ev_vs_human_before": 96.8728,
+      "nash_max_exploitability": 0.0,
+      "off_path_infosets": [
+        8,
+        8
+      ],
+      "sequentially_rational_1e4": true,
+      "singleton_subgame_max_regret": 0.0,
+      "solver": "pcfr_plus+support_lp_polish+offpath_sequential_refinement"
+    },
+    "combinatorial_package_auction": {
+      "after_max_cond_regret": 0.0,
+      "before_max_cond_regret": 0.0,
+      "ev_vs_human_after": 11.7,
+      "ev_vs_human_before": 11.7,
+      "nash_max_exploitability": 0.0,
+      "off_path_infosets": [
+        0,
+        0
+      ],
+      "sequentially_rational_1e4": true,
+      "singleton_subgame_max_regret": 0.0,
+      "solver": "selten_tremble_milp+support_lp_polish"
+    },
+    "enterprise_saas_renewal": {
+      "after_max_cond_regret": 5.622008497783973,
+      "before_max_cond_regret": 23.5,
+      "ev_vs_human_after": 12.937762,
+      "ev_vs_human_before": 12.699793,
+      "nash_max_exploitability": 0.0,
+      "off_path_infosets": [
+        81,
+        24
+      ],
+      "sequentially_rational_1e4": false,
+      "singleton_subgame_max_regret": 0.0,
+      "solver": "pcfr_plus+support_lp_polish+offpath_sequential_refinement"
+    },
+    "kuhn_poker": {
+      "after_max_cond_regret": 1.6666666499909333e-05,
+      "before_max_cond_regret": 0.666667,
+      "ev_vs_human_after": 0.038889,
+      "ev_vs_human_before": 0.05,
+      "nash_max_exploitability": 8.326672684688674e-17,
+      "off_path_infosets": [
+        1,
+        0
+      ],
+      "sequentially_rational_1e4": true,
+      "singleton_subgame_max_regret": 0.0,
+      "solver": "miltersen_sorensen_two_sided_lp+support_polish"
+    },
+    "leduc_holdem": {
+      "after_max_cond_regret": 4.434512189231946,
+      "before_max_cond_regret": 11.0,
+      "ev_vs_human_after": 0.181337,
+      "ev_vs_human_before": 0.181337,
+      "nash_max_exploitability": 0.0,
+      "off_path_infosets": [
+        28,
+        42
+      ],
+      "sequentially_rational_1e4": false,
+      "singleton_subgame_max_regret": 0.0,
+      "solver": "sequence_form_lp+offpath_sequential_refinement"
+    },
+    "multi_vendor_sealed_bid_rfq": {
+      "after_max_cond_regret": 0.0,
+      "before_max_cond_regret": 9.109999,
+      "ev_vs_human_after": 7.088926,
+      "ev_vs_human_before": 7.088926,
+      "nash_max_exploitability": 8.881784197001252e-16,
+      "off_path_infosets": [
+        6,
+        6
+      ],
+      "sequentially_rational_1e4": true,
+      "singleton_subgame_max_regret": 0.0,
+      "solver": "pcfr_plus+support_lp_polish+offpath_sequential_refinement"
+    },
+    "sla_penalty_bargaining": {
+      "after_max_cond_regret": 0.0,
+      "before_max_cond_regret": 18.0575,
+      "ev_vs_human_after": 27.787,
+      "ev_vs_human_before": 27.787,
+      "nash_max_exploitability": 0.0,
+      "off_path_infosets": [
+        4,
+        12
+      ],
+      "sequentially_rational_1e4": true,
+      "singleton_subgame_max_regret": 0.0,
+      "solver": "pcfr_plus+support_lp_polish+offpath_sequential_refinement"
+    },
+    "two_sided_marketplace_take_rate_duel": {
+      "after_max_cond_regret": 0.0,
+      "before_max_cond_regret": 33.959345,
+      "ev_vs_human_after": 98.500724,
+      "ev_vs_human_before": 98.342369,
+      "nash_max_exploitability": 0.0,
+      "off_path_infosets": [
+        16,
+        16
+      ],
+      "sequentially_rational_1e4": true,
+      "singleton_subgame_max_regret": 0.0,
+      "solver": "pcfr_plus+support_lp_polish+offpath_sequential_refinement"
+    }
+  },
+  "entry_deterrence_noncredible_threat": {
+    "after_entrant_enter_prob": 1.0,
+    "after_incumbent_accommodate_prob": 1.0,
+    "after_nash_exploitability": 0.0,
+    "after_singleton_regret": 0.0,
+    "before_entrant_stay_out_prob": 1.0,
+    "before_incumbent_fight_prob": 1.0,
+    "before_singleton_regret": 3.0
+  },
+  "external_provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+  "generated_at_utc": "2026-12-04T10:36:04.626396+00:00",
+  "online_bayesian_safe_adaptation": {
+    "cloud_spot_bidding_war": {
+      "bait_and_switch_attack": {
+        "bait_episodes": 200,
+        "game_name": "cloud_spot_bidding_war",
+        "max_exploitability_budget": 8.0,
+        "naive_br_post_switch_worst_case_ev": 24.27,
+        "naive_br_regret_vs_security": 13.27,
+        "safe_floor_guaranteed": true,
+        "safe_post_switch_worst_case_ev": 30.183678,
+        "safe_regret_vs_security": 7.356322,
+        "safety_advantage_over_naive_br": 5.913678,
+        "v_security": 37.54
+      },
+      "online_adaptation": {
+        "ev_gain_over_nash": 8.748329,
+        "game_name": "cloud_spot_bidding_war",
+        "max_exploitability_budget": 8.0,
+        "max_worst_case_regret_seen": 7.729469,
+        "n_episodes": 500,
+        "online_final_ev": 105.621129,
+        "online_realized_mean_ev": 105.608448,
+        "oracle_lift_captured_pct": 97.71,
+        "oracle_safe_exp_ev": 105.82658,
+        "player": 0,
+        "safety_invariant_held_all_steps": true,
+        "seed": 42,
+        "static_nash_ev": 96.8728,
+        "trajectory_checkpoints": [
+          {
+            "episode": 0.0,
+            "exact_ev": 96.8728,
+            "worst_case_regret": 0.0
+          },
+          {
+            "episode": 25.0,
+            "exact_ev": 103.084381,
+            "worst_case_regret": 4.705882
+          },
+          {
+            "episode": 50.0,
+            "exact_ev": 104.251456,
+            "worst_case_regret": 5.925926
+          },
+          {
+            "episode": 75.0,
+            "exact_ev": 104.677166,
+            "worst_case_regret": 6.486486
+          },
+          {
+            "episode": 100.0,
+            "exact_ev": 104.921722,
+            "worst_case_regret": 6.808511
+          },
+          {
+            "episode": 125.0,
+            "exact_ev": 105.080469,
+            "worst_case_regret": 7.017544
+          },
+          {
+            "episode": 150.0,
+            "exact_ev": 105.191829,
+            "worst_case_regret": 7.164179
+          },
+          {
+            "episode": 175.0,
+            "exact_ev": 105.274264,
+            "worst_case_regret": 7.272727
+          },
+          {
+            "episode": 200.0,
+            "exact_ev": 105.337749,
+            "worst_case_regret": 7.356322
+          },
+          {
+            "episode": 225.0,
+            "exact_ev": 105.388144,
+            "worst_case_regret": 7.42268
+          },
+          {
+            "episode": 250.0,
+            "exact_ev": 105.429119,
+            "worst_case_regret": 7.476636
+          },
+          {
+            "episode": 275.0,
+            "exact_ev": 105.46309,
+            "worst_case_regret": 7.521368
+          },
+          {
+            "episode": 300.0,
+            "exact_ev": 105.491711,
+            "worst_case_regret": 7.559055
+          },
+          {
+            "episode": 325.0,
+            "exact_ev": 105.516154,
+            "worst_case_regret": 7.591241
+          },
+          {
+            "episode": 350.0,
+            "exact_ev": 105.537272,
+            "worst_case_regret": 7.619048
+          },
+          {
+            "episode": 375.0,
+            "exact_ev": 105.555699,
+            "worst_case_regret": 7.643312
+          },
+          {
+            "episode": 400.0,
+            "exact_ev": 105.571919,
+            "worst_case_regret": 7.664671
+          },
+          {
+            "episode": 425.0,
+            "exact_ev": 105.586307,
+            "worst_case_regret": 7.683616
+          },
+          {
+            "episode": 450.0,
+            "exact_ev": 105.599156,
+            "worst_case_regret": 7.700535
+          },
+          {
+            "episode": 475.0,
+            "exact_ev": 105.6107,
+            "worst_case_regret": 7.715736
+          },
+          {
+            "episode": 500.0,
+            "exact_ev": 105.621129,
+            "worst_case_regret": 7.729469
+          }
+        ]
+      }
+    },
+    "leduc_holdem": {
+      "bait_and_switch_attack": {
+        "bait_episodes": 200,
+        "game_name": "leduc_holdem",
+        "max_exploitability_budget": 0.25,
+        "naive_br_post_switch_worst_case_ev": -2.466667,
+        "naive_br_regret_vs_security": 2.38106,
+        "safe_floor_guaranteed": true,
+        "safe_post_switch_worst_case_ev": -0.312273,
+        "safe_regret_vs_security": 0.226667,
+        "safety_advantage_over_naive_br": 2.154394,
+        "v_security": -0.085606
+      },
+      "online_adaptation": {
+        "ev_gain_over_nash": 0.149126,
+        "game_name": "leduc_holdem",
+        "max_exploitability_budget": 0.25,
+        "max_worst_case_regret_seen": 0.239778,
+        "n_episodes": 500,
+        "online_final_ev": 0.330462,
+        "online_realized_mean_ev": 0.26,
+        "oracle_lift_captured_pct": 61.56,
+        "oracle_safe_exp_ev": 0.42358,
+        "player": 0,
+        "safety_invariant_held_all_steps": true,
+        "seed": 42,
+        "static_nash_ev": 0.181337,
+        "trajectory_checkpoints": [
+          {
+            "episode": 0.0,
+            "exact_ev": 0.181337,
+            "worst_case_regret": 0.0
+          },
+          {
+            "episode": 25.0,
+            "exact_ev": 0.236556,
+            "worst_case_regret": 0.137821
+          },
+          {
+            "episode": 50.0,
+            "exact_ev": 0.254645,
+            "worst_case_regret": 0.177686
+          },
+          {
+            "episode": 75.0,
+            "exact_ev": 0.287817,
+            "worst_case_regret": 0.194969
+          },
+          {
+            "episode": 100.0,
+            "exact_ev": 0.300814,
+            "worst_case_regret": 0.206897
+          },
+          {
+            "episode": 125.0,
+            "exact_ev": 0.294584,
+            "worst_case_regret": 0.213992
+          },
+          {
+            "episode": 150.0,
+            "exact_ev": 0.309599,
+            "worst_case_regret": 0.218972
+          },
+          {
+            "episode": 175.0,
+            "exact_ev": 0.322663,
+            "worst_case_regret": 0.222826
+          },
+          {
+            "episode": 200.0,
+            "exact_ev": 0.324105,
+            "worst_case_regret": 0.226027
+          },
+          {
+            "episode": 225.0,
+            "exact_ev": 0.326241,
+            "worst_case_regret": 0.228554
+          },
+          {
+            "episode": 250.0,
+            "exact_ev": 0.330485,
+            "worst_case_regret": 0.230556
+          },
+          {
+            "episode": 275.0,
+            "exact_ev": 0.331017,
+            "worst_case_regret": 0.232179
+          },
+          {
+            "episode": 300.0,
+            "exact_ev": 0.330941,
+            "worst_case_regret": 0.233522
+          },
+          {
+            "episode": 325.0,
+            "exact_ev": 0.331104,
+            "worst_case_regret": 0.234676
+          },
+          {
+            "episode": 350.0,
+            "exact_ev": 0.329798,
+            "worst_case_regret": 0.235795
+          },
+          {
+            "episode": 375.0,
+            "exact_ev": 0.329618,
+            "worst_case_regret": 0.236662
+          },
+          {
+            "episode": 400.0,
+            "exact_ev": 0.329481,
+            "worst_case_regret": 0.237319
+          },
+          {
+            "episode": 425.0,
+            "exact_ev": 0.330809,
+            "worst_case_regret": 0.238111
+          },
+          {
+            "episode": 450.0,
+            "exact_ev": 0.330691,
+            "worst_case_regret": 0.23868
+          },
+          {
+            "episode": 475.0,
+            "exact_ev": 0.330021,
+            "worst_case_regret": 0.239264
+          },
+          {
+            "episode": 500.0,
+            "exact_ev": 0.330462,
+            "worst_case_regret": 0.239778
+          }
+        ]
+      }
+    },
+    "multi_vendor_sealed_bid_rfq": {
+      "bait_and_switch_attack": {
+        "bait_episodes": 200,
+        "game_name": "multi_vendor_sealed_bid_rfq",
+        "max_exploitability_budget": 2.0,
+        "naive_br_post_switch_worst_case_ev": -0.525,
+        "naive_br_regret_vs_security": 1.28275,
+        "safe_floor_guaranteed": true,
+        "safe_post_switch_worst_case_ev": -0.525,
+        "safe_regret_vs_security": 1.28275,
+        "safety_advantage_over_naive_br": 0.0,
+        "v_security": 0.75775
+      },
+      "online_adaptation": {
+        "ev_gain_over_nash": 0.868942,
+        "game_name": "multi_vendor_sealed_bid_rfq",
+        "max_exploitability_budget": 2.0,
+        "max_worst_case_regret_seen": 1.874776,
+        "n_episodes": 500,
+        "online_final_ev": 7.957868,
+        "online_realized_mean_ev": 7.8122,
+        "oracle_lift_captured_pct": 100.0,
+        "oracle_safe_exp_ev": 7.957868,
+        "player": 0,
+        "safety_invariant_held_all_steps": true,
+        "seed": 42,
+        "static_nash_ev": 7.088926,
+        "trajectory_checkpoints": [
+          {
+            "episode": 0.0,
+            "exact_ev": 7.088926,
+            "worst_case_regret": 0.0
+          },
+          {
+            "episode": 25.0,
+            "exact_ev": 7.783317,
+            "worst_case_regret": 1.090909
+          },
+          {
+            "episode": 50.0,
+            "exact_ev": 7.838329,
+            "worst_case_regret": 1.40678
+          },
+          {
+            "episode": 75.0,
+            "exact_ev": 7.745675,
+            "worst_case_regret": 1.5625
+          },
+          {
+            "episode": 100.0,
+            "exact_ev": 7.688533,
+            "worst_case_regret": 1.658537
+          },
+          {
+            "episode": 125.0,
+            "exact_ev": 7.65064,
+            "worst_case_regret": 1.722222
+          },
+          {
+            "episode": 150.0,
+            "exact_ev": 7.626072,
+            "worst_case_regret": 1.763514
+          },
+          {
+            "episode": 175.0,
+            "exact_ev": 7.606791,
+            "worst_case_regret": 1.795918
+          },
+          {
+            "episode": 200.0,
+            "exact_ev": 7.592985,
+            "worst_case_regret": 1.819121
+          },
+          {
+            "episode": 225.0,
+            "exact_ev": 7.582223,
+            "worst_case_regret": 1.837209
+          },
+          {
+            "episode": 250.0,
+            "exact_ev": 7.573791,
+            "worst_case_regret": 1.85138
+          },
+          {
+            "episode": 275.0,
+            "exact_ev": 7.56608,
+            "worst_case_regret": 1.864341
+          },
+          {
+            "episode": 300.0,
+            "exact_ev": 7.559871,
+            "worst_case_regret": 1.874776
+          },
+          {
+            "episode": 325.0,
+            "exact_ev": 7.957868,
+            "worst_case_regret": 1.28275
+          },
+          {
+            "episode": 350.0,
+            "exact_ev": 7.957868,
+            "worst_case_regret": 1.28275
+          },
+          {
+            "episode": 375.0,
+            "exact_ev": 7.957868,
+            "worst_case_regret": 1.28275
+          },
+          {
+            "episode": 400.0,
+            "exact_ev": 7.957868,
+            "worst_case_regret": 1.28275
+          },
+          {
+            "episode": 425.0,
+            "exact_ev": 7.957868,
+            "worst_case_regret": 1.28275
+          },
+          {
+            "episode": 450.0,
+            "exact_ev": 7.957868,
+            "worst_case_regret": 1.28275
+          },
+          {
+            "episode": 475.0,
+            "exact_ev": 7.957868,
+            "worst_case_regret": 1.28275
+          },
+          {
+            "episode": 500.0,
+            "exact_ev": 7.957868,
+            "worst_case_regret": 1.28275
+          }
+        ]
+      }
+    }
+  },
+  "receipt_sha256": "34f0b15fb56d961d98fe3625f686e1fd29c8084f744717fa32e4a19e792b0da5",
+  "schema_version": "win-anygame.gen4-proof.v1"
+}

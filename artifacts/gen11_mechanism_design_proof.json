@@ -1,0 +1,291 @@
+{
+  "combinatorial_auctions": {
+    "cloud_gpu_combinatorial_2x2": {
+      "certificate_sha256": "ac118fa19e072ac549c0a4f47b9683a12a5a54f6dd9311bcf7a0030a18460e0a",
+      "det_dsic_milp_profit": 41.91995,
+      "det_dsic_milp_welfare": 52.77995,
+      "elapsed_seconds": 0.0345,
+      "hierarchy_theorem_verified": true,
+      "name": "cloud_gpu_combinatorial_2x2",
+      "opt_profit_lift_vs_vcg_pct": 99.59,
+      "rand_dsic_efg_truthful_efce_gap": 2.6645352591003757e-15,
+      "rand_dsic_lp_profit": 41.91995,
+      "rand_dsic_lp_welfare": 52.77995,
+      "rand_max_dsic_regret": 2.842170943040401e-14,
+      "rand_max_ir_violation": 0.0,
+      "vcg_efg_truthful_efce_gap": 0.0,
+      "vcg_profit": 21.003,
+      "vcg_welfare": 56.68,
+      "welfare_efficiency_ratio_pct": 93.12
+    }
+  },
+  "expanded_live_provenance_29_endpoints": {
+    "hyperscaler_and_auction_platforms": [
+      {
+        "company": "microsoft",
+        "fiscal_end": "2026-06-30",
+        "gm": 0.6794,
+        "revenue_usd_b": 331.84
+      },
+      {
+        "company": "alphabet",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5965,
+        "revenue_usd_b": 402.84
+      },
+      {
+        "company": "amazon",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5029,
+        "revenue_usd_b": 716.92
+      },
+      {
+        "company": "nvidia",
+        "fiscal_end": "2026-01-25",
+        "gm": 0.7107,
+        "revenue_usd_b": 215.94
+      },
+      {
+        "company": "meta",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.82,
+        "revenue_usd_b": 200.97
+      },
+      {
+        "company": "apple",
+        "fiscal_end": "2026-09-26",
+        "gm": 0.4879,
+        "revenue_usd_b": 478.83
+      },
+      {
+        "company": "broadcom",
+        "fiscal_end": "2025-11-02",
+        "gm": 0.6777,
+        "revenue_usd_b": 63.89
+      },
+      {
+        "company": "amd",
+        "fiscal_end": "2025-12-27",
+        "gm": 0.4952,
+        "revenue_usd_b": 34.64
+      },
+      {
+        "company": "ibm",
+        "fiscal_end": "2025-12-31",
+        "gm": 0.5819,
+        "revenue_usd_b": 67.53
+      },
+      {
+        "company": "cisco",
+        "fiscal_end": "2026-07-25",
+        "gm": 0.6452,
+        "revenue_usd_b": 63.33
+      },
+      {
+        "company": "intel",
+        "fiscal_end": "2025-12-27",
+        "gm": 0.3477,
+        "revenue_usd_b": 52.85
+      },
+      {
+        "company": "qualcomm",
+        "fiscal_end": "2026-09-27",
+        "gm": 0.531,
+        "revenue_usd_b": 43.12
+      },
+      {
+        "company": "micron",
+        "fiscal_end": "2026-09-03",
+        "gm": 0.8072,
+        "revenue_usd_b": 133.19
+      },
+      {
+        "company": "accenture",
+        "fiscal_end": "2026-08-31",
+        "gm": 0.3205,
+        "revenue_usd_b": 74.18
+      }
+    ],
+    "hyperscaler_mean_gm": 0.586,
+    "live_http_200_endpoints": 48,
+    "sec_audited_companies_count": 23,
+    "sec_total_audited_revenue_usd_billions": 3036.06,
+    "worldbank_uk_cpi_latest_pct": 3.8831,
+    "worldbank_uk_cpi_latest_year": "2025",
+    "worldbank_uk_gdp_latest_pct": 1.3884,
+    "worldbank_uk_gdp_latest_year": "2025"
+  },
+  "external_provenance_manifest_sha256": "4a197ef07d06cc31d5afcac4eef0cae3406991e262c9f7287eae1c16099e03fb",
+  "generated_at_utc": "2026-12-04T10:39:40.931826+00:00",
+  "multi_item_mechanisms": {
+    "hart_nisan_lottery_menu_2item": {
+      "certificate_sha256": "e4b2410e7f1a00e379e046abce443fc45a03ca71ca241ebc08b82ec8f20d3d2e",
+      "det_lift_vs_best_simple_pct": 1.67,
+      "det_max_ic_regret": 0.0,
+      "det_max_ir_violation": 0.0,
+      "deterministic_menu_milp_profit": 3.05,
+      "elapsed_seconds": 0.0129,
+      "grand_bundle_price": 3.0,
+      "grand_bundle_profit": 3.0,
+      "hierarchy_theorem_verified": true,
+      "name": "hart_nisan_lottery_menu_2item",
+      "num_items": 2,
+      "num_types": 4,
+      "rand_lift_vs_best_simple_pct": 3.33,
+      "rand_lift_vs_det_milp_abs": 0.05,
+      "rand_lift_vs_det_milp_pct": 1.64,
+      "rand_max_ic_regret": 0.0,
+      "rand_max_ir_violation": 0.0,
+      "rand_primal_dual_gap": 4.440892098500626e-16,
+      "randomized_lottery_lp_profit": 3.1,
+      "separate_posted_prices": [
+        3.0,
+        2.0
+      ],
+      "separate_posted_profit": 2.85
+    },
+    "saas_copilot_bundle_mechanism": {
+      "certificate_sha256": "9867c6cddbfa9919382e13d4b02622e1765f5fff01eeb34a69983f79db40e5bb",
+      "det_lift_vs_best_simple_pct": 9.02,
+      "det_max_ic_regret": 0.0,
+      "det_max_ir_violation": 0.0,
+      "deterministic_menu_milp_profit": 21.503264,
+      "elapsed_seconds": 0.0161,
+      "grand_bundle_price": 29.0,
+      "grand_bundle_profit": 16.716,
+      "hierarchy_theorem_verified": true,
+      "name": "saas_copilot_bundle_mechanism",
+      "num_items": 2,
+      "num_types": 4,
+      "rand_lift_vs_best_simple_pct": 9.2,
+      "rand_lift_vs_det_milp_abs": 0.03557304,
+      "rand_lift_vs_det_milp_pct": 0.17,
+      "rand_max_ic_regret": 3.552713678800501e-15,
+      "rand_max_ir_violation": 0.0,
+      "rand_primal_dual_gap": 0.0,
+      "randomized_lottery_lp_profit": 21.53883704,
+      "separate_posted_prices": [
+        26.0,
+        22.0
+      ],
+      "separate_posted_profit": 19.724064
+    }
+  },
+  "receipt_sha256": "e0ff25b0fde238c77989cd7ac19453b4beb5c74133f8862b41b2e1680530eaf2",
+  "schema_version": "win-anygame.gen11-proof.v1",
+  "single_item_auctions": {
+    "myerson_asymmetric_irregular_auction": {
+      "anon_reserve_price": 100.0,
+      "anon_reserve_profit": 33.25,
+      "any_bidder_irregular": true,
+      "bic_lp_profit": 44.625,
+      "certificate_sha256": "45327389ce0aaf1cd3621e23373fe9041271a0f02b7de272fc4ae6a1a7b2caff",
+      "certified_optimal_1e4": true,
+      "dsic_lp_profit": 44.625,
+      "efg_independent_truthful_efce_gap": 0.0,
+      "elapsed_seconds": 0.0475,
+      "ironed_virtual_values": [
+        [
+          -38.461538,
+          -38.461538,
+          -38.461538,
+          100.0
+        ],
+        [
+          -20.0,
+          18.888889,
+          50.0
+        ]
+      ],
+      "myerson_dsic_bic_equivalence_err": 0.0,
+      "myerson_lift_vs_anon_reserve_pct": 34.21,
+      "myerson_lift_vs_vcg_pct": 178.04,
+      "myerson_max_dsic_regret": 0.0,
+      "myerson_max_ir_violation": 0.0,
+      "myerson_profit": 44.625,
+      "myerson_welfare": 47.875,
+      "name": "myerson_asymmetric_irregular_auction",
+      "num_bidders": 2,
+      "seller_cost": 5.0,
+      "vcg_profit": 16.05,
+      "vcg_welfare": 50.95,
+      "virtual_values": [
+        [
+          -20.0,
+          -2.857143,
+          -380.0,
+          100.0
+        ],
+        [
+          -20.0,
+          18.888889,
+          50.0
+        ]
+      ]
+    },
+    "procurement_rfq_myerson_auction": {
+      "anon_reserve_price": 46.24,
+      "anon_reserve_profit": 35.315175,
+      "any_bidder_irregular": true,
+      "bic_lp_profit": 48.577375,
+      "certificate_sha256": "ee628b1b1b3831da306cc8caf25ff239bacceed75c5fb9ad2d7b6e06b29d250d",
+      "certified_optimal_1e4": true,
+      "dsic_lp_profit": 48.577375,
+      "efg_independent_truthful_efce_gap": 0.0,
+      "elapsed_seconds": 0.0175,
+      "ironed_virtual_values": [
+        [
+          -8.35,
+          -8.35,
+          88.05
+        ],
+        [
+          -24.44,
+          37.533333,
+          59.3
+        ]
+      ],
+      "myerson_dsic_bic_equivalence_err": 7.105427357601002e-15,
+      "myerson_lift_vs_anon_reserve_pct": 37.55,
+      "myerson_lift_vs_vcg_pct": 60.9,
+      "myerson_max_dsic_regret": 0.0,
+      "myerson_max_ir_violation": 0.0,
+      "myerson_profit": 48.577375,
+      "myerson_welfare": 51.124075,
+      "name": "procurement_rfq_myerson_auction",
+      "num_bidders": 2,
+      "seller_cost": 5.71,
+      "vcg_profit": 30.191175,
+      "vcg_welfare": 55.650325,
+      "virtual_values": [
+        [
+          -0.61,
+          -17.38,
+          88.05
+        ],
+        [
+          -24.44,
+          37.533333,
+          59.3
+        ]
+      ]
+    }
+  },
+  "summary": {
+    "all_5_mechanism_benchmarks_certified": true,
+    "cloud_gpu_comb_lift_vs_vcg_pct": 99.59,
+    "cloud_gpu_comb_welfare_efficiency_pct": 93.12,
+    "hart_nisan_exact_4way_285_300_305_310": true,
+    "live_http_200_endpoints": 48,
+    "max_ic_regret": 2.842170943040401e-14,
+    "max_independent_efg_truthful_efce_gap": 2.6645352591003757e-15,
+    "myerson_canon_lift_vs_anon_reserve_pct": 34.21,
+    "myerson_canon_lift_vs_vcg_pct": 178.04,
+    "myerson_dsic_bic_max_equivalence_err": 7.105427357601002e-15,
+    "saas_copilot_lift_vs_simple_pct": 9.2,
+    "saas_copilot_rand_lottery_strictly_beats_det_milp": true,
+    "sec_audited_companies_count": 23,
+    "sec_total_audited_revenue_usd_billions": 3036.06
+  },
+  "total_elapsed_seconds": 0.145
+}
